@@ -6,3 +6,5 @@ _source
 .env
 .env.*
 !.env.example
+.vercel
+.env*

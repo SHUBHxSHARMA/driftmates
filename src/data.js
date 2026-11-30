@@ -10,6 +10,8 @@ const keptOrder = [
   "leh-ladakh-umling-la",
   "turtuk-bike",
   "bhutan",
+  "bhutan-bike",
+  "tawang",
   "annapurna-base-camp",
 ];
 
@@ -149,6 +151,24 @@ export const destinations = [
       "Phuentsholing, Thimphu, and Dochula",
       "Punakha, Phobjikha, and Paro",
       "Tiger’s Nest and Chele La",
+    ],
+  },
+  {
+    slug: "arunachal",
+    name: "Arunachal Pradesh",
+    region: "Tawang & Kaziranga",
+    ideal: "10 days",
+    image: photos.wide,
+    portrait: photos.routePortrait,
+    seoTitle: "Tawang and Kaziranga journey from Guwahati",
+    seoDescription:
+      "A 10-day road journey from Guwahati through Dirang, Sela Pass and Tawang, with Bum La and a Kaziranga safari.",
+    blurb:
+      "From the forested roads of West Kameng to Tawang Monastery, then down to the grasslands of Kaziranga.",
+    highlights: [
+      "Bhalukpong, Bomdila, Dirang, and Sangti Valley",
+      "Sela Pass, Tawang Monastery, and Bum La",
+      "Kaziranga National Park",
     ],
   },
   {

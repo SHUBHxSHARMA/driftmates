@@ -79,14 +79,24 @@ const P = {
   binsar: ["Binsar", 29.703, 79.754],
   mukteshwar: ["Mukteshwar", 29.472, 79.647],
   bhimtal: ["Bhimtal", 29.344, 79.563],
+  guwahati: ["Guwahati", 26.144, 91.736],
+  bhalukpong: ["Bhalukpong", 27.011, 92.646],
+  dirang: ["Dirang", 27.36, 92.242],
+  sela: ["Sela Pass", 27.506, 92.103],
+  tawang: ["Tawang", 27.586, 91.859],
+  bumla: ["Bum La", 27.722, 91.888],
+  bomdila: ["Bomdila", 27.264, 92.406],
+  kaziranga: ["Kaziranga", 26.577, 93.171],
 };
 
 const pin = ([name, lat, lng]) => ({ name, lat, lng });
 
 const routes = {
-  "leh-ladakh-umling-la": ["leh", "sham", "nubra", "pangong", "hanle", "umling", "chumathang", "leh"],
-  "turtuk-bike": ["leh", "nubra", "turtuk", "nubra", "pangong", "changla", "leh"],
-  bhutan: ["bagdogra", "phuentsholing", "thimphu", "phobjikha", "punakha", "paro", "tigers", "chelela", "phuentsholing", "bagdogra"],
+  "leh-ladakh-umling-la": ["leh", "sham", "leh", "nubra", "pangong", "hanle", "umling", "chumathang", "leh"],
+  "turtuk-bike": ["leh", "sham", "leh", "nubra", "turtuk", "nubra", "pangong", "changla", "leh"],
+  bhutan: ["bagdogra", "phuentsholing", "thimphu", "punakha", "phobjikha", "punakha", "paro", "tigers", "phuentsholing", "bagdogra"],
+  "bhutan-bike": ["bagdogra", "phuentsholing", "thimphu", "punakha", "phobjikha", "punakha", "paro", "tigers", "phuentsholing", "bagdogra"],
+  tawang: ["guwahati", "bhalukpong", "dirang", "sela", "tawang", "bumla", "bomdila", "kaziranga", "guwahati"],
   "himachal-backpacking": ["delhi", "manali", "solang", "sissu", "manali", "kasol", "jibhi", "jalori", "delhi"],
   "adi-kailash": ["haldwani", "pithoragarh", "dharchula", "gunji", "adikailash", "omparvat", "darma", "pithoragarh", "haldwani"],
   "adi-kailash-car": ["delhi", "haldwani", "pithoragarh", "dharchula", "gunji", "adikailash", "omparvat", "darma", "panchachuliBase", "pithoragarh", "haldwani", "delhi"],

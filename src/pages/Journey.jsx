@@ -158,7 +158,8 @@ function DayCopy({ text }) {
     }
     flush();
     const pair = labelSplit(line);
-    if (pair?.value) {
+    const metaLabel = pair?.value && pair.label.length <= 32 && pair.label.split(/\s+/).length <= 4;
+    if (metaLabel) {
       nodes.push(
         <p className="day-meta" key={`meta-${i}`}>
           <b>{pair.label}: </b>
@@ -167,7 +168,7 @@ function DayCopy({ text }) {
       );
       return;
     }
-    const openingTitle = i === 0 && line.length <= 56 && !/[.!?:,]/.test(line);
+    const openingTitle = i === 0 && line.length <= 90 && !/[.!?]$/.test(line);
     if (isCopyHeading(line) || openingTitle || (i === 0 && isStackedTitle(line))) {
       nodes.push(<h4 key={`h-${i}`}>{line}</h4>);
       return;

@@ -5,6 +5,8 @@ import SocialLinks from "./SocialLinks";
 const shortJourney = {
   "leh-ladakh-umling-la": "Umling La",
   bhutan: "Bhutan",
+  "bhutan-bike": "Bhutan by bike",
+  tawang: "Tawang & Kaziranga",
   "adi-kailash": "Adi Kailash by bike",
   "adi-kailash-car": "Adi Kailash & Om Parvat",
   "turtuk-bike": "Turtuk",

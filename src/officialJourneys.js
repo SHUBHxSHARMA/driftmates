@@ -3,16 +3,25 @@ export const journeys = [
   {
     "slug": "leh-ladakh-umling-la",
     "source": "leh-ladakh-trip-with-umling-la-tour-package",
-    "title": "Leh Ladakh Trip With Umling La Tour Package",
+    "title": "Leh – Ladakh – Umling La Motorcycle Expedition",
     "destination": "Ladakh",
     "place": "ladakh",
-    "kind": "Backpacking · Biking",
-    "nights": "7 Nights 8 Days",
-    "group": "15 to 20 people",
+    "kind": "Motorcycle Expedition",
+    "nights": "7 Nights | 8 Days",
+    "group": "15–20 people",
     "price": 35500,
     "was": 40000,
     "pickup": "Leh Kushok Bakula Rimpochee Airport",
-    "season": "",
+    "route": "Leh → Sham Valley → Leh → Khardung La → Nubra Valley → Pangong Tso → Chushul → Rezang La → Hanle → Umling La → Hanle → Chumathang → Leh",
+    "season": "June to September is the main riding season. April is generally not recommended for the complete circuit.",
+    "overviewTitle": "An experience-led motorcycle expedition through Ladakh",
+    "regionStyle": "cards",
+    "regionKicker": "Ladakh",
+    "regionHeading": "Understanding the Region",
+    "mealCodes": true,
+    "coverPanels": true,
+    "itineraryHeading": "8 days on the road",
+    "reading": "",
     "terms": [],
     "image": "https://driftmates.com/photos/uploads/2024/08/IMG_8386-scaled.jpg",
     "gallery": [
@@ -20,157 +29,257 @@ export const journeys = [
       "https://driftmates.com/photos/uploads/2026/02/IMG_7060-2048x1152.jpg",
       "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg"
     ],
-    "summary": "This is 8 days of riding through Ladakh, the real Ladakh. High passes, empty roads, lakes that change colour, villages where most people never go, and one road that sits so high up you will feel it in your lungs.",
-    "overview": "This is 8 days of riding through Ladakh, the real Ladakh. High passes, empty roads, lakes that change colour, villages where most people never go, and one road that sits so high up you will feel it in your lungs.\nYou will ride over Khardung La, along the Shyok River to Pangong Tso, through the remote stretch to Hanle, and then up to Umling La, one of the highest motorable roads on Earth. Each day takes you further in and every night feels earned.\nThis trip is built for riders who want to actually ride Ladakh, not just visit it.",
+    "summary": "Ladakh is best experienced beyond Leh, through the valleys, mountain roads and remote settlements that make up this high-altitude region.",
+    "overview": "Ladakh is best experienced beyond Leh, through the valleys, mountain roads and remote settlements that make up this high-altitude region. From the Indus Valley to the cold desert of Nubra and the open landscapes of Changthang, every stretch of the road brings a change in terrain, altitude and the way people live in these mountains.\nOur journey begins in Leh, with time to acclimatise and explore the surrounding region. We take our first ride through Sham Valley, visiting places along the Indus before crossing Khardung La towards Nubra. From here, the route follows the Shyok River to Pangong Tso, before continuing along the lake's southern shore through Chushul and Rezang La towards Hanle.\nFurther east, Hanle becomes our base for the ride to Umling La. The surrounding Changthang plateau is known for its wide open landscapes, high-altitude settlements and vast mountain terrain. We keep a separate day for this ride, allowing us to return to Hanle rather than rushing through the region.\nThe return to Leh takes us through Chumathang and along the Indus Valley, completing a route that connects some of Ladakh's most distinctive landscapes.\nThis expedition is planned with two initial nights in Leh for acclimatisation, a local ride through Sham Valley and two nights in Hanle for the Umling La excursion. The idea is to give the route enough time, keeping the longer riding days balanced with opportunities to explore the places along the way.\nAt Driftmates, we bring together our riding team, local arrangements, mechanical support and backup assistance to manage the expedition on the ground. Whether travelling solo or with friends, you can join our small group and experience Ladakh on two wheels.",
     "highlights": [
-      "7 Nights accommodation (Leh hotel + Nubra / Pangong / Hanle camps or guesthouses) on triple sharing basis; double occ…",
-      "Meals as per MAP plan: Day 0 - Dinner; Day 1 to Day 6 - Breakfast & Dinner; Day 7 - Breakfast only.",
-      "Royal Enfield Himalayan (or equivalent) motorcycle from Day 1 to Day 6 as per itinerary."
+      "7 nights of accommodation across Leh, Nubra Valley, Pangong Tso and Hanle.",
+      "Royal Enfield Himalayan or equivalent motorcycle for the riding itinerary.",
+      "Inner Line Permits and required permissions for restricted areas, including Nubra, Pangong, Hanle and Umling La."
     ],
     "included": [
-      "7 Nights accommodation (Leh hotel + Nubra / Pangong / Hanle camps or guesthouses) on triple sharing basis; double occupancy for couples subject to availability. Additional charges will be applicable for single occupancy or double sharing.",
-      "Meals as per MAP plan: Day 0 - Dinner; Day 1 to Day 6 - Breakfast & Dinner; Day 7 - Breakfast only.",
-      "Royal Enfield Himalayan (or equivalent) motorcycle from Day 1 to Day 6 as per itinerary.",
-      "Fuel for the entire route as per the planned itinerary only.",
-      "Standard helmet and basic protective riding gear (knee & elbow guards).",
+      "7 nights of accommodation across Leh, Nubra Valley, Pangong Tso and Hanle.",
+      "Royal Enfield Himalayan or equivalent motorcycle for the riding itinerary.",
+      "Fuel for the entire planned riding route.",
+      "Standard helmet and basic protective riding gear, including knee and elbow guards.",
       "Experienced Driftmates trip leader and ride captain throughout the expedition.",
       "Dedicated mechanic support for basic on-route repairs.",
       "Backup vehicle for luggage support and emergency assistance.",
-      "Inner Line Permits and all required permissions for restricted areas including Nubra, Pangong, Hanle, and Umling La.",
-      "Oxygen cylinder and basic first aid support during the trip.",
-      "Airport pickup on arrival day and drop on departure day at fixed group timings only.",
-      "All sightseeing as mentioned in the detailed itinerary."
+      "Inner Line Permits and required permissions for restricted areas, including Nubra, Pangong, Hanle and Umling La.",
+      "Oxygen cylinder and basic first-aid support during the trip.",
+      "Airport pickup on arrival and drop on departure at fixed group timings.",
+      "Sightseeing mentioned in the detailed itinerary.",
+      "Breakfast and dinner as per the itinerary.",
+      "Accommodation note: Single occupancy upgrades can be arranged at an additional cost, subject to availability.",
+      "Meal plan: Dinner on Day 01; breakfast and dinner from Day 02 to Day 07; breakfast on Day 08."
     ],
     "notIncluded": [
-      "Airfare / train tickets to and from Leh.",
+      "Airfare or train tickets to and from Leh.",
       "Lunch on all days.",
-      "Personal expenses such as laundry, beverages, mineral water, snacks, tips, or shopping.",
-      "Entry tickets to monuments, monasteries, or attractions (if applicable).",
-      "Travel insurance (mandatory but not included in the package cost).",
-      "Any additional cost arising due to natural calamities, roadblocks, weather changes, or unforeseen circumstances.",
-      "Medical evacuation or hospitalization expenses.",
-      "Refundable bike security deposit (if applicable).",
-      "Cost of damages caused to the motorcycle during the trip.",
-      "Additional accommodation due to early arrival, late departure, or itinerary extension.",
-      "GST or applicable taxes if not included in the quoted package price.",
-      "Anything not specifically mentioned under “Inclusions”."
+      "Personal expenses such as laundry, beverages, mineral water, snacks, tips and shopping.",
+      "Entry tickets to monuments, monasteries or attractions, wherever applicable.",
+      "Travel insurance. It is mandatory but not included in the package cost.",
+      "Additional costs arising from natural calamities, roadblocks, weather changes or unforeseen circumstances.",
+      "Medical evacuation or hospitalisation expenses.",
+      "Refundable motorcycle security deposit, if applicable.",
+      "Costs of damage caused to the motorcycle during the trip.",
+      "Additional accommodation due to early arrival, late departure or itinerary extension.",
+      "GST or applicable taxes, if not included in the quoted package price.",
+      "Anything not specifically mentioned under What's Included."
     ],
-    "payment": [
-      "To confirm your booking, a minimum of 30% of the total trip cost must be paid at the time of booking.",
-      "The remaining 70% of the total amount must be cleared at least 30 days prior to the departure date.",
-      "In case the booking is made within 30 days of departure, 100% payment is required at the time of booking.",
-      "Failure to adhere to the payment schedule may result in automatic cancellation of the booking without prior notice, and applicable cancellation charges will apply."
-    ],
-    "cancellation": [
-      "The booking amount (30%) is non-refundable under all circumstances.",
-      "Cancellations made 30 days or more prior to the departure date will attract a cancellation charge of 20% of the total trip cost.",
-      "Cancellations made within 30 days of departure will attract 100% cancellation charges (no refund).",
-      "If the remaining balance payment is not cleared within the specified timeline, the booking will stand cancelled automatically and the amount paid will be forfeited without refund.",
-      "No refund will be provided for unused services, no-shows, or early exit from the trip."
-    ],
+    "payment": [],
+    "cancellation": [],
     "altitude": [],
+    "bestTime": {
+      "heading": "Best Time to Visit",
+      "intro": "This Ladakh motorcycle expedition is best planned from April to September. Each month offers a different experience on the high passes.",
+      "key": "April is generally not recommended for the complete motorcycle circuit. June to September is the main riding season.",
+      "months": [
+        { "m": "Jan", "tone": "plain" },
+        { "m": "Feb", "tone": "plain" },
+        { "m": "Mar", "tone": "plain" },
+        { "m": "Apr", "tone": "closed" },
+        { "m": "May", "tone": "quiet" },
+        { "m": "Jun", "tone": "open" },
+        { "m": "Jul", "tone": "open" },
+        { "m": "Aug", "tone": "open" },
+        { "m": "Sep", "tone": "open" },
+        { "m": "Oct", "tone": "plain" },
+        { "m": "Nov", "tone": "plain" },
+        { "m": "Dec", "tone": "plain" }
+      ],
+      "seasons": [
+        {
+          "title": "April to May",
+          "when": "Early Spring & Beginning of the Riding Season",
+          "tone": "quiet",
+          "d": "April marks the beginning of spring in Ladakh, but winter conditions can still prevail at higher altitudes. Leh begins to warm up, while Khardung La and other mountain routes may remain snow-covered or inaccessible. This month is generally not recommended for the complete motorcycle circuit.\nSnow begins to clear from the mountain roads in May, and the region gradually prepares for the summer season. Khardung La and the road towards Pangong may still face snow, ice and difficult road conditions."
+        },
+        {
+          "title": "June",
+          "when": "Start of the Main Season",
+          "tone": "open",
+          "d": "June is a good time to begin the expedition. Most major routes generally become accessible, and the valleys start turning green. Snow can still be seen around the higher passes, while daytime conditions become more comfortable for riding."
+        },
+        {
+          "title": "July to August",
+          "when": "Peak Summer",
+          "tone": "open",
+          "d": "July brings warmer days, green landscapes and active village life. Snowmelt can lead to stronger water crossings along the Shyok route, especially during the afternoon.\nAugust offers relatively warm daytime conditions and good opportunities to explore Nubra and the road towards Pangong and Hanle. It is also a busy travel month. Water crossings and occasional weather-related disruptions on approach roads should be considered while planning."
+        },
+        {
+          "title": "September",
+          "when": "Autumn Begins",
+          "tone": "open",
+          "d": "September is one of the most rewarding months for this journey. The skies are generally clearer, tourist crowds begin to reduce and the landscape takes on autumn colours.\nTemperatures drop, particularly at night and around high mountain passes, so warm riding gear is essential."
+        }
+      ]
+    },
+
+    "region": [
+      {
+        "t": "Leh and Sham Valley",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_8386-scaled.jpg",
+        "d": "Leh is the main town of Ladakh and sits in the upper Indus Valley at around 3,500 metres. It developed as an important stop along old trade routes connecting Tibet, Kashmir and Central Asia. Leh Palace, the old town and the surrounding monasteries reflect its history as a centre of trade and royal administration. Today, Leh remains the main base for travel across the region.\nWest of Leh, Sham Valley follows the Indus River through small settlements, agricultural fields and mountain slopes. Villages in this area depend on glacial water for growing barley, vegetables and other crops during the short summer season. The Hall of Fame offers an insight into Ladakh's military history, while Gurudwara Pathar Sahib and the confluence of the Indus and Zanskar rivers are important stops along this route. The landscape around Nimmu also shows how rivers have shaped the valleys and settlements of Ladakh."
+      },
+      {
+        "t": "Khardung La and Nubra Valley",
+        "img": "https://driftmates.com/photos/uploads/2026/02/IMG_7060-2048x1152.jpg",
+        "d": "North of Leh, the road climbs towards Khardung La before descending into Nubra Valley. The pass connects Leh with the northern valleys and has historically been part of the wider network of routes towards the Karakoram region.\nNubra is formed by the Shyok and Nubra rivers, which meet near the settlements of the valley. Compared with the dry mountain slopes around Leh, Nubra has wider stretches of cultivated land, villages and river terraces. Diskit is the main settlement and is known for Diskit Monastery, one of the important Buddhist centres in the valley.\nFurther towards Hunder, the landscape changes again. Sand dunes stretch between the mountains, creating a cold desert environment. The Bactrian camels found here are a reminder of the old trade connections that once passed through this region."
+      },
+      {
+        "t": "Shyok Valley and Pangong Tso",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg",
+        "d": "The Shyok River flows through a long and rugged valley in eastern Ladakh. Its name is often associated with the difficult terrain through which it travels. The route from Nubra towards Pangong follows sections of this river, passing through small settlements such as Agham and Shyok before reaching Durbuk and Tangtse.\nFurther east lies Pangong Tso, a high-altitude lake situated at approximately 4,350 metres. It stretches for more than 130 kilometres, with roughly one-third of its length lying within India and the remainder extending into Tibet. Unlike freshwater lakes, Pangong is a saline lake with no outlet to the sea. Its appearance changes throughout the day as sunlight and weather affect the colour of the water.\nThe villages along its southern shore, including Maan and Merak, are part of the wider Changthang region. Life here is closely connected to the seasonal conditions of the plateau, where livestock rearing and traditional village livelihoods remain important."
+      },
+      {
+        "t": "Chushul, Rezang La and Changthang",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_8386-scaled.jpg",
+        "d": "Beyond Pangong, the route enters Changthang, a high-altitude plateau extending across eastern Ladakh and into Tibet. The landscape is different from the narrow river valleys of western Ladakh. Here, open plains, saltwater lakes, mountain ridges and scattered settlements form the character of the region.\nChangthang is home to communities traditionally associated with pastoral life. The Changpa people have long moved with their livestock across these high-altitude grasslands. Their livelihoods are closely linked to sheep, goats and yaks, with pashmina wool being one of the region's best-known products. The harsh climate and limited growing season have shaped their way of life over generations.\nChushul is one of the important settlements along the eastern route. The area also holds a significant place in India's military history. At Rezang La, Indian soldiers of Charlie Company, 13 Kumaon, fought during the 1962 India–China War. The war memorial here commemorates their courage and sacrifice. It is an important historical stop and offers a deeper understanding of the region beyond its mountain landscape."
+      },
+      {
+        "t": "Hanle and Umling La",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg",
+        "d": "Hanle is a remote village in eastern Ladakh, located within the Changthang region. The village is known for Hanle Monastery, its traditional settlement and the wide open landscape surrounding it. Unlike the busier areas around Leh and Nubra, Hanle has a quieter village environment, with a close connection to the land and its seasonal conditions.\nThe region is also known for its exceptionally dark night skies. The Indian Astronomical Observatory, operated by the Indian Institute of Astrophysics, is located near Hanle. Its high altitude, dry atmosphere and low levels of artificial light make the area suitable for astronomical observation.\nFrom Hanle, our route takes us towards Umling La, at approximately 5,798 metres. The road crosses an exposed section of the eastern Ladakh plateau, where the landscape is largely made up of open plains, barren slopes and distant mountain ranges. The altitude and weather make this one of the most demanding parts of the expedition."
+      },
+      {
+        "t": "Chumathang and the Indus Valley",
+        "img": "https://driftmates.com/photos/uploads/2026/02/shey-palace.webp",
+        "d": "On the return towards Leh, the road passes through Chumathang, a small settlement along the Indus River. It is known for its natural hot springs, created by geothermal activity beneath the surface. Hot water emerges from the ground near the river, making this a distinctive stop along the route.\nAs we continue west, the Indus Valley gradually becomes wider and more settled. Villages, monasteries and agricultural land appear again along the riverbanks. Thiksey Monastery, located on a hillside overlooking the valley, is one of the region's prominent Buddhist monasteries. Its architecture and large complex reflect the importance of Buddhist religious institutions in Ladakh."
+      }
+    ],
+    "chapters": [],
     "faqs": [
       {
-        "q": "Do I need permits for Nubra, Pangong, Hanle, Umling La?",
-        "a": "Yes. Most inner-Ladakh areas beyond Leh including Nubra, Pangong, Hanle and Umling La approaches require an Inner Line Permit (ILP) / Protected Area Permit (PAP) depending on nationality and the exact route. Operators usually obtain these permits in advance, but you must carry original ID and the printed permit while traveling."
+        "q": "How many people will be part of the expedition?",
+        "a": "We keep the group limited to 15-20 people. A smaller group helps us manage the riding arrangements, support and daily coordination more effectively."
       },
       {
-        "q": "What documents are typically required for permits?",
-        "a": "Domestic travelers need a government ID (Aadhaar/passport/voter ID) and sometimes passport-style photos and personal details. Foreign nationals may need a PAP and additional approvals — always verify based on the passenger’s nationality and current local rules."
+        "q": "Do I need a motorcycle licence?",
+        "a": "Yes. You should carry a valid motorcycle driving licence and the required original identification documents. Your licence should be suitable for the motorcycle provided for the expedition."
       },
       {
-        "q": "What bike and riding experience do I need?",
-        "a": "Recommended bikes are mid-weight ADV machines (e.g., Royal Enfield Himalayan, KTM 390 Adventure, BMW G 310 GS). Riders should be comfortable with long mountain hours, narrow roads, and occasional off-road/gravel. Prior hill-riding experience is strongly advised."
+        "q": "Do I need prior motorcycle riding experience?",
+        "a": "Experience with geared motorcycles is important. Ladakh involves mountain roads, sharp bends, gravel sections, uneven surfaces and long riding days. Previous experience riding in hilly terrain is strongly recommended."
       },
       {
-        "q": "When do off-road / technical sections occur on the Umling La route?",
-        "a": "Most sealed / smoother roads are until the Leh approaches; sections toward Hanle, Umling La and parts of Changthang include long gravel, broken patches and high-altitude scree. Expect slower progress and technical riding near the high passes. (On-route conditions vary by season and maintenance.)"
+        "q": "When will I get the motorcycle?",
+        "a": "Motorcycles are provided from Day 02 to Day 07. Day 01 is reserved for arrival and acclimatisation. On Day 02, we begin with a shorter local ride through Sham Valley."
       },
       {
-        "q": "How high is Umling La and what altitude precautions are needed?",
-        "a": "Umling La sits at about 5,800M one of the world’s highest motorable passes. Proper acclimatization (rest day in Leh, gradual ascent), hydration, avoidance of alcohol, and monitoring for Acute Mountain Sickness (AMS) are essential. Operators typically carry oxygen and first-aid kits."
+        "q": "Is fuel included?",
+        "a": "Yes. Fuel for the planned expedition route from Day 02 to Day 07 is included."
       },
       {
-        "q": "Who is at risk and what happens if someone shows AMS symptoms?",
-        "a": "Anyone can get AMS, regardless of fitness. Mild symptoms require rest, hydration and descent if worsening. Serious cases need immediate descent and medical evacuation; reputable operators have protocols and oxygen support, and advise emergency evacuation insurance."
+        "q": "Will there be a backup vehicle?",
+        "a": "Yes. A backup vehicle accompanies the expedition for luggage support and assistance. It also provides additional support if a rider faces a mechanical or other difficulty along the route."
       },
       {
-        "q": "How is fuel availability on the Leh–Umling La route?",
-        "a": "Fuel pumps are available in Leh and a few larger nodes (e.g., Karu). Beyond Leh, petrol/diesel availability is limited and remote stretches have little or no fuel. Carry extra approved fuel cans or ensure your operator's backup vehicle can carry fuel for remote legs. Plan refuels carefully."
+        "q": "What happens if my motorcycle breaks down?",
+        "a": "Our mechanic support will assist with basic on-route repairs. If a motorcycle cannot continue, the team will coordinate the next steps with the local rental partner and backup support. The response will depend on the location and nature of the breakdown."
       },
       {
-        "q": "What kind of accommodation and food should I expect?",
-        "a": "Leh: comfortable hotels. Nubra / Pangong / Hanle / Umling La approaches: basic guesthouses or camps; food is simple and local. Don’t expect luxury in remote spots plan for rustic, warm, filling meals. (Operators usually provide meal plan details.)"
+        "q": "Are permits included in the expedition?",
+        "a": "Yes. The required Inner Line Permits and planned area permissions for Nubra, Pangong, Hanle and Umling La are arranged as part of the expedition. Riders must provide the required identification documents in advance so that the team can complete the necessary formalities."
       },
       {
-        "q": "What emergency support is realistic in remote areas?",
-        "a": "Remote Ladakh requires contingency planning: group support vehicle, mechanic, oxygen, and a plan for helicopter evacuation when necessary. Evacuation requires coordination with authorities and can be costly; travel insurance covering high-altitude evacuation is strongly recommended."
+        "q": "Is the Chushul and Rezang La route open during the expedition?",
+        "a": "The Chushul and Rezang La route is planned as part of our expedition during the scheduled travel period. The required permissions and local access arrangements will be coordinated by our team. As with all border-area routes, the final movement remains subject to instructions from the authorities. The expedition leader may decide to turn back if conditions are unsafe. Reaching the pass is never more important than the safety of the riders."
       },
       {
-        "q": "What are the main weather & road closure risks?",
-        "a": "Snow, landslides, sudden storms and army/security advisories can close routes unexpectedly. Umling La access is weather- and security-dependent; check current road and permit status before departure and be prepared for on-route changes."
+        "q": "How do we prepare for the altitude?",
+        "a": "The expedition begins with two nights in Leh before the longer riding days. This provides time for acclimatisation and a gradual introduction to riding at altitude. Drink enough water, avoid alcohol and strenuous activity during the initial days, and inform the trip leader immediately if you experience symptoms such as headache, nausea, dizziness or unusual breathlessness."
       },
       {
-        "q": "Are ATMs available en route?",
-        "a": "ATMs exist in Leh and larger towns; after Leh, ATM access is very limited. Carry sufficient cash for remote sections and personal expenses. From Rs 40,000.00 Original price was: Rs 40,000.00. Rs 35,500.00 Current price is: Rs 35,500.00."
+        "q": "What meals are included?",
+        "a": "Breakfast and dinner are included as per the itinerary. Lunch, snacks, beverages and personal food expenses are not included."
+      },
+      {
+        "q": "Is mobile connectivity available throughout the route?",
+        "a": "Mobile connectivity is limited in several parts of Ladakh, particularly around remote sections of Changthang, Hanle and Umling La. Network availability depends on your operator and location. Do not rely on continuous mobile data or phone connectivity during the expedition."
+      },
+      {
+        "q": "Will ATMs be available along the route?",
+        "a": "ATMs are limited outside Leh, and connectivity or cash availability may vary. We recommend carrying sufficient cash from Leh for personal expenses during the expedition."
+      },
+      {
+        "q": "Can solo travellers join?",
+        "a": "Yes. Solo travellers are welcome. You can join the group independently and share the expedition with other riders."
+      },
+      {
+        "q": "Is travel insurance required?",
+        "a": "Yes. We strongly recommend comprehensive travel insurance that covers motorcycle riding, high-altitude travel, emergency medical treatment and evacuation. Check that your policy specifically covers the activities and altitude involved in this expedition."
+      },
+      {
+        "q": "Can I leave the expedition before it ends?",
+        "a": "You should plan to remain with the group for the complete itinerary. If an emergency or personal situation requires you to leave early, inform the expedition leader. Any additional arrangements or unused services will be handled according to the applicable booking terms."
       }
     ],
     "days": [
       {
-        "n": "Day 1",
+        "n": "Day 01",
         "t": "Arrival in Leh",
-        "d": "You arrive at Leh airport, check in and take the day easy. At this altitude, rest is not optional, it is the plan.\nDrink plenty of water, avoid doing too much, and let your body settle in.\nIn the evening, take a slow walk through Leh Market, visit Leh Palace and head up to Shanti Stupa for sunset over the mountains.\nFirst night in Leh. Get a good sleep because tomorrow the riding starts and these roads deserve your full attention."
+        "d": "Arrival and acclimatisation\nYour expedition begins in Leh, the main town of Ladakh, situated in the upper Indus Valley at approximately 3,500 metres above sea level.\nOn arrival at Kushok Bakula Rimpochee Airport, our team will receive you and transfer you to the hotel. The rest of the day is reserved for rest and acclimatisation. Flying into Leh means a rapid change in altitude, so it is important to give your body time to adjust.\nThere is no scheduled riding or sightseeing today. Settle into your accommodation, eat light meals and keep yourself hydrated. Avoid strenuous activity, alcohol and unnecessary exertion.\nMeals: Dinner\nOvernight stay: Leh"
       },
       {
-        "n": "Day 2",
-        "t": "Leh to Sham Valley",
-        "d": "After breakfast we ride out to Sham Valley, a great first day on the road with a mix of history and scenery.\nWe stop at the Zanskar and Indus confluence, where two rivers meet in a striking clash of colours.\nWe visit the Hall of Fame, a museum honouring the Indian Army's operations in Ladakh. Worth the stop.\nWe check out Magnetic Hill, where your bike appears to roll uphill on its own. Good story for later.\nWe visit Gurudwara Pathar Sahib, a peaceful gurudwara sitting quietly in the mountains.\nWe ride back to Leh for dinner and rest.\nTomorrow we cross Khardung La and ride into Nubra Valley. It is a big one."
+        "n": "Day 02",
+        "t": "Leh to Sham Valley and Back",
+        "d": "Local exploration ride through the Indus Valley\nAfter breakfast, we get on our motorcycles and head west from Leh towards Sham Valley. This first ride is planned as a local exploration of the region, combining important historical landmarks with the landscapes around the Indus and Zanskar rivers.\nOur first stop is the Hall of Fame, a museum maintained by the Indian Army. Its galleries document the history of military operations in Ladakh and pay tribute to the soldiers who have served in the region.\nWe continue towards Gurudwara Pathar Sahib, a place of worship maintained by the Indian Army. Located along the highway and surrounded by mountains, the gurudwara holds religious significance and is associated with the visit of Guru Nanak Dev Ji to the region.\nFurther along the route, we stop at Magnetic Hill, known for the optical illusion that makes vehicles appear to move uphill on a seemingly level stretch of road.\nOur final major stop is the confluence of the Indus and Zanskar rivers near Nimmu. Here, the two rivers meet beneath the surrounding mountain slopes, creating a distinct contrast in the colour of their waters.\nAfter exploring these places, we ride back to Leh. The evening is kept free to rest and prepare for the longer riding days ahead.\nMeals: Breakfast and dinner\nOvernight stay: Leh"
       },
       {
-        "n": "Day 3",
+        "n": "Day 03",
         "t": "Leh to Nubra Valley via Khardung La",
-        "d": "After breakfast we head up to Khardung La, one of the most famous high-altitude passes in the world. The ride up is tough and the view from the top makes every bit of it worth it.\nWe come down into Nubra Valley, where the landscape shifts from rocky mountain to wide open valley with actual sand dunes..\nCheck into your camp / guesthouse, walk around the dunes, and take the evening easy.\nNubra is the kind of place that surprises you. Step outside tonight and look at the sky, you’ll be amazed!"
+        "d": "Crossing one of Ladakh's best-known mountain passes\nApprox. 120–130 km · 5–6 hours riding\nAfter breakfast, we begin riding north from Leh towards Nubra Valley, crossing Khardung La, one of Ladakh's most recognised mountain passes.\nThe road climbs through a series of mountain bends, with the landscape becoming increasingly rugged as we approach the pass. At approximately 5,359 metres, Khardung La offers our first experience of high-altitude riding on this expedition. We make a short stop at the top before beginning the descent towards North Pullu.\nAs we move further into Nubra Valley, the landscape begins to open up. The route follows the river valleys towards Diskit and Hunder, where green agricultural fields, small settlements and stretches of cold desert sand sit against the surrounding mountains.\nDepending on our arrival time, we may visit the Hunder sand dunes before checking into our accommodation.\nMeals: Breakfast and dinner\nOvernight stay: Nubra Valley"
       },
       {
-        "n": "Day 4",
-        "t": "Nubra Valley to Pangong Tso",
-        "d": "We leave early and ride to Pangong Tso along the Shyok River route, winding through small villages and mountain views the whole way.\nPangong is a saltwater lake at 4,350M that changes colour through the day, deep blue, turquoise, and almost silver depending on the light. Keep your camera out.\nCheck into your camp by the lake and spend the evening however you like.\nSunset at Pangong is something you will not forget easily. Rest well tonight because tomorrow we ride deeper into the east."
+        "n": "Day 04",
+        "t": "Nubra Valley to Pangong Tso via Shyok Valley",
+        "d": "Following the Shyok River towards the high-altitude lake\nApprox. 150–170 km · 5–7 hours riding\nLeaving Nubra Valley, we take the route towards the Shyok River and continue east through one of the most striking river valleys in Ladakh.\nThe road passes through remote mountain terrain, following sections of the Shyok River through the settlements around Agham and Shyok. This is a day of changing landscapes, with long valley stretches, rugged slopes and occasional views of the river running alongside the road.\nWe continue towards Durbuk and Tangtse before taking the road to Pangong Tso. As we approach the lake, the surrounding mountains open up to reveal a long stretch of water extending towards the eastern horizon.\nPangong Tso is a high-altitude lake shared between India and the Tibet Autonomous Region. Its appearance changes with the light, shifting between shades of blue, turquoise and grey.\nWe reach our accommodation near the lake and spend the evening in the surroundings of Pangong.\nMeals: Breakfast and dinner\nOvernight stay: Pangong Tso\nRoute note: The Shyok route is dependent on road conditions and local access. An alternative route may be required if the road is closed."
       },
       {
-        "n": "Day 5",
-        "t": "Pangong Tso to Hanle via Rezang La",
-        "d": "Wake up early and catch the morning light on Pangong Tso. It looks different at sunrise and you will not want to miss it.\nWe ride to Hanle, one of the most remote villages in Ladakh, known for its clear night skies and almost no light pollution.\nOn the way we stop at Rezang La War Memorial, a tribute to the soldiers who fought here in 1962. A quiet and powerful place.\nCheck into your guesthouse in Hanle and take the evening slow.\nHanle at night is something else. Tonight might be the first time you see the Milky Way clearly."
+        "n": "Day 05",
+        "t": "Pangong Tso to Hanle via Chushul and Rezang La",
+        "d": "Riding into the remote Changthang plateau\nApprox. 160–200 km · Long riding day\nToday we travel further east into Changthang, a high-altitude region known for its open plains, mountain ridges and widely scattered settlements.\nWe leave Pangong Tso and follow the southern side of the lake through the villages of Maan and Merak before continuing towards Chushul. The landscape here is more open and remote, with long stretches of road connecting small settlements across the plateau.\nOne of the important stops along the way is the Rezang La War Memorial. The memorial commemorates the soldiers of Charlie Company, 13 Kumaon, who fought in the Battle of Rezang La during the 1962 India–China War. It is an important historical site and a place to pause and understand the events that shaped this region.\nFrom here, we continue towards Hanle, a remote village known for its traditional settlement, high-altitude surroundings and remarkably dark night skies. Hanle is also home to the Indian Astronomical Observatory, an important astronomical research facility.\nWe check in at our local accommodation and spend the evening in Hanle.\nMeals: Breakfast and dinner\nOvernight stay: Hanle\nRoute note: This route passes through a sensitive border region. The Chushul and Rezang La sections depend on current permissions and access rules. The exact route must be confirmed before departure."
       },
       {
-        "n": "Day 6",
-        "t": "Umling La Excursion",
-        "d": "Today we ride to Umling La at about 5,800M, one of the highest motorable roads in the world. The air is thin, the road gets technical near the top, and getting there feels like a proper achievement.\nTake it all in at the top. Sit for a bit, take photos, and let the moment settle.\nWe ride back to Hanle for dinner and rest.\nNot many people get to say they rode to Umling La. You just did."
+        "n": "Day 06",
+        "t": "Hanle to Umling La and Back",
+        "d": "Riding to one of the world's highest motorable mountain passes\nToday takes us to the highest point of the expedition.\nWe leave Hanle and ride towards Umling La, travelling across the remote plateau of eastern Ladakh. The road gradually gains altitude, passing through a landscape of open plains, barren ridges and distant mountain ranges.\nAt approximately 5,798 metres, Umling La is among the highest motorable mountain passes in the world. The altitude makes this a demanding ride, and the conditions can change quickly. As we approach the pass, riders may notice the effects of the thin air, and the final section can be particularly challenging.\nWe keep the stop at the pass brief before beginning our descent towards Hanle. The ride will proceed only if road conditions, weather, permissions and the group's health allow. Our expedition leader may decide to turn back if conditions become unsafe.\nWe return to Hanle for the night.\nMeals: Breakfast and dinner\nOvernight stay: Hanle\nSafety note: Reaching Umling La is not guaranteed. The expedition leader's decision on whether to continue will always take priority over reaching the pass."
       },
       {
-        "n": "Day 7",
+        "n": "Day 07",
         "t": "Hanle to Leh via Chumathang",
-        "d": "We start the ride back to Leh and stop at Chumathang Hot Springs on the way. Soak your legs in naturally heated water in the middle of open wilderness. It is as good as it sounds.\nWe also stop at Thiksey Monastery, one of Ladakh's most beautiful monasteries sitting on a hilltop with views of the whole valley.\nWe arrive back in Leh by evening for a farewell dinner with the group.\nLast night in Leh. The whole trip is fresh in your head and there is a lot to talk about over dinner."
+        "d": "Returning through the Changthang plateau and Indus Valley\nApprox. 250–270 km · 7–9 hours riding\nAfter breakfast, we leave Hanle and begin the return journey towards Leh.\nThe road takes us through the open landscapes of Changthang before joining the Indus Valley route. As we travel west, the terrain gradually changes from the wide, high-altitude plains around Hanle to the river valley and mountain slopes closer to Leh.\nWe plan a stop at Chumathang, a small settlement known for its natural hot springs along the Indus River. The geothermal activity in this area makes it an interesting stop during the return ride.\nFrom Chumathang, we continue towards Leh. If the group reaches with enough time and road conditions permit, we may also visit Thiksey Monastery. Located on a hill overlooking the Indus Valley, the monastery is known for its traditional architecture and multi-level complex.\nWe reach Leh by evening and check in for our final night.\nMeals: Breakfast and dinner\nOvernight stay: Leh"
       },
       {
-        "n": "Day 8",
+        "n": "Day 08",
         "t": "Departure from Leh",
-        "d": "One last breakfast in Leh before you check out and head to the airport.\nThe trip ends here, but the passes, the lakes, the empty roads and the stars above Hanle, that part stays with you.\nHigh passes. Empty roads. Skies full of stars. And the kind of riding that reminds you why you started."
+        "d": "The expedition concludes\nAfter breakfast, check out from the hotel and transfer to Leh Airport according to your flight schedule.\nYour expedition concludes in Leh after eight days of riding through Ladakh's high mountain passes, river valleys, lakes and remote settlements.\nMeals: Breakfast"
       }
     ]
   },
   {
     "slug": "bhutan",
     "source": "bhutan-tour-package",
-    "title": "Bhutan Tour Package",
+    "title": "Kingdom of Bhutan",
+    "subtitle": "A journey through the valleys, monasteries and mountain landscapes of the Kingdom of Bhutan",
     "destination": "Bhutan",
     "place": "bhutan",
-    "kind": "Backpacking · Biking",
-    "nights": "7 Nights 8 Days",
-    "group": "15 to 20 people",
+    "kind": "Road Journey · Culture · Hiking",
+    "nights": "7 Nights | 8 Days | Bagdogra to Bagdogra",
     "price": 60000,
     "was": 70000,
-    "pickup": "Bagdogra Airport, Siliguri, West Bengal 734421",
-    "season": "The best windows are March to May and September to November.",
+    "pickup": "Bagdogra Airport",
+    "route": "Bagdogra → Phuentsholing → Thimphu → Punakha → Phobjikha → Punakha → Paro → Phuentsholing → Bagdogra",
+    "season": "March to May and September to November are strong choices for this itinerary.",
+    "overviewTitle": "The Journey",
+    "regionStyle": "cards",
+    "regionKicker": "Bhutan",
+    "regionHeading": "Understanding the Destinations",
+    "mealCodes": true,
+    "coverPanels": true,
+    "itineraryHeading": "8 days on the road",
+    "reading": "",
+    "closing": "",
     "terms": [],
     "image": "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
     "gallery": [
@@ -178,195 +287,522 @@ export const journeys = [
       "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
       "https://driftmates.com/photos/uploads/2026/09/d9cbd1d5-0e2a-46d4-82ce-ad740feeb6d1-scaled.jpg"
     ],
-    "summary": "Bhutan is not just a destination, it’s a different pace of life. This journey is designed to take you through the country in a smooth and well-paced way, without feeling rushed.",
-    "overview": "Bhutan is not just a destination, it’s a different pace of life. This journey is designed to take you through the country in a smooth and well-paced way, without feeling rushed.\nStarting from Bagdogra, the route gradually shifts from the plains into the mountains, easing you into Bhutan’s landscapes. Over the next few days, you travel across Thimphu, Punakha, Phobjikha, and Paro — covering a complete circuit of valleys, passes, monasteries, and cultural landmarks.\nThe experience balances travel and exploration. Key highlights include Dochula Pass, Punakha Dzong, and the iconic Tiger’s Nest Monastery, along with time to simply take in the surroundings.\nAll travel is managed in a comfortable vehicle, supported by a Trip Captain and a local guide.\nThis trip is ideal for those who want to experience Bhutan fully, without the need for biking, while still following the same route and overall journey.",
+    "summary": "Bhutan offers a distinctive experience of the Himalayas, where mountain landscapes, Buddhist traditions and everyday life remain closely connected.",
+    "overview": "Bhutan offers a distinctive experience of the Himalayas, where mountain landscapes, Buddhist traditions and everyday life remain closely connected. Its valleys are home to centuries-old monasteries, traditional settlements and architectural landmarks that continue to reflect the country's cultural identity.\nThis journey begins in Bagdogra, travelling through the tea-growing landscapes of North Bengal before crossing the border into Bhutan at Phuentsholing. From here, the road leads towards Thimphu, the country's capital, before continuing across the mountain landscapes of Dochula Pass into the fertile Punakha Valley.\nExplore important religious landmarks, traditional architecture and the river landscapes that define this part of Bhutan. A day excursion to Phobjikha introduces a different side of the country, with its expansive valley, quiet settlements and seasonal habitat of the black-necked crane.\nThe journey then continues to Paro, where the surrounding mountains provide the setting for one of Bhutan's most celebrated landmarks, Taktsang Monastery. The hike to Tiger's Nest, positioned dramatically against a forested cliffside, offers a memorable experience towards the end of the journey.\nOver eight days, the route brings together Bhutan's cultural heritage, mountain roads and distinctive landscapes, allowing travellers to experience several important regions of western Bhutan.",
     "highlights": [
-      "Group pickup and drop from Bagdogra Airport in a comfortable SUV or Tempo Traveller",
-      "BS6 Royal Enfield Himalayan provided for the riding itinerary",
-      "Fuel included for the complete riding circuit starting and ending at Phuentsholing"
+      "7 nights of accommodation in hotels or similar properties on a twin-sharing basis",
+      "Dedicated group vehicle for all transfers and sightseeing as per the itinerary",
+      "Bhutan Government-approved local guide and Bhutan's Sustainable Development Fee (SDF)"
     ],
     "included": [
-      "Airport Transfers:",
-      "Group pickup and drop from Bagdogra Airport in a comfortable SUV or Tempo Traveller",
-      "Motorbike (if opted):",
-      "BS6 Royal Enfield Himalayan provided for the riding itinerary",
-      "Fuel for Ride:",
-      "Fuel included for the complete riding circuit starting and ending at Phuentsholing",
-      "Riding Gear Support:",
-      "Helmet, riding jacket (Level-2), knee and elbow guards",
-      "Note: Riders are advised to carry personal gear for better comfort and fit",
-      "Full Ride Assistance:",
-      "Dedicated backup vehicle, mechanical support, and essential spare parts available throughout the journey",
-      "On-Ground Team:",
-      "Experienced Trip Captain, local Bike Marshal, and a certified English-speaking Bhutanese guide",
-      "Local Transport:",
-      "Toyota Hiace / Coaster vehicle for sightseeing and non-riding movements",
-      "Stay Arrangement: - 2 nights in Phuentsholing",
-      "2 nights in Paro",
-      "1 night each in Thimphu, Phobjikha, and Punakha",
-      "Meals Included (MAP Plan):",
-      "Total 14 meals",
-      "Day 0: Dinner",
-      "Day 1 to Day 6: Breakfast & Dinner",
-      "Day 7: Breakfast",
-      "Permits & Formalities:",
-      "All Bhutan entry permits, route permits, and riding endorsements handled by the team",
-      "Sustainable Development Fee (SDF – ₹1200 per person per night) included",
-      "Operational Costs:",
-      "Driver allowances, toll taxes, and parking charges",
-      "Basic Safety Support:",
-      "First aid kit available with the team throughout the trip"
+      "7 nights of accommodation in hotels or similar properties on a twin-sharing basis",
+      "Pickup and drop-off transfers from Bagdogra Airport",
+      "Dedicated group vehicle for all transfers and sightseeing as per the itinerary",
+      "Vehicle services will operate according to the planned itinerary",
+      "Vehicle and driver services will be available between 8:00 AM and 6:00 PM, with a one-hour lunch break.",
+      "Emergency vehicle assistance will be provided whenever required.",
+      "Daily breakfast and dinner throughout the journey (MAP meal plan).",
+      "Bhutan Government-approved local guide for sightseeing and assistance.",
+      "Bhutan's Sustainable Development Fee (SDF).",
+      "Local market visit of approximately 1–2 hours."
     ],
     "notIncluded": [
-      "GST (5%) and TCS (2%) applicable as per government norms",
-      "Any travel to/from Bagdogra other than the scheduled group pickup and drop",
-      "Lunch and any meals not mentioned under inclusions",
-      "Personal expenses such as shopping, tips, laundry, or beverages",
-      "Monument entry fees and any activity charges not specified",
-      "Additional costs due to delays, route changes, or unforeseen situations such as weather conditions, landslides, or roadblocks",
-      "Extra accommodation or meals arising due to personal delays or travel disruptions",
-      "Traffic fines or penalties during the ride (to be borne by the rider)",
-      "Bike-related liabilities: - Cost of damages or spare parts if the bike is mishandled or involved in an accident",
-      "Recovery or towing charges in case the bike becomes non-operational during the ride",
-      "Any additional cost arising due to changes in Bhutan–India travel or tourism policies",
-      "Any service or facility not specifically mentioned under inclusions",
-      "Refundable Security Deposit:",
-      "₹5,000 per bike (refunded within 6 working days after the trip, subject to no damage or part replacement)"
+      "Airfare, train fare or bus fare to and from Bagdogra.",
+      "Entry fees to monasteries, museums, monuments and other sightseeing attractions.",
+      "Lunch, snacks, beverages and meals other than those mentioned under inclusions.",
+      "Room service, laundry and domestic or international telephone charges.",
+      "Additional sightseeing or extra vehicle usage beyond the planned itinerary.",
+      "Personal expenses such as shopping, tips and porterage.",
+      "Passport-related services and documentation expenses.",
+      "Any service, activity or expense not specifically mentioned under inclusions."
     ],
     "payment": [],
-    "cancellation": [
-      "Cancellation Charges",
-      "60+ Days Before Departure",
-      "Cancellation Charges: No charges",
-      "Booking Amount: Refunded as Credit Note",
-      "Remaining Amount: Full refund (excluding booking amount)",
-      "59 – 46 Days Before Departure",
-      "Cancellation Charges: 25% of total trip cost",
-      "Booking Amount: Adjusted in deduction",
-      "Remaining Amount: Refund after 25% deduction",
-      "45 – 31 Days Before Departure",
-      "Cancellation Charges: 50% of total trip cost",
-      "Booking Amount: Adjusted in deduction",
-      "Remaining Amount: Refund after 50% deduction",
-      "30 – 0 Days Before Departure",
-      "Cancellation Charges: 100% of total trip cost",
-      "Booking Amount: Non-refundable",
-      "Remaining Amount: No refund",
-      "Additional Terms",
-      "Credit Note:",
-      "Booking amount (where applicable) is issued as a credit note.",
-      "It is valid for 1 year from the date of issue and can be used for any future trip.",
-      "GST:",
-      "Non-refundable under all circumstances.",
-      "Refund Timeline:",
-      "Processed within 5–7 working days to the original payment method.",
-      "Partial Refunds:",
-      "Calculated after deducting booking amount and applicable cancellation charges.",
-      "Remaining Amount:",
-      "Refund is applicable only on the amount paid over and above the booking amount.",
-      "Force Majeure:",
-      "In case of situations like natural calamities, roadblocks, policy changes, or similar events, standard cancellation terms may not apply.",
-      "Batch Shifting",
-      "Batch shifting is subject to availability and approval.",
-      "Applicable charges may apply depending on the time of request.",
-      "Important Terms",
-      "Credit Note",
-      "The booking amount (in case of eligible cancellations) will be issued as a credit note.",
-      "It can be used for any future trip with us.",
-      "No expiry on credit notes.",
-      "GST",
-      "GST once charged is non-refundable under all circumstances.",
-      "Refund Timeline",
-      "Eligible refunds will be processed to the original payment method within 5–7 working days.",
-      "Partial Refunds",
-      "Any partial refund is calculated after deducting: - Booking amount",
-      "Applicable cancellation charges",
-      "Remaining Amount Calculation",
-      "Refunds are calculated only on the amount paid over and above the booking amount.",
-      "Force Majeure / Emergency Cases",
-      "In case of unforeseen situations such as natural disasters, roadblocks, political unrest, pandemics, or similar events,",
-      "the standard cancellation policy may not apply.",
-      "In such cases, decisions will be taken based on ground conditions and company policy at that time."
-    ],
+    "cancellation": [],
     "altitude": [],
+    "region": [
+      {
+        "t": "Thimphu – The capital of Bhutan",
+        "img": "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
+        "d": "Set within a broad Himalayan valley, Thimphu is the political and administrative centre of Bhutan. Its landscape combines traditional Bhutanese architecture, Buddhist monasteries, government institutions and everyday urban life.\nThe city's landmarks, including Buddha Dordenma and Tashichho Dzong, offer an introduction to Bhutan's religious and cultural identity.\nThimphu is also an important place to understand how the country balances its traditional way of life with contemporary development."
+      },
+      {
+        "t": "Punakha – The historic river valley",
+        "img": "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
+        "d": "Located at a lower elevation than Thimphu, Punakha is known for its warmer climate, fertile agricultural land and river landscapes.\nThe Pho Chhu and Mo Chhu rivers meet here, creating the setting for Punakha Dzong. The valley has played an important role in Bhutan's political and religious history and served as the country's former capital.\nIts traditional settlements, cultivated fields and riverside landscapes make it an important part of the journey."
+      },
+      {
+        "t": "Phobjikha – The highland valley",
+        "img": "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
+        "d": "Phobjikha is a broad glacial valley situated in the Wangdue Phodrang district. Its open grasslands, surrounding forests and scattered settlements give it a different character from Bhutan's more populated valleys.\nIt is particularly important as a winter habitat for the black-necked crane, which migrates from the Tibetan Plateau. The Gangtey region is also an important centre of Buddhist tradition.\nThe valley's landscape and conservation significance make it one of the distinctive natural destinations of western Bhutan."
+      },
+      {
+        "t": "Paro – A valley of monasteries and traditions",
+        "img": "https://driftmates.com/photos/uploads/2026/09/d9cbd1d5-0e2a-46d4-82ce-ad740feeb6d1-scaled.jpg",
+        "d": "Paro is one of Bhutan's most culturally significant valleys. Traditional houses, cultivated fields, monasteries and historic dzongs form much of its landscape.\nThe valley is home to Taktsang Monastery, commonly known as Tiger's Nest, which occupies a dramatic position on a mountainside above Paro.\nIts religious significance and distinctive setting make it one of Bhutan's most important pilgrimage destinations."
+      },
+      {
+        "t": "Dochula Pass – A mountain crossing",
+        "img": "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
+        "d": "Dochula Pass connects the Thimphu and Punakha regions and sits at approximately 3,100 metres above sea level.\nThe pass is known for the 108 Druk Wangyal Chortens, constructed in memory of Bhutanese soldiers. It is also an important viewpoint, with the surrounding Himalayan ranges visible on clear days."
+      },
+      {
+        "t": "The cultural significance of Bhutanese Dzongs",
+        "img": "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
+        "d": "Dzongs are among the most recognisable architectural features of Bhutan. These fortified structures traditionally served as administrative centres, religious institutions and places of community importance.\nTheir architecture is characterised by large courtyards, whitewashed walls, timber windows and intricately decorated interiors.\nPunakha Dzong, Tashichho Dzong and Simtokha Dzong provide different perspectives on this important part of Bhutanese architectural heritage."
+      }
+    ],
+    "bestTime": {
+      "heading": "Best Time to Visit Bhutan",
+      "intro": "Bhutan's landscapes change considerably throughout the year. The best time for this journey depends on weather, road conditions, mountain visibility and the experiences travellers wish to prioritise.",
+      "key": "Our recommendation: March to May and September to November are strong choices for this itinerary. Travellers particularly interested in seeing black-necked cranes should consider November to February, subject to seasonal conditions.",
+      "months": [
+        { "m": "Jan", "tone": "quiet" },
+        { "m": "Feb", "tone": "quiet" },
+        { "m": "Mar", "tone": "open" },
+        { "m": "Apr", "tone": "open" },
+        { "m": "May", "tone": "open" },
+        { "m": "Jun", "tone": "quiet" },
+        { "m": "Jul", "tone": "quiet" },
+        { "m": "Aug", "tone": "quiet" },
+        { "m": "Sep", "tone": "open" },
+        { "m": "Oct", "tone": "open" },
+        { "m": "Nov", "tone": "open" },
+        { "m": "Dec", "tone": "quiet" }
+      ],
+      "seasons": [
+        {
+          "title": "March to May – Spring",
+          "tone": "open",
+          "d": "Spring brings flowering rhododendrons, greener hillsides and generally pleasant conditions for exploring the valleys.\nIt is a particularly appealing season for cultural sightseeing, mountain landscapes and outdoor exploration."
+        },
+        {
+          "title": "June to August – Monsoon",
+          "tone": "quiet",
+          "d": "The monsoon brings rainfall across much of Bhutan. Valleys become lush and green, but heavy showers can affect road conditions, visibility and outdoor activities.\nTravellers should allow flexibility in their schedules during this period."
+        },
+        {
+          "title": "September to November – Autumn",
+          "tone": "open",
+          "d": "Autumn is one of the most popular periods for travelling through Bhutan. Following the monsoon, the skies often become clearer, making this a rewarding season for mountain views, photography and cultural exploration."
+        },
+        {
+          "title": "December to February – Winter",
+          "tone": "quiet",
+          "d": "Winter brings colder temperatures, particularly in Thimphu and the higher valleys.\nPhobjikha becomes especially interesting during this period as black-necked cranes arrive for their winter migration. Snowfall and cold conditions may affect some mountain routes."
+        }
+      ]
+    },
+    "planning": {
+      "heading": "Travel Information",
+      "items": [
+        {
+          "t": "Entry requirements and permits",
+          "d": "Entry requirements depend on the traveller's nationality.\nIndian nationals: Indian citizens require a Bhutan entry permit. A valid Indian passport or Voter ID card is required for adults. Entry permits can be arranged online or at the designated immigration point in Phuentsholing.\nInternational travellers: Most international travellers require an approved Bhutan e-visa before arrival. Bangladesh and Maldives nationals follow separate visa arrangements.\nThe necessary documents and entry requirements should be confirmed before departure."
+        },
+        {
+          "t": "Sustainable Development Fee (SDF)",
+          "d": "Bhutan charges a Sustainable Development Fee to support environmental conservation, cultural preservation and sustainable development.\nThe applicable fee depends on the traveller's nationality and age. It is calculated per person, per night and should be considered separately when planning the package cost."
+        }
+      ]
+    },
+    "chapters": [],
     "faqs": [
       {
-        "q": "Is Bhutan safe for a bike trip?",
-        "a": "Yes, Bhutan is one of the safest countries to ride in. Roads are disciplined, traffic is minimal, and locals are respectful. With our crew, backup vehicle, and on-ground support, the ride stays well-managed throughout."
+        "q": "Do Indian citizens need a visa to visit Bhutan?",
+        "a": "Indian citizens do not require a visa but must obtain an entry permit. A valid Indian passport or Voter ID card is required for adults. Entry requirements for children differ according to age."
       },
       {
-        "q": "Do I need permits for this trip?",
-        "a": "Yes, permits are mandatory to enter and travel within Bhutan. You don’t need to worry about the process—our team handles all permits and documentation for you."
+        "q": "Can international travellers join this Bhutan journey?",
+        "a": "Yes. International travellers are welcome, subject to the applicable visa and entry requirements. Most international visitors must obtain an e-visa before arrival."
       },
       {
-        "q": "What is the best time to do this ride?",
-        "a": "The best windows are March to May and September to November. Clear skies, stable weather, and the best road conditions. Monsoon months (June to August) are usually avoided due to landslides and slippery sections."
+        "q": "Where does the journey begin and end?",
+        "a": "The journey begins and ends at Bagdogra Airport in West Bengal, India. The Bhutan road journey starts and finishes at Phuentsholing."
       },
       {
-        "q": "What level of riding experience is required?",
-        "a": "You should be comfortable riding on mountain roads with turns, elevation gain, and long riding hours. The roads in Bhutan are good, but the terrain demands basic control and confidence on hills."
+        "q": "How many nights are included in this itinerary?",
+        "a": "The journey includes seven hotel nights: two in Phuentsholing, one in Thimphu, two in Punakha and two in Paro."
       },
       {
-        "q": "What all is included in the trip?",
-        "a": "Bike with fuel Backup vehicle Mechanic & ride support Trip leader / marshal Stay & meals Permits & logisticsEverything required to keep the ride smooth and hassle-free is taken care of."
+        "q": "What is the Sustainable Development Fee?",
+        "a": "The SDF is a government levy collected from visitors to support Bhutan's sustainable development, environmental conservation and cultural preservation. The amount depends on nationality and age and is calculated per night."
       },
       {
-        "q": "Can I bring my own bike?",
-        "a": "Yes, it’s possible. But it involves additional documentation, permits, and approvals. Most riders prefer using our bikes to avoid that process and keep things simple."
+        "q": "Is this itinerary suitable for families?",
+        "a": "Yes. Most of the journey involves comfortable road travel and cultural sightseeing. However, the Tiger's Nest hike requires physical effort and may not be suitable for every traveller."
       },
       {
-        "q": "Which are the key places covered on this ride?",
-        "a": "This ride covers Bhutan’s complete circuit: Paro, Thimphu, Punakha, Phobjikha Valley, Dochula Pass, and Chele La Pass—giving you a mix of riding, culture, and landscapes."
+        "q": "How difficult is the Tiger's Nest hike?",
+        "a": "The hike involves a sustained uphill climb through forested mountain trails. A round trip generally takes approximately 4–5 hours, depending on individual fitness and pace. A reasonable level of fitness and suitable walking shoes are recommended."
       },
       {
-        "q": "Is vegetarian food available?",
-        "a": "Yes, vegetarian meals are easily available throughout the trip. If you have any specific dietary requirements, just inform us in advance."
+        "q": "Can I skip the Tiger's Nest hike?",
+        "a": "Yes. Travellers who do not wish to undertake the hike can discuss alternative arrangements with the trip coordinator. Any alternative visit or transportation will depend on availability and the agreed itinerary."
       },
       {
-        "q": "What documents do I need?",
-        "a": "For Indian nationals: Valid Passport or Voter ID Driving LicenseFor others: Passport & Visa All permit-related requirements are handled by our team. From Rs 70,000.00 Original price was: Rs 70,000.00. Rs 60,000.00 Current price is: Rs 60,000.00."
+        "q": "When is the best time to see black-necked cranes in Phobjikha?",
+        "a": "Black-necked cranes generally arrive in Phobjikha during the winter months, usually from November to February. Sightings depend on migration patterns and local conditions."
+      },
+      {
+        "q": "Are all meals included?",
+        "a": "The itinerary includes seven breakfasts and seven dinners. Lunches, snacks and beverages are not included."
+      },
+      {
+        "q": "What kind of accommodation is provided?",
+        "a": "The journey includes seven nights in hotels across Phuentsholing, Thimphu, Punakha and Paro. Hotel names and room categories will be communicated before departure."
+      },
+      {
+        "q": "Is mobile network available throughout Bhutan?",
+        "a": "Mobile coverage is generally available in towns and populated areas, but connectivity may vary along mountain roads and in remote sections. Travellers should keep important information available offline."
+      },
+      {
+        "q": "What happens if weather affects the journey?",
+        "a": "Mountain weather and road conditions can change. The trip coordinator and local team will assess conditions and make adjustments when necessary, keeping traveller safety as the priority."
+      },
+      {
+        "q": "Is travel insurance required?",
+        "a": "Travel insurance is strongly recommended. Travellers should consider coverage for medical emergencies, trip interruptions and other unexpected situations."
+      },
+      {
+        "q": "How much luggage can I carry?",
+        "a": "Luggage should be limited to a practical amount that can be accommodated comfortably in the assigned vehicle. Specific luggage guidance will be shared before departure."
+      },
+      {
+        "q": "Can I extend my stay in Bhutan?",
+        "a": "Yes, subject to applicable immigration permissions and arrangements."
       }
     ],
     "days": [
       {
-        "n": "Day 1",
-        "t": "Arrival | Bagdogra to Phuentsholing (155 km)",
-        "d": "Your journey begins as you arrive at Bagdogra Airport, where the team will receive you. From here, we drive toward Phuentsholing through the Dooars belt, slowly leaving the plains behind.\nAs you enter Bhutan, you’ll immediately notice the shift—cleaner roads, calmer surroundings, and a different pace of life. After completing permit formalities, check in and rest.\nTomorrow, the ride begins.\nOvernight: Phuentsholing\nHighlight: First entry into Bhutan\nNote: Pickup at 12:00 PM from Bagdogra Airport"
+        "n": "Day 01",
+        "t": "Bagdogra to Phuentsholing",
+        "d": "From the tea gardens of North Bengal to the Bhutanese border\nYour journey begins at Bagdogra Airport, where you will meet the local team and begin the drive towards Phuentsholing, the gateway to Bhutan.\nThe road takes you through the tea-growing landscapes of North Bengal, passing stretches of green plantations, small settlements and the gradually changing scenery of the Himalayan foothills.\nAs you approach the Bhutanese border, the landscape begins to take on the character of the mountains beyond.\nOn arrival in Phuentsholing, complete the necessary immigration and entry formalities before checking in to your hotel.\nPhuentsholing is an important commercial town situated along Bhutan's southern border. Its location makes it the main road gateway for travellers entering the country from India.\nSpend the evening settling in and preparing for the mountain journey ahead.\nDistance: Approximately 165–170 km\nDriving time: 4–5 hours, excluding border formalities\nOvernight: Hotel in Phuentsholing\nMeals: Dinner included"
       },
       {
-        "n": "Day 2",
-        "t": "Ride Begins | Phuentsholing to Thimphu (145 km)",
-        "d": "This is where it actually starts.\nAfter breakfast, collect your bikes, meet your crew, and complete the permit process. Once done, you roll out for your first ride into the mountains.\nThe road builds up gradually—curves, forest patches, waterfalls cutting across the route. It’s a perfect warm-up day to get comfortable with the machine and the terrain.\nReach Thimphu by evening. You can step out, explore, or just take it easy.\nOvernight: Thimphu\nHighlight: First mountain ride, Chhukha stretch\nNote: ₹5,000 refundable security deposit (cash)\nNote: Permit process may take time—be prepared for a short wait"
+        "n": "Day 02",
+        "t": "Phuentsholing to Thimphu",
+        "d": "Following the mountain road to Bhutan's capital\nAfter breakfast, begin the drive towards Thimphu, travelling further into the Bhutanese mountains.\nBefore leaving Phuentsholing, visit Rinchending Goemba, a hilltop monastery overlooking the surrounding landscape. Its elevated setting provides an opportunity to take in the views before continuing towards the interior of the country.\nThe road gradually climbs through forested mountain slopes and winding valleys. Along the way, stop at Chuzom, the confluence of the Thimphu and Paro rivers. The site is marked by four chortens representing different Buddhist traditions.\nContinue towards Thimphu, the capital and administrative centre of Bhutan. Unlike many capital cities, Thimphu retains a relatively quiet mountain-town character, with traditional Bhutanese architecture, monasteries and government buildings forming part of its urban landscape.\nOn arrival, check in to your accommodation and spend the evening at leisure. You can explore the nearby streets or simply enjoy your first evening in the capital.\nDistance: Approximately 160–170 km\nDriving time: 5–6 hours, excluding sightseeing stops\nOvernight: Hotel in Thimphu\nMeals: Breakfast and dinner included"
       },
       {
-        "n": "Day 3",
-        "t": "Thimphu to Phobjikha (130 km)",
-        "d": "Start the morning with a ride up to Buddha Dordenma for a clear view of the valley. A quick stop at Simply Bhutan gives you a glimpse into the local way of life.\nFrom here, head toward Dochula Pass—one of those places where you naturally slow down and take it in.\nPost lunch, the ride changes character as you descend into Phobjikha Valley—wide, open, and silent.\nOvernight: Phobjikha\nHighlight: Dochula Pass, entry into Phobjikha"
+        "n": "Day 03",
+        "t": "Thimphu to Punakha",
+        "d": "Mountain viewpoints, Buddhist landmarks and the valley of Punakha\nAfter breakfast, spend the morning exploring some of Thimphu's important landmarks before continuing towards Punakha.\nBegin at Sangaygang Viewpoint, which offers an elevated view over Thimphu and the surrounding mountain landscape. Continue to Buddha Dordenma, one of the country's most prominent religious monuments. The large bronze Buddha statue overlooks the valley and forms an important part of Bhutan's religious landscape.\nThe next stop is Motithang Takin Preserve, home to Bhutan's national animal, the takin. The preserve offers an opportunity to learn about this unusual Himalayan animal and its significance in Bhutanese identity.\nLater, leave Thimphu and travel towards Punakha, crossing Dochula Pass at approximately 3,100 metres. The pass is known for the 108 Druk Wangyal Chortens, built in memory of Bhutanese soldiers. On clear days, the surrounding mountain ranges provide an impressive backdrop to this collection of white stupas.\nContinue descending towards Punakha, where the climate becomes noticeably warmer and the landscape opens into a fertile river valley.\nEn route, visit Chimi Lhakhang, widely known as the Fertility Temple. Dedicated to Drukpa Kunley, a revered Buddhist figure, the temple holds an important place in Bhutanese religious tradition.\nOn reaching Punakha, explore Punakha Dzong, one of the country's most significant architectural and religious landmarks. Positioned at the confluence of the Pho Chhu and Mo Chhu rivers, the dzong is particularly recognised for its traditional Bhutanese architecture and riverside setting.\nEnd the day with a walk across Punakha Suspension Bridge, which stretches over the river and offers a different perspective of the surrounding valley.\nDistance: Approximately 75–80 km\nDriving time: 2.5–3 hours of direct driving, excluding sightseeing stops\nOvernight: Hotel in Punakha\nMeals: Breakfast and dinner included"
       },
       {
-        "n": "Day 4",
-        "t": "Phobjikha to Punakha (80 km)",
-        "d": "The day starts slow with Gangtey Monastery overlooking the valley.\nAs you ride toward Punakha, you’ll feel the shift—less cold, more greenery, and smoother roads.\nVisit Punakha Dzong and later walk across the suspension bridge, with the river flowing below and prayer flags all around.\nOvernight: Punakha\nHighlight: Punakha Dzong, suspension bridge walk"
+        "n": "Day 04",
+        "t": "Punakha to Phobjikha Valley and Back",
+        "d": "A day among the open landscapes of Phobjikha\nToday, leave Punakha for an excursion into Phobjikha Valley, one of Bhutan's most distinctive highland landscapes.\nThe drive takes you through mountain roads and forested slopes before opening into the broad valley of Phobjikha. The change in landscape is noticeable, with wide grasslands, scattered settlements and open mountain surroundings replacing the more enclosed river valley of Punakha.\nPhobjikha is particularly known as the winter habitat of the black-necked crane, a migratory bird that arrives from the Tibetan Plateau during the colder months. Its presence has made the valley an important area for conservation and environmental awareness.\nVisit Gangtey Monastery, an important 17th-century Buddhist monastery overlooking the valley. The monastery is closely connected to the Nyingma school of Tibetan Buddhism and remains an important religious centre in the region.\nContinue to the Black-Necked Crane Information Centre, where you can learn about the migration patterns, habitat and conservation of these birds. Crane sightings are seasonal and generally associated with the winter months.\nSpend time exploring the surrounding valley, appreciating its open landscapes and quieter pace of life. The region offers a different perspective on Bhutan, where traditional settlements and natural surroundings remain closely connected.\nDepending on time and road accessibility, a visit to Wangdue Phodrang Dzong can also be included along the return route.\nLater, drive back to Punakha for the evening.\nOvernight: Hotel in Punakha\nMeals: Breakfast and dinner included"
       },
       {
-        "n": "Day 5",
-        "t": "Punakha to Paro (128 km)",
-        "d": "Begin with a visit to Chimi Lhakhang, known for its unique stories and local beliefs.\nRide toward Paro, crossing familiar routes but with a different perspective this time. Stop at Chuzom, where two rivers meet—one of the key points on this route.\nBy evening, reach Paro. It’s a good place to slow down, walk around, and soak in the vibe.\nOvernight: Paro\nHighlight: Chuzom, Paro town\nNote: Temple artwork at Chimi Lhakhang may be sensitive for some"
+        "n": "Day 05",
+        "t": "Punakha to Paro via Thimphu",
+        "d": "Discovering Bhutanese traditions before reaching Paro\nAfter breakfast, check out and begin the journey towards Paro, travelling back through Thimphu.\nToday's route provides an opportunity to explore more of Bhutan's cultural identity before reaching the Paro Valley.\nEn route, visit Simply Bhutan Living Museum, an interactive cultural space that introduces visitors to traditional Bhutanese architecture, customs, crafts and everyday practices. The experience offers a closer look at aspects of local life and the traditions that continue to shape Bhutanese society.\nContinue with a view of Tashichho Dzong, an important administrative and religious complex in Thimphu. Its traditional architecture and riverside setting make it one of the city's most recognisable landmarks.\nYou can also visit a local handicrafts shop to explore traditional Bhutanese textiles, artwork and souvenirs.\nAnother important stop is Simtokha Dzong, regarded as one of Bhutan's oldest dzongs. Its historical significance and traditional architecture provide an introduction to the country's distinctive dzong-building heritage.\nAfter exploring these sites, continue towards Paro.\nThe Paro Valley is known for its traditional houses, cultivated fields and important religious landmarks. On arrival, check in to your accommodation and spend the evening exploring Paro town at your own pace.\nDistance: Approximately 135–145 km\nDriving time: 4–5 hours of direct driving, excluding sightseeing stops\nOvernight: Hotel in Paro\nMeals: Breakfast and dinner included"
       },
       {
-        "n": "Day 6",
-        "t": "Tiger’s Nest Trek (7 km)",
-        "d": "Today is about the climb.\nThe trail to Tiger’s Nest is steady and takes time, but it’s worth every step. As you get closer, the scale of the monastery really hits you.\nSpend some time at the top, then descend at your own pace.\nEvening is free—you can go for a hot stone bath or just rest.\nOvernight: Paro\nHighlight: Tiger’s Nest experience\nNote: Moderate trek—carry water and essentials"
+        "n": "Day 06",
+        "t": "Hike to Taktsang Monastery (Tiger's Nest)",
+        "d": "A mountain trail leading to Bhutan's most iconic monastery\nToday is dedicated to one of Bhutan's most recognised landmarks: Taktsang Monastery, popularly known as Tiger's Nest.\nAfter breakfast, drive to the starting point of the hiking trail and begin the ascent through forested mountain slopes.\nThe trail winds through pine forests, prayer flags and mountain paths, gradually gaining elevation as the monastery comes into view across the valley. Set dramatically against a steep cliffside at approximately 3,120 metres above sea level, Taktsang is among the most significant Buddhist pilgrimage sites in Bhutan.\nAccording to Buddhist tradition, Guru Padmasambhava meditated at this location after arriving on the back of a flying tigress. The monastery takes its name from this legend and remains an important spiritual landmark.\nAs you approach the monastery, the landscape opens towards the surrounding mountains and the Paro Valley below. Take time to appreciate the setting before exploring the sacred monastery complex.\nAfter completing the visit, retrace the trail to the starting point and return to your hotel.\nThe hike is a significant part of the Bhutan experience and involves a sustained uphill climb. A comfortable pace, suitable walking footwear and reasonable physical fitness are important.\nSpend the evening relaxing in Paro after the day's walk.\nHiking duration: Approximately 4–5 hours for the round trip, depending on individual fitness and pace\nMonastery altitude: Approximately 3,120 metres\nOvernight: Hotel in Paro\nMeals: Breakfast and dinner included"
       },
       {
-        "n": "Day 7",
-        "t": "Paro to Phuentsholing via Chele La Pass (145 km)",
-        "d": "One last ride, and probably the most memorable one.\nHead toward Chele La Pass—the highest point of the trip. Expect cold winds and wide-open views.\nAfter spending some time there, begin your descent and continue the long ride back to Phuentsholing.\nSubmit your bikes and relax for the night.\nOvernight: Phuentsholing\nHighlight: Chele La Pass"
+        "n": "Day 07",
+        "t": "Paro to Phuentsholing",
+        "d": "Retracing the western mountain roads\nAfter breakfast, check out and begin the return journey towards Phuentsholing.\nBefore leaving Paro, visit the Paro Airport Viewpoint, where you can observe the airport's distinctive setting within the narrow mountain valley.\nSubject to opening hours and guest preferences, you can also visit Namgay Artisanal Brewery for an introduction to Bhutan's craft brewing culture.\nLater, begin the drive towards Phuentsholing, following the western mountain roads through valleys, forested slopes and traditional settlements.\nThe journey offers another opportunity to appreciate the changing landscape of Bhutan as you gradually descend from the higher valleys towards the southern foothills.\nOn arrival in Phuentsholing, check in to your accommodation and enjoy your final evening in Bhutan.\nDistance: Approximately 215–240 km\nDriving time: Allow 6–8 hours, excluding sightseeing stops\nOvernight: Hotel in Phuentsholing\nMeals: Breakfast and dinner included"
       },
       {
-        "n": "Day 8",
-        "t": "Phuentsholing to Bagdogra (155 km)",
-        "d": "After breakfast, drive back to Bagdogra.\nThe ride may be over, but the experience usually stays longer than expected.\nHighlight: End of expedition\nNote: Plan return flights as per group transfer timing"
+        "n": "Day 08",
+        "t": "Phuentsholing to Bagdogra",
+        "d": "The journey back\nAfter breakfast, check out from the hotel and complete the necessary Bhutan exit and immigration formalities.\nOnce the formalities are complete, begin the drive towards Bagdogra Airport, following the road through the foothills of North Bengal.\nArrive at Bagdogra Airport for your onward journey, bringing your eight-day exploration of Bhutan to a close.\nAs you leave the mountains behind, take with you the memories of its monasteries, mountain roads, quiet valleys and the distinctive cultural traditions that make Bhutan such a remarkable part of the Himalayas.\nDistance: Approximately 165 km\nDriving time: Around 4–5 hours, excluding border formalities\nMeals: Breakfast included"
+      }
+    ]
+  },
+  {
+    "slug": "bhutan-bike",
+    "title": "Bhutan Motorcycle Expedition",
+    "destination": "Bhutan",
+    "place": "bhutan",
+    "kind": "Motorcycle Expedition · Culture",
+    "nights": "7 Nights | 8 Days | Bagdogra to Bagdogra",
+    "pickup": "Bagdogra Airport",
+    "route": "Bagdogra → Phuentsholing → Thimphu → Punakha → Phobjikha → Paro → Phuentsholing → Bagdogra",
+    "season": "March to May and September to November are our preferred travel periods.",
+    "overviewTitle": "Discovering Bhutan on Two Wheels",
+    "mealCodes": true,
+    "coverPanels": true,
+    "itineraryHeading": "8 days on the road",
+    "reading": "",
+    "terms": [],
+    "image": "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
+    "gallery": [
+      "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
+      "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
+      "https://driftmates.com/photos/uploads/2026/09/d9cbd1d5-0e2a-46d4-82ce-ad740feeb6d1-scaled.jpg"
+    ],
+    "summary": "Bhutan has a distinct place in the Himalayas. Its identity is closely connected with Buddhist traditions, traditional architecture and a way of life in which culture and the natural environment remain deeply intertwined.",
+    "overview": "Bhutan has a distinct place in the Himalayas. Its identity is closely connected with Buddhist traditions, traditional architecture and a way of life in which culture and the natural environment remain deeply intertwined. From the southern foothills to the higher valleys of the west, the country offers a fascinating insight into a Himalayan kingdom that has retained much of its cultural character.\nThe dzongs of Thimphu and Punakha, the monasteries of Paro and Gangtey, and the traditional settlements scattered across the valleys tell different parts of Bhutan's history. Its religious traditions are visible in everyday life, from prayer flags and chortens along mountain roads to the festivals and rituals that bring local communities together.\nOur motorcycle journey begins at Phuentsholing and follows the mountain roads towards Thimphu. From the capital, we cross Dochula Pass and descend into Punakha, exploring its historic dzong and surrounding villages. A separate ride takes us into Phobjikha, where open grasslands, forested hills and the seasonal presence of black-necked cranes offer a glimpse of Bhutan's natural heritage.\nThe journey continues towards Paro, one of the country's most historically significant valleys. Here, we explore its traditional town and make the walk to Taktsang Monastery, perched high above the valley. The return ride to Phuentsholing completes our circuit through the western part of the country.\nWe have kept the route focused on western Bhutan, with additional time in Punakha and Paro to explore beyond the main road. The combination of motorcycle rides, cultural landmarks, village landscapes and the walk to Tiger's Nest gives the journey a balance of riding and exploration.\nWith locally arranged motorcycles, a Bhutanese road captain and guide, backup support and Driftmates trip management, we bring together the arrangements needed to experience the country on two wheels, while giving attention to the places and traditions along the way.",
+    "highlights": [
+      "Locally rented Bhutanese-registered motorcycle for the riding itinerary.",
+      "Fuel for the entire scheduled motorcycle itinerary.",
+      "Local marshal, licensed Bhutanese guide, backup support vehicle and Bhutan entry permits."
+    ],
+    "included": [
+      "Motorcycle: Locally rented Bhutanese-registered motorcycle for the riding itinerary.",
+      "Fuel for the entire scheduled motorcycle itinerary.",
+      "Local marshal and road captain.",
+      "Licensed Bhutanese guide.",
+      "Backup support vehicle throughout the expedition.",
+      "Accommodation for 7 nights on a twin-sharing basis.",
+      "Single private room accommodation can be arranged, subject to availability, at an additional cost.",
+      "Breakfast and dinner as mentioned in the itinerary.",
+      "Airport transfers to and from Bagdogra.",
+      "Bhutan entry permits and required entry formalities.",
+      "Basic first-aid support during the expedition."
+    ],
+    "notIncluded": [
+      "Flights or travel to and from Bagdogra.",
+      "Lunch, snacks, beverages and personal expenses.",
+      "Personal riding gear.",
+      "Security deposit for the rental motorcycle.",
+      "Costs arising from motorcycle damage, accidents, negligence or misuse.",
+      "Medical expenses, evacuation costs.",
+      "Travel insurance, including motorcycle riding coverage.",
+      "Monument, museum and activity entry fees unless specifically mentioned under inclusions.",
+      "Additional accommodation, meals or transport arising from delays, route changes or unforeseen circumstances.",
+      "Anything not specifically mentioned under Inclusions."
+    ],
+    "payment": [],
+    "cancellation": [],
+    "altitude": [],
+    "regionStyle": "cards",
+    "regionKicker": "Bhutan",
+    "regionHeading": "Understanding the Destinations",
+    "region": [
+      {
+        "t": "Thimphu – The capital of Bhutan",
+        "img": "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
+        "d": "Set within a broad Himalayan valley, Thimphu is the political and administrative centre of Bhutan. Its landscape combines traditional Bhutanese architecture, Buddhist monasteries, government institutions and everyday urban life.\nThe city's landmarks, including Buddha Dordenma and Tashichho Dzong, offer an introduction to Bhutan's religious and cultural identity.\nThimphu is also an important place to understand how the country balances its traditional way of life with contemporary development."
+      },
+      {
+        "t": "Punakha – The historic river valley",
+        "img": "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
+        "d": "Located at a lower elevation than Thimphu, Punakha is known for its warmer climate, fertile agricultural land and river landscapes.\nThe Pho Chhu and Mo Chhu rivers meet here, creating the setting for Punakha Dzong. The valley has played an important role in Bhutan's political and religious history and served as the country's former capital.\nIts traditional settlements, cultivated fields and riverside landscapes make it an important part of the journey."
+      },
+      {
+        "t": "Phobjikha – The highland valley",
+        "img": "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
+        "d": "Phobjikha is a broad glacial valley situated in the Wangdue Phodrang district. Its open grasslands, surrounding forests and scattered settlements give it a different character from Bhutan's more populated valleys.\nIt is particularly important as a winter habitat for the black-necked crane, which migrates from the Tibetan Plateau. The Gangtey region is also an important centre of Buddhist tradition.\nThe valley's landscape and conservation significance make it one of the distinctive natural destinations of western Bhutan."
+      },
+      {
+        "t": "Paro – A valley of monasteries and traditions",
+        "img": "https://driftmates.com/photos/uploads/2026/09/d9cbd1d5-0e2a-46d4-82ce-ad740feeb6d1-scaled.jpg",
+        "d": "Paro is one of Bhutan's most culturally significant valleys. Traditional houses, cultivated fields, monasteries and historic dzongs form much of its landscape.\nThe valley is home to Taktsang Monastery, commonly known as Tiger's Nest, which occupies a dramatic position on a mountainside above Paro.\nIts religious significance and distinctive setting make it one of Bhutan's most important pilgrimage destinations."
+      },
+      {
+        "t": "Dochula Pass – A mountain crossing",
+        "img": "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
+        "d": "Dochula Pass connects the Thimphu and Punakha regions and sits at approximately 3,100 metres above sea level.\nThe pass is known for the 108 Druk Wangyal Chortens, constructed in memory of Bhutanese soldiers. It is also an important viewpoint, with the surrounding Himalayan ranges visible on clear days."
+      },
+      {
+        "t": "The cultural significance of Bhutanese Dzongs",
+        "img": "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
+        "d": "Dzongs are among the most recognisable architectural features of Bhutan. These fortified structures traditionally served as administrative centres, religious institutions and places of community importance.\nTheir architecture is characterised by large courtyards, whitewashed walls, timber windows and intricately decorated interiors.\nPunakha Dzong, Tashichho Dzong and Simtokha Dzong provide different perspectives on this important part of Bhutanese architectural heritage."
+      }
+    ],
+    "bestTime": {
+      "heading": "Best Time to Ride",
+      "intro": "The most suitable periods for this motorcycle journey are generally March to May and September to November.",
+      "key": "Final departure dates should be selected after checking weather, road conditions and local operating arrangements.",
+      "months": [
+        { "m": "Jan", "tone": "quiet" },
+        { "m": "Feb", "tone": "quiet" },
+        { "m": "Mar", "tone": "open" },
+        { "m": "Apr", "tone": "open" },
+        { "m": "May", "tone": "open" },
+        { "m": "Jun", "tone": "quiet" },
+        { "m": "Jul", "tone": "quiet" },
+        { "m": "Aug", "tone": "quiet" },
+        { "m": "Sep", "tone": "open" },
+        { "m": "Oct", "tone": "open" },
+        { "m": "Nov", "tone": "open" },
+        { "m": "Dec", "tone": "quiet" }
+      ],
+      "seasons": [
+        {
+          "title": "March to May",
+          "tone": "open",
+          "d": "Spring brings relatively pleasant riding conditions, greener landscapes and flowering vegetation. Mountain weather can still change quickly, particularly at higher elevations."
+        },
+        {
+          "title": "September to November",
+          "tone": "open",
+          "d": "The post-monsoon period generally offers clearer skies and good mountain views. It is one of the preferred seasons for travelling through Bhutan's western valleys."
+        },
+        {
+          "title": "June to August",
+          "tone": "quiet",
+          "d": "The monsoon can bring heavy rain, reduced visibility, slippery roads and occasional landslides. Motorcycle travel during this period requires additional caution and flexibility."
+        },
+        {
+          "title": "December to February",
+          "tone": "quiet",
+          "d": "Winter can bring cold conditions, especially around Dochula Pass and higher sections of the route. Phobjikha is particularly known for its wintering black-necked cranes during this season."
+        }
+      ]
+    },
+    "chapters": [
+      {
+        "title": "The support team",
+        "after": "included",
+        "box": true,
+        "parts": [
+          { "h": "Local marshal" },
+          { "p": "Leads the riding group, manages the riding formation and assists with local road coordination." },
+          { "h": "Bhutanese guide" },
+          { "p": "Provides cultural and historical interpretation and supports the group with local information and destination visits. The guide will hold the required valid Bhutanese licence." },
+          { "h": "Driftmates trip leader" },
+          { "p": "Accompanies the group throughout the journey, coordinating daily schedules, group communication, accommodation, meals and overall trip operations." },
+          { "h": "Backup vehicle" },
+          { "p": "Travels with the group to carry luggage and essential supplies and provide assistance in case of a breakdown or rider requiring support. First-aid and emergency arrangements will be in place." },
+          { "p": "The final staffing and backup vehicle arrangement will be confirmed with the Bhutanese operating partner in accordance with applicable regulations and group size." }
+        ]
+      },
+      {
+        "title": "Riding experience and preparation",
+        "after": "included",
+        "box": true,
+        "parts": [
+          { "p": "This expedition is best suited to riders who are comfortable handling a motorcycle on winding mountain roads and have previous experience with longer-distance rides." },
+          { "h": "Riders should be prepared for:" },
+          {
+            "list": [
+              "Long riding days with multiple mountain-road sections",
+              "Tight bends, climbs and descents",
+              "Changing weather and temperatures",
+              "Occasional rough or uneven road surfaces",
+              "Early starts on longer riding days"
+            ]
+          },
+          { "p": "Riding will be conducted at a controlled group pace. The local marshal and trip leader will brief riders on daily routes, regrouping points and road conditions." }
+        ]
+      },
+      {
+        "title": "Documents and entry requirements",
+        "after": "included",
+        "box": true,
+        "parts": [
+          { "p": "Indian nationals do not require a visa for Bhutan but must obtain the required entry permit. A valid Indian passport or Voter ID card is accepted as a travel document for entry." },
+          { "h": "Riders should carry:" },
+          {
+            "list": [
+              "Valid original motorcycle driving licence",
+              "Valid identity document for Bhutan entry",
+              "Required photographs and entry documentation",
+              "Travel insurance covering motorcycle riding, where available"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Why travel with Driftmates?",
+        "after": "included",
+        "box": true,
+        "parts": [
+          { "p": "At Driftmates, we believe a motorcycle journey is about more than the distance covered. It is about understanding the places we ride through, meeting the people who call them home and allowing enough time to experience the landscape beyond the road." },
+          { "p": "For this journey, we work alongside a local Bhutanese team while a Driftmates trip leader accompanies the group throughout. From the riding schedule to the cultural visits and daily coordination, the aim is to make the expedition well-organised without taking away the freedom and character of travelling by motorcycle." }
+        ]
+      }
+    ],
+    "companions": [
+      {
+        "t": "Travelling Solo",
+        "d": "You do not need to bring a companion to join this expedition. Solo travellers are welcome.\nOur small-group format brings together people who enjoy motorcycle travel, exploring new places and experiencing different cultures. You can join independently and meet the rest of the group along the way.\nThe expedition includes mountain riding, cultural visits, a valley excursion and a hike to Tiger's Nest. There will be opportunities to experience the journey together while also having time to explore certain places at your own pace.\nAccommodation is arranged on a twin-sharing basis. Private single-room accommodation can be requested at an additional cost, subject to availability.\nFor solo riders, motorcycle allocation and riding arrangements will be communicated before departure."
+      },
+      {
+        "t": "For International Travellers",
+        "d": "Travellers joining from outside India are welcome.\nThis expedition begins and ends at Bagdogra Airport in West Bengal, India. International travellers should arrange their flights to and from Bagdogra and ensure they have the necessary Indian entry documentation if arriving from overseas.\nBhutan has separate entry requirements depending on nationality. Indian nationals require a Bhutan entry permit, while most other international visitors require a visa before arrival.\nOur local Bhutanese partner will coordinate the necessary Bhutan travel arrangements for the expedition. International travellers should share their passport and travel details well in advance so that the applicable entry requirements can be reviewed.\nPlease ensure that your motorcycle driving licence is valid and that you are comfortable riding on mountain roads. Travel insurance covering motorcycle riding is strongly recommended.\nBefore departure, our team will share joining instructions, accommodation information, motorcycle arrangements and other practical details."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need to bring my own motorcycle to Bhutan?",
+        "a": "No. Motorcycles will be arranged locally in Bhutan. Riders will travel to Bagdogra and continue to Phuentsholing, where the local operating team will coordinate the motorcycle arrangements."
+      },
+      {
+        "q": "What documents are required to enter Bhutan?",
+        "a": "Indian nationals require a valid Indian passport or original Voter ID card for the Bhutan entry permit. Other international travellers generally require a valid passport and an approved Bhutan visa, depending on nationality."
+      },
+      {
+        "q": "Will the group have a support team?",
+        "a": "Yes. The expedition will have a local marshal, a licensed Bhutanese guide, a Driftmates trip leader and a backup support vehicle."
+      },
+      {
+        "q": "Do I need previous mountain-riding experience?",
+        "a": "Previous experience with long-distance riding and mountain roads is strongly recommended. Riders should be confident handling a motorcycle through bends, climbs and descents."
+      },
+      {
+        "q": "What happens if the motorcycle breaks down?",
+        "a": "The local marshal and backup support team will coordinate assistance. The final arrangements for mechanics, replacement motorcycles and repair costs will be explained before."
+      },
+      {
+        "q": "Can I join the trip with a pillion rider?",
+        "a": "Pillion arrangements will depend on the motorcycle model, rental provider's conditions and available support. Please confirm this with the team before booking."
+      },
+      {
+        "q": "Is the Tiger's Nest hike included in the motorcycle journey?",
+        "a": "Yes. The Tiger's Nest hike is part of the itinerary. The motorcycles will remain at the accommodation or designated parking area while the group undertakes the hike."
+      },
+      {
+        "q": "What happens if weather or road conditions affect the route?",
+        "a": "Mountain weather can change quickly. The local marshal and Driftmates trip leader will assess conditions and coordinate any necessary changes to the riding schedule. Safety will take priority over the planned timetable."
+      },
+      {
+        "q": "Where does the expedition begin and end?",
+        "a": "The expedition begins and ends at Bagdogra Airport. Transfers between Bagdogra and Phuentsholing are arranged as part of the package."
+      },
+      {
+        "q": "What is the best time to join this expedition?",
+        "a": "March to May and September to November are our preferred travel periods. These months generally offer more suitable conditions for mountain riding and exploring the valleys."
+      }
+    ],
+    "days": [
+      {
+        "n": "Day 01",
+        "t": "Bagdogra to Phuentsholing",
+        "d": "From the tea gardens of North Bengal to the Bhutanese border\nOur journey begins at Bagdogra Airport. From here, we travel through the tea-growing landscapes of North Bengal, passing through the foothills and small settlements along the way before reaching Phuentsholing, Bhutan's principal border town.\nSituated at the foothills of the Himalayas, Phuentsholing is an important gateway between India and Bhutan. The town offers the first introduction to Bhutanese architecture, local markets and the cultural transition that becomes more noticeable as we travel further into the country.\nOn arrival, complete the necessary entry and immigration formalities before settling into the hotel.\nDistance: Approximately 165–170 km\nDriving time: 4–5 hours, excluding border formalities\nStay Plan: Hotel in Phuentsholing\nMeal Plan: Dinner included"
+      },
+      {
+        "n": "Day 02",
+        "t": "Phuentsholing to Thimphu",
+        "d": "Riding into the mountains and the capital of Bhutan\nLeaving the southern foothills behind, we begin our ride towards Thimphu, following the mountain road as it climbs through forested slopes, river valleys and scattered settlements.\nThe landscape gradually changes with altitude, offering a first experience of Bhutan's winding mountain roads and the quieter rhythm of its rural communities.\nEn route, we stop at Chuzom, the confluence of the Paro Chhu and Thimphu Chhu rivers. Three distinctive chortens, built in Bhutanese, Tibetan and Nepalese architectural styles, stand near the meeting point, reflecting the different Buddhist traditions found across the Himalayan region.\nOur ride continues towards Thimphu, the capital of Bhutan. Unlike many capital cities, Thimphu retains a relatively traditional character, where monasteries, dzongs, local markets and modern establishments exist alongside one another.\nThe evening is free to explore the town at your own pace.\nDistance: Approximately 160–170 km\nRiding time: 5–6 hours, excluding sightseeing stops\nStay Plan: Hotel in Thimphu\nMeal Plan: Breakfast and dinner included"
+      },
+      {
+        "n": "Day 03",
+        "t": "Thimphu to Punakha",
+        "d": "From the capital across Dochula Pass into the Punakha Valley\nBefore leaving Thimphu, we visit Buddha Dordenma, a large gilded bronze Buddha statue overlooking the valley. The site offers a wide view of the surrounding hills and the capital below.\nWe then ride towards Punakha, crossing Dochula Pass at approximately 3,100 metres. The pass is marked by the 108 Druk Wangyal Chortens, built in memory of Bhutanese soldiers who lost their lives in the 2003 conflict. On clear days, the surrounding Himalayan peaks can be seen from here.\nDescending from Dochula, the landscape changes as we enter the warmer Punakha Valley. We visit Chimi Lhakhang, associated with the revered Buddhist figure Drukpa Kunley and widely known as the Fertility Temple.\nOur exploration continues to Punakha Dzong, situated at the meeting point of the Pho Chhu and Mo Chhu rivers. Built in the 17th century, it remains one of Bhutan's most significant dzongs, serving as an important religious and administrative centre.\nWe also walk across the Punakha Suspension Bridge, which spans the river and offers views of the valley and surrounding settlements.\nDistance: Approximately 75–80 km\nRiding time: 2.5–3 hours of direct riding, excluding sightseeing stops\nStay Plan: Hotel in Punakha\nMeal Plan: Breakfast and dinner included"
+      },
+      {
+        "n": "Day 04",
+        "t": "Punakha to Phobjikha Valley and Back",
+        "d": "A day among the open landscapes of the glacial valley\nToday's ride takes us towards Phobjikha Valley, one of Bhutan's distinctive highland valleys. The landscape opens into broad meadows, rolling hills and small settlements, offering a different setting from the warmer river valley around Punakha.\nPhobjikha is particularly known as the winter habitat of the black-necked cranes, which migrate here from the Tibetan Plateau. Their seasonal arrival has made the valley an important area for wildlife conservation and community-led environmental protection.\nWe visit Gangtey Monastery, a significant Nyingma Buddhist monastery overlooking the valley. Its location offers a perspective of the open landscape and the traditional settlements spread across the surrounding hills.\nSpend time exploring the valley, understanding its natural environment and experiencing the quieter pace of life in this part of Bhutan.\nLater, we return to Punakha for the overnight stay.\nDistance: Approximately 160-180 km\nStay Plan: Hotel in Punakha\nMeal Plan: Breakfast and dinner included"
+      },
+      {
+        "n": "Day 05",
+        "t": "Punakha to Paro via Thimphu",
+        "d": "Returning through the western valleys towards Paro\nWe leave Punakha and ride back towards Thimphu, following the mountain road through Dochula and the surrounding valleys before continuing towards Paro.\nEn route, we stop at Simply Bhutan Living Museum, an interactive cultural space that introduces visitors to traditional Bhutanese architecture, household practices, clothing, food and everyday customs.\nThe journey then continues towards Paro, a valley known for its traditional settlements, cultivated fields and important religious sites. The Paro Chhu flows through the valley, with the surrounding mountains providing a distinctive setting for the town.\nBy evening, we reach Paro and have time to explore its main town area, browse local shops and experience its traditional streets.\nDistance: Approximately 125–135 km\nRiding time: 4–5 hours of direct riding, excluding sightseeing stops\nStay Plan: Hotel in Paro\nMeal Plan: Breakfast and dinner included"
+      },
+      {
+        "n": "Day 06",
+        "t": "Tiger's Nest Monastery",
+        "d": "A mountain walk to one of Bhutan's most important monasteries\nToday is dedicated to visiting Taktsang Monastery, popularly known as Tiger's Nest. Located on a cliffside above the Paro Valley, it is among the most recognised and spiritually significant sites in Bhutan.\nWe travel to the starting point of the hike and begin the ascent through pine forests and mountain trails. As the trail gains elevation, views of the valley gradually open up, leading towards the monastery complex built dramatically against the rock face.\nTaktsang is closely associated with Guru Padmasambhava, who is believed to have meditated here in the 8th century. The monastery remains an important pilgrimage destination for Bhutanese Buddhists.\nThe hike involves a steady uphill climb and some uneven sections. Time at the monastery allows us to explore its religious spaces and understand its importance within Bhutanese Buddhist traditions.\nAfter completing the visit, we descend along the same trail and return to Paro for the evening.\nHiking duration: Approximately 4–5 hours for the round trip, depending on individual fitness and pace\nMonastery altitude: Approximately 3,120 metres above sea level\nStay Plan: Hotel in Paro\nMeal Plan: Breakfast and dinner included"
+      },
+      {
+        "n": "Day 07",
+        "t": "Paro to Phuentsholing",
+        "d": "Riding back through Bhutan's western mountain roads\nWe begin the return journey towards Phuentsholing, following the western mountain roads through the valleys and settlements that connect Paro with the southern foothills.\nBefore leaving Paro, we visit the airport viewpoint, offering a different perspective of the valley and its surrounding mountains. We may also stop at Namgay Artisanal Brewery, subject to opening hours and the group's preference.\nThe ride continues through changing mountain landscapes as we gradually descend towards the border region. After reaching Phuentsholing, we settle into the hotel and spend our final evening in Bhutan.\nDistance: Approximately 160-180 km\nRiding time: Allow 6–8 hours, excluding sightseeing stops\nStay Plan: Hotel in Phuentsholing\nMeal Plan: Breakfast and dinner included"
+      },
+      {
+        "n": "Day 08",
+        "t": "Phuentsholing to Bagdogra",
+        "d": "Returning to the Indian foothills\nAfter breakfast, we complete the hotel check-out and proceed with the Bhutan exit and immigration formalities.\nOnce the formalities are complete, we travel from Phuentsholing towards Bagdogra Airport through the foothills of North Bengal.\nThe expedition concludes at Bagdogra, where we continue with our onward journeys.\nDistance: Approximately 165 km\nDriving time: 4–5 hours, excluding border formalities\nMeal Plan: Breakfast included"
       }
     ]
   },
@@ -1059,16 +1495,26 @@ export const journeys = [
   {
     "slug": "turtuk-bike",
     "source": "leh-ladakh-with-turtuk-bike-trip-package",
-    "title": "Leh Ladakh with Turtuk Bike Trip Package",
+    "title": "Leh – Ladakh with Turtuk",
     "destination": "Ladakh",
     "place": "ladakh",
-    "kind": "Bike trip",
-    "nights": "6 Nights 7 Days",
-    "group": "15 to 20 People",
+    "kind": "Motorcycle Expedition",
+    "nights": "6 Nights | 7 Days",
+    "group": "15–20 People",
     "price": 35500,
     "was": 40000,
-    "pickup": "Leh Kushok Bakula Rimpochee Airport",
-    "season": "",
+    "pickup": "Leh",
+    "route": "Leh → Sham Valley → Leh → Khardung La → Nubra Valley → Turtuk → Nubra Valley → Shyok Valley → Pangong Tso → Chang La → Leh",
+    "season": "The Leh–Ladakh with Turtuk motorcycle expedition can be planned from April to September.",
+    "overviewTitle": "An experience-led motorcycle journey through Ladakh and Turtuk",
+    "regionStyle": "cards",
+    "regionKicker": "Ladakh & Turtuk",
+    "regionHeading": "Understanding the Region",
+    "mealCodes": true,
+    "coverPanels": true,
+    "itineraryHeading": "7 Days on the Road",
+    "reading": "",
+    "closing": "",
     "terms": [],
     "image": "https://driftmates.com/photos/uploads/2026/09/IMG_0659-scaled.jpg",
     "gallery": [
@@ -1076,148 +1522,209 @@ export const journeys = [
       "https://driftmates.com/photos/uploads/2026/02/shey-palace.webp",
       "https://driftmates.com/photos/uploads/2026/02/IMG_7060-2048x1152.jpg"
     ],
-    "summary": "Most Ladakh bike trips cover the same loop. This one goes further. Turtuk is one of India's northernmost villages, opened to tourists only in 2010, sitting right near the Line of Control with a culture and history that feels completely separate from the rest of Ladakh.",
-    "overview": "Most Ladakh bike trips cover the same loop. This one goes further. Turtuk is one of India's northernmost villages, opened to tourists only in 2010, sitting right near the Line of Control with a culture and history that feels completely separate from the rest of Ladakh.\nYou will still cross Khardung La and ride into Nubra Valley, but then instead of turning back, you keep going north along the Shyok River toward a village most people have never heard of. The second half takes you along the remote Shyok route to Pangong Tso and back over Chang La to Leh.\nThis trip is for riders who want the classic Ladakh experience and something more. A border village, a Balti culture most people never get to see, and a route that feels genuinely off the usual path.",
+    "summary": "Ladakh has many familiar motorcycle routes, but travelling further north into Nubra Valley brings a different side of the region.",
+    "overview": "Ladakh has many familiar motorcycle routes, but travelling further north into Nubra Valley brings a different side of the region. Beyond the high mountain passes and open river valleys are small settlements with their own history, culture and way of life. Turtuk is one such place. Located close to the Line of Control, it has a distinct Balti identity and a history that connects it to the neighbouring region of Baltistan.\nOur journey begins in Leh, with time to acclimatise and explore the surrounding areas of Sham Valley. We then cross Khardung La and descend into Nubra Valley, where the landscape changes from rocky mountain slopes to a wide river basin with villages, green fields and sand dunes around Hunder. From here, we continue north along the Shyok River towards Turtuk.\nTurtuk is among India's northernmost inhabited villages and was opened to tourists in 2010. Its stone houses, narrow lanes, apricot orchards and traditional Balti homes give it a character quite different from other parts of Ladakh. We spend time walking through the village, visiting the Balti Heritage House and the wooden mosque, and getting a closer look at the local culture and everyday life. Rather than treating Turtuk as just another stop on the route, we have kept a dedicated day to explore the village before returning to Nubra.\nThe journey continues from Nubra towards Pangong Tso, following the Shyok River through remote mountain terrain. The landscape opens up as we approach the lake, with its long shoreline and surrounding mountain ranges. From Pangong, we cross Chang La on our return to Leh, with stops at Thiksey Monastery and Shey Palace along the way.\nThe itinerary brings together the familiar landscapes of Ladakh and a place that many travellers miss. We have kept time for acclimatisation in Leh, a full day for Turtuk and a night near Pangong, allowing the journey to be more than simply riding between destinations.\nAt Driftmates, we bring together route planning, motorcycle arrangements, ride leadership and on-ground support throughout the expedition. Whether travelling solo or with friends, you can join our small group and experience Ladakh through its mountain roads, villages and the distinct culture of Turtuk.",
     "highlights": [
-      "Meals on MAP Plan (Breakfast & Dinner) – Starting with Dinner on Day 0 and ending with Breakfast on the final day.",
-      "Accommodation – Triple sharing by default; double occupancy for couples included at no extra cost (extra charges appl…",
-      "Royal Enfield Himalayan 411 BS VI as standard motorcycle for the entire journey; option to upgrade to Royal Enfield H…"
+      "Meals on MAP Plan (Breakfast & Dinner), starting with Dinner on Day 1 and ending with Breakfast on the final day.",
+      "Royal Enfield Himalayan as the standard motorcycle for the entire journey.",
+      "Inner Line Permits and wildlife and environmental fees for restricted and protected areas covered in the itinerary."
     ],
     "included": [
-      "Meals on MAP Plan (Breakfast & Dinner) – Starting with Dinner on Day 0 and ending with Breakfast on the final day.",
-      "Accommodation – Triple sharing by default; double occupancy for couples included at no extra cost (extra charges apply for single or special requests).",
-      "Royal Enfield Himalayan 411 BS VI as standard motorcycle for the entire journey; option to upgrade to Royal Enfield Himalayan 450 at additional cost.",
-      "Biking Gear – Riding jackets, knee guards, and elbow guards provided; we recommend bringing your own gear for comfort.",
-      "Professional Ride Support – Includes 1 Trip Captain, 1 Marshall, 1 Mechanic, and 1 Backup Vehicle dedicated for luggage support.",
-      "Fuel Charges for Entire Trip as per the itinerary.",
-      "Standard Helmets are provided; personal helmets are recommended for better fit and comfort.",
-      "Inner Line Permits for all restricted areas visited in the itinerary are arranged and included.",
-      "Wildlife & Environmental Fees for protected zones included.",
-      "Sightseeing & Route Access as per the itinerary.",
-      "Oxygen Cylinder & Basic First-Aid Support throughout the trip.",
-      "Airport Pickup & Drop at predetermined group times."
+      "Meals on MAP Plan (Breakfast & Dinner), starting with Dinner on Day 1 and ending with Breakfast on the final day.",
+      "Accommodation on a double-sharing basis. Single-room occupancy is available at an additional cost, subject to availability.",
+      "Royal Enfield Himalayan as the standard motorcycle for the entire journey. An upgrade to Royal Enfield Himalayan 450 is available at an additional cost.",
+      "Biking Gear – Riding jackets, knee guards and elbow guards provided. We recommend bringing your own gear for comfort.",
+      "Professional Ride Support – 1 Trip Captain, 1 Marshal, 1 Mechanic and 1 Backup Vehicle dedicated to luggage support.",
+      "Fuel charges for the entire trip as per the itinerary.",
+      "Standard helmets provided; personal helmets are recommended for better fit and comfort.",
+      "Inner Line Permits for all restricted areas covered in the itinerary.",
+      "Wildlife and environmental fees for protected zones covered in the itinerary.",
+      "Sightseeing and route access as per the itinerary.",
+      "Oxygen cylinder and basic first-aid support throughout the trip.",
+      "Airport pickup and drop at predetermined group timings."
     ],
     "notIncluded": [
-      "Any meals or services not clearly mentioned under “Inclusions.”",
-      "Transport outside the itinerary (e.g., private transfers, taxis not mentioned).",
-      "Entry fees to attractions, camera charges (still/video), parking, or other local permits.",
-      "Lunch, beverages, soft drinks, alcohol, mineral water, etc.",
-      "Personal expenses such as tips, telephone calls, laundry, souvenirs, etc.",
-      "Travel Insurance, including coverage for high altitude, medical evacuation, and bike damage.",
-      "Bonfire fees or campsite extras unless specifically added in your package.",
-      "Room service or restaurant bills outside the meal plan.",
-      "Security Deposit for the bike (e.g., refundable security if applicable).",
-      "Any cost arising due to unforeseen circumstances such as landslides, roadblocks, weather delays, political disturbances, or natural calamities.",
-      "GST or applicable taxes if not included in the quoted package price.",
-      "Anything else not specifically mentioned under “Inclusions.”"
+      "Lunch, beverages, soft drinks, alcohol, mineral water and any meals outside the included meal plan.",
+      "Entry fees to attractions, monasteries and other sightseeing places, wherever applicable.",
+      "Parking charges and any additional local permits or permissions not covered under the inclusions.",
+      "Personal expenses such as tips, telephone calls, laundry, souvenirs and shopping.",
+      "Travel insurance, including high-altitude medical coverage, medical evacuation and motorcycle damage coverage.",
+      "Bonfire fees and additional campsite facilities or activities unless specifically mentioned in the package.",
+      "Room service and restaurant bills outside the included meal plan.",
+      "Refundable motorcycle security deposit, if applicable.",
+      "Private transfers, taxis or transportation outside the planned itinerary and scheduled group airport transfers.",
+      "Any additional costs arising from unforeseen circumstances such as landslides, roadblocks, weather delays, political disturbances or natural calamities.",
+      "GST or other applicable taxes, if not included in the quoted package price."
     ],
-    "payment": [
-      "To confirm your booking, a minimum of 30% of the total trip cost must be paid at the time of booking.",
-      "The remaining 70% of the total amount must be cleared at least 30 days prior to the departure date.",
-      "In case the booking is made within 30 days of departure, 100% payment is required at the time of booking.",
-      "Failure to adhere to the payment schedule may result in automatic cancellation of the booking without prior notice, and applicable cancellation charges will apply."
-    ],
-    "cancellation": [
-      "The booking amount (30%) is non-refundable under all circumstances.",
-      "Cancellations made 30 days or more prior to the departure date will attract a cancellation charge of 20% of the total trip cost.",
-      "Cancellations made within 30 days of departure will attract 100% cancellation charges (no refund).",
-      "If the remaining balance payment is not cleared within the specified timeline, the booking will stand cancelled automatically and the amount paid will be forfeited without refund.",
-      "No refund will be provided for unused services, no-shows, or early exit from the trip."
-    ],
+    "payment": [],
+    "cancellation": [],
     "altitude": [],
+    "bestTime": {
+      "heading": "Best Time to Visit",
+      "intro": "The Leh–Ladakh with Turtuk motorcycle expedition can be planned from April to September. Each month offers a different experience.",
+      "key": "April is generally not recommended for the complete motorcycle circuit. June to September is the main riding season.",
+      "months": [
+        { "m": "Jan", "tone": "plain" },
+        { "m": "Feb", "tone": "plain" },
+        { "m": "Mar", "tone": "plain" },
+        { "m": "Apr", "tone": "closed" },
+        { "m": "May", "tone": "quiet" },
+        { "m": "Jun", "tone": "open" },
+        { "m": "Jul", "tone": "open" },
+        { "m": "Aug", "tone": "open" },
+        { "m": "Sep", "tone": "open" },
+        { "m": "Oct", "tone": "plain" },
+        { "m": "Nov", "tone": "plain" },
+        { "m": "Dec", "tone": "plain" }
+      ],
+      "seasons": [
+        {
+          "title": "April to May",
+          "when": "Early Spring & Beginning of the Riding Season",
+          "tone": "quiet",
+          "d": "April – Early Spring: April marks the beginning of spring in Ladakh, but winter conditions can still prevail at higher altitudes. Leh begins to warm up, while Khardung La and other mountain routes may remain snow-covered or inaccessible. This month is generally not recommended for the complete motorcycle circuit.\nMay – Beginning of the Riding Season: Snow begins to clear from the mountain roads, and the region gradually prepares for the summer season. However, Khardung La and the Shyok route may still face snow, ice and difficult road conditions."
+        },
+        {
+          "title": "June",
+          "when": "Start of the Main Season",
+          "tone": "open",
+          "d": "June is a good time to begin the expedition. Most major routes generally become accessible, and the valleys start turning green. Snow can still be seen around the higher passes, while daytime conditions become more comfortable for riding."
+        },
+        {
+          "title": "July to August",
+          "when": "Peak Summer",
+          "tone": "open",
+          "d": "July brings warmer days, green landscapes and active village life. Turtuk's apricot orchards are particularly beautiful around this time. However, snowmelt can lead to stronger water crossings along the Shyok route, especially during the afternoon.\nAugust offers relatively warm daytime conditions and good opportunities to explore Nubra Valley and Turtuk. It is also a busy travel month. Water crossings and occasional weather-related disruptions on approach roads should be considered while planning."
+        },
+        {
+          "title": "September",
+          "when": "Autumn Begins",
+          "tone": "open",
+          "d": "September is one of the most rewarding months for this journey. The skies are generally clearer, tourist crowds begin to reduce and the landscape takes on autumn colours.\nTemperatures drop, particularly at night and around high mountain passes, so warm riding gear is essential."
+        }
+      ]
+    },
+    "region": [
+      {
+        "t": "Leh – The Starting Point",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_8386-scaled.jpg",
+        "d": "Leh is the main town of Ladakh and the starting point of our journey, situated at approximately 3,500 metres. It is surrounded by high mountain ranges, monasteries and the Indus Valley. We begin with time to acclimatise before exploring the nearby attractions of Sham Valley, including the Hall of Fame, Gurudwara Pathar Sahib, Magnetic Hill and the Indus–Zanskar confluence near Nimmu."
+      },
+      {
+        "t": "Khardung La and Nubra Valley",
+        "img": "https://driftmates.com/photos/uploads/2026/09/IMG_0659-scaled.jpg",
+        "d": "Khardung La connects Leh with Nubra Valley and is one of the major high-altitude passes on this route. Beyond the pass, the landscape opens into a wide valley shaped by the Shyok and Nubra rivers. Nubra is known for its villages, monasteries and the sand dunes of Hunder, where Bactrian camels can be found. It is a striking change from the rocky mountain terrain around Leh."
+      },
+      {
+        "t": "Turtuk – A Village with Balti Heritage",
+        "img": "https://driftmates.com/photos/uploads/2026/02/IMG_7060-2048x1152.jpg",
+        "d": "Located in the northern part of Nubra Valley, close to the Line of Control, Turtuk has a distinct cultural identity shaped by its connection with Baltistan. The village opened to tourists in 2010. Its traditional stone houses, narrow lanes, apricot orchards and wooden architecture offer a glimpse into local Balti life. During our visit, we explore the village on foot and visit places such as the Balti Heritage House and the traditional wooden mosque."
+      },
+      {
+        "t": "Shyok Valley and Pangong Tso",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_8386-scaled.jpg",
+        "d": "From Nubra, the journey continues along the Shyok River towards Pangong Tso. This route passes through remote mountain terrain and small settlements, with the river accompanying much of the ride. Pangong Tso lies at approximately 4,350 metres and stretches across the India–Tibet region. Its appearance changes with the light, creating different shades of blue throughout the day."
+      },
+      {
+        "t": "Chang La and the Return to Leh",
+        "img": "https://driftmates.com/photos/uploads/2026/02/shey-palace.webp",
+        "d": "On the return journey, we cross Chang La, another high mountain pass connecting the Pangong region with Leh. Along the way, we stop at Thiksey Monastery, known for its hilltop setting and multi-storey complex, and Shey Palace, the former summer residence of Ladakh's royal family. From here, we continue towards Leh, completing the journey."
+      }
+    ],
+    "chapters": [],
     "faqs": [
       {
-        "q": "Do I need permits to ride to Nubra, Pangong, and Turtuk?",
-        "a": "Yes, because parts of this itinerary pass through border or inner restricted areas, you will need an Inner Line Permit (ILP) or equivalent local district permit. Foreign travellers may require a Protected Area Permit (PAP) as per government rules. Driftmates handles all permit arrangements in advance; you only need to carry your original ID and the printed permit during the trip."
+        "q": "Do I need permits for Nubra Valley, Turtuk and Pangong Tso?",
+        "a": "Yes. Driftmates arranges the required permits covered under the package."
       },
       {
-        "q": "What documents are required for permits?",
-        "a": "Domestic riders typically need a government-issued ID (Aadhaar, passport, or voter ID) and basic personal information. Foreign nationals require a passport and valid visa to apply for PAP. Always carry both digital and printed copies of your permits and ID for checks during the ride."
+        "q": "What documents should I carry?",
+        "a": "A valid government-issued photo ID is required for Indian travellers. Foreign nationals should carry their passport and valid Indian visa."
       },
       {
-        "q": "What type of bike is recommended for this expedition?",
-        "a": "We recommend a mid-weight adventure bike such as a Royal Enfield Himalayan, KTM 390 Adventure, or similar ADV class motorcycle. These bikes handle both sealed roads and uneven/gravel stretches commonly found on remote Ladakh routes."
+        "q": "Which motorcycle is provided?",
+        "a": "Royal Enfield Himalayan, Himalayan 450 upgrades are available at an additional cost, subject to availability."
       },
       {
-        "q": "Is this trip suitable for beginner riders?",
-        "a": "This itinerary is best suited for riders with at least some mountain riding experience. Roads can be narrow, weather conditions change quickly, and off-road or gravel sections may appear after Nubra and toward Turtuk. Beginners should prepare with prior hill rides before attempting this expedition."
+        "q": "Is this trip suitable for beginners?",
+        "a": "Some prior motorcycle riding experience is recommended, especially on mountain roads."
       },
       {
-        "q": "What is the highest altitude we’ll reach?",
-        "a": "The highest points on this route include Khardung La (5,359M) and other high passes. Altitude sickness (AMS) can affect anyone regardless of fitness level.Driftmates’ itineraries include proper acclimatization, hydration guidance, oxygen support, and first-aid readiness. If symptoms become severe, a descent is the safest measure."
+        "q": "What is the highest altitude on this trip?",
+        "a": "Khardung La and Chang La are both around 5,359–5,360 metres."
       },
       {
         "q": "Do I need to be physically fit?",
-        "a": "Yes. Riders should have basic cardiovascular fitness and be comfortable riding 5–8 hours per day. Conditioning with cardio, strength exercises, and hill riding before the trip helps significantly."
+        "a": "Yes. Reasonable fitness and the ability to ride for several hours are important."
       },
       {
-        "q": "Where can I refill fuel along the route?",
-        "a": "Fuel stations are reliably available in Leh and major towns like Karu and Diskit. After leaving Leh, fuel options become limited. Carrying extra approved fuel or relying on your support vehicle’s fuel backup is recommended for long stretches toward Nubra or Pangong."
+        "q": "Is fuel included?",
+        "a": "Yes. Fuel for the entire planned itinerary is included."
       },
       {
-        "q": "Are ATMs and card payments available on the way?",
-        "a": "ATMs and card payments work in Leh and select towns. After you leave Leh, ATM access is very limited, and many remote vendors accept only cash. It’s best to carry enough cash for personal expenses before leaving Leh."
+        "q": "Are ATMs and card payments available?",
+        "a": "ATMs are available in Leh, but cash is recommended for remote areas."
       },
       {
-        "q": "Is emergency support available in remote areas?",
-        "a": "Yes, Driftmates provides trained leaders, backup vehicles, a mechanic, oxygen, and first-aid kits. In the rare event of serious medical need, evacuation is handled through local emergency protocols. However, evacuation in remote high-altitude zones can be costly, so travel insurance that includes evacuation is strongly recommended."
+        "q": "Is emergency support available?",
+        "a": "Yes. A Trip Captain, Marshal, Mechanic, backup vehicle, oxygen cylinder and basic first aid are provided."
       },
       {
-        "q": "What happens if weather or road closures affect the itinerary?",
-        "a": "Mountain conditions are unpredictable. Landslides, snow, or local advisories may cause temporary route closures. If this occurs, the itinerary may be adjusted for safety. Any additional accommodation or transport due to unforeseen delays is usually the responsibility of participants unless covered by operator policies."
+        "q": "What if roads close due to weather?",
+        "a": "The itinerary may be adjusted according to road conditions, weather and local authorities' instructions."
       },
       {
-        "q": "Will I have mobile network coverage?",
-        "a": "Mobile networks (especially postpaid SIMs) work reliably around Leh and some main valleys. However, in remote sections like Nubra interior, Shyok route, Turtuk, and sections toward Pangong, connectivity can be extremely weak or unavailable. Plan accordingly."
+        "q": "Will mobile networks work throughout the trip?",
+        "a": "No. Connectivity is limited or unavailable in several remote areas."
       },
       {
-        "q": "Can foreign nationals travel all sections, including Turtuk?",
-        "a": "Foreign nationals generally require a PAP, and access can vary based on evolving rules in sensitive border regions. Confirm current entry requirements with Driftmates before booking to ensure compliance."
+        "q": "Can foreign nationals visit Turtuk?",
+        "a": "Access depends on nationality and current permit regulations. Please check eligibility with Driftmates before booking."
       },
       {
-        "q": "Are there specific local rules in villages like Turtuk?",
-        "a": "Yes. Turtuk is a village with a unique Balti heritage and proximity to the Line of Control. Respect local customs, avoid restricted areas, follow security guidance, and seek permission before photographing people or sensitive installations."
+        "q": "Are there local guidelines to follow in Turtuk?",
+        "a": "Respect local customs, seek permission before photographing residents and follow restrictions in sensitive areas."
       },
       {
-        "q": "Should I carry travel insurance?",
-        "a": "Absolutely. High-altitude regions pose unique risks (AMS, evacuation, unexpected closures). A travel insurance policy covering high-altitude evacuation and medical emergencies is essential for your safety and peace of mind. From Rs 40,000.00 Original price was: Rs 40,000.00. Rs 35,500.00 Current price is: Rs 35,500.00."
+        "q": "Is travel insurance compulsory?",
+        "a": "We strongly recommend insurance covering high-altitude motorcycle travel, medical emergencies and evacuation."
       }
     ],
     "days": [
       {
-        "n": "Day 1",
+        "n": "Day 01",
         "t": "Arrival in Leh",
-        "d": "You land at Leh airport and the altitude hits you immediately. 3,500M is not a joke and your first job today is to do very little.\nCheck in, drink water, and rest. Your body needs time to adjust before you ride higher passes.\nIn the evening, walk up to Shanti Stupa for sunset over the Zanskar range and spend some time in Leh Market getting a feel for the town.\nGood first night's sleep matters more than it sounds here. Day 3 is Khardung La and you want to be ready for it."
+        "d": "Arrival and acclimatisation\nYour expedition begins in Leh, the main town of Ladakh, situated in the upper Indus Valley at approximately 3,500 metres above sea level.\nOn arrival at Kushok Bakula Rimpochee Airport, our team will receive you and transfer you to the hotel. The rest of the day is reserved for rest and acclimatisation. Flying into Leh means a rapid change in altitude, so it is important to give your body time to adjust.\nKeep the day relaxed. Stay hydrated, eat light meals and avoid strenuous activities. If you are feeling comfortable in the evening, you can take a gentle walk towards Shanti Stupa for views over Leh and the surrounding mountains. Leh Market is another place to spend some time exploring the town.\nA good first night's rest is important before we begin riding towards the higher mountain passes.\nMeals: Dinner\nOvernight stay: Leh"
       },
       {
-        "n": "Day 2",
+        "n": "Day 02",
         "t": "Leh Local Sightseeing and Ride Briefing",
-        "d": "Today is for light sightseeing and getting everything ready before the riding begins.\nWe visit Magnetic Hill, check out Gurudwara Pathar Sahib, and spend time at the Hall of Fame museum covering Ladakh's military history.\nThe Zanskar and Indus confluence is worth a stop too, two rivers meeting in a striking clash of colours.\nEvening is for bike allotment and the safety briefing. Ask everything you need to, this is the time for it.\nTomorrow is the big one. Khardung La and Nubra Valley. Sleep well."
+        "d": "Exploring the Indus Valley and preparing for the road\nToday is planned for light sightseeing around Leh and getting everything ready before the riding begins.\nAfter breakfast, we head towards Sham Valley. Our first stop is Magnetic Hill, known for the optical illusion that makes vehicles appear to move uphill on a seemingly level road.\nWe continue to Gurudwara Pathar Sahib, a place of worship maintained by the Indian Army and associated with the visit of Guru Nanak Dev Ji to the region.\nFurther along the route, we visit the Hall of Fame, a museum dedicated to the history of the Indian Army in Ladakh and the soldiers who have served in this region.\nWe also stop at the confluence of the Indus and Zanskar rivers near Nimmu, where the two rivers meet beneath the surrounding mountain slopes.\nAfter returning to Leh, the evening is dedicated to motorcycle allocation and the expedition briefing. Our team will explain the route, riding arrangements, road conditions and safety procedures. Riders will have time to check their motorcycles and equipment before the journey begins.\nMeals: Breakfast and dinner\nOvernight stay: Leh"
       },
       {
-        "n": "Day 3",
+        "n": "Day 03",
         "t": "Leh to Nubra Valley via Khardung La",
-        "d": "After breakfast we ride toward Khardung La at 5,359M. The climb is long, the air gets thin, and when you get to the top you will understand why this pass has a reputation.\nComing down into Nubra Valley is one of the more surprising moments of the trip. The landscape shifts from rocky high-altitude terrain to a wide river valley with sand dunes sitting right between the mountains.\nIn Hunder, you will spot the rare Bactrian camels, double-humped and quiet, left over from the days when this was a Silk Route trading corridor.\nCheck into your camp or guesthouse and take the evening slow.\nNubra has a way of surprising people. It does not look like it should exist here and that is exactly what makes it worth it."
+        "d": "Crossing Khardung La and entering the Nubra Valley\nAfter breakfast, we begin riding north from Leh towards Nubra Valley, crossing Khardung La, one of Ladakh's most recognised mountain passes.\nThe road climbs through a series of mountain bends, with the landscape becoming increasingly rugged as we approach the pass. At approximately 5,359 metres, Khardung La offers our first major high-altitude riding experience of the expedition. We make a short stop at the top before beginning the descent towards North Pullu.\nAs we descend, the landscape gradually changes. The rocky mountain slopes open into the wide river valley of Nubra, where small settlements, cultivated fields and sand dunes sit against the surrounding mountains.\nWe continue towards Diskit and Hunder. Diskit is the main settlement of Nubra Valley and is known for its hilltop monastery overlooking the valley.\nAround Hunder, the landscape takes on a different character. Sand dunes stretch between the mountains, and the area is known for its Bactrian camels, a reminder of the old trade routes that once connected Ladakh with Central Asia.\nAfter reaching Nubra, we check in to our accommodation and keep the evening relaxed.\nMeals: Breakfast and dinner\nOvernight stay: Nubra Valley"
       },
       {
-        "n": "Day 4",
-        "t": "Nubra to Turtuk and Back",
-        "d": "Today is the ride most people on this trip come for. We head north along the Shyok River toward Turtuk, one of India's northernmost villages.\nTurtuk only opened to tourists in 2010. It has a Balti culture with roots in Baltistan, stone houses, apricot orchards, narrow lanes, and a way of life that feels like it belongs in a different century.\nVisit the Balti Heritage House and the wooden mosque. Spend time walking around. Talk to people if you can. Turtuk is the kind of place that gives back the more time you give it.\nWe ride back to Nubra for the night.\nYou just rode to one of the most remote and least visited villages in India. Not many riders can say that."
+        "n": "Day 04",
+        "t": "Nubra Valley to Turtuk and Back",
+        "d": "Riding towards one of India's northernmost villages\nToday we ride further north along the Shyok River towards Turtuk, one of India's northernmost villages. This is the main highlight of the expedition and offers a different perspective on Ladakh's geography, history and local culture.\nTurtuk has a distinct Balti identity and was part of Baltistan before the region was divided in 1947. It came under Indian administration following the 1971 war and opened to tourists in 2010.\nAs we approach the village, the landscape becomes greener, with apricot orchards, cultivated fields and traditional stone houses appearing along the mountain slopes. This is quite different from the dry, open terrain found in much of Ladakh.\nAfter reaching Turtuk, we spend time walking through its narrow village lanes and exploring its traditional settlements. We visit the Balti Heritage House to understand the region's history, customs and way of life. The wooden mosque is another important part of the village's cultural landscape.\nThere is time to explore the village at a relaxed pace, interact with local residents respectfully and experience the distinct character of Turtuk.\nAfter spending time in the village, we ride back along the Shyok River route towards Nubra Valley.\nMeals: Breakfast and dinner\nOvernight stay: Nubra Valley"
       },
       {
-        "n": "Day 5",
-        "t": "Nubra to Pangong Tso via Shyok Route",
-        "d": "Today is a longer day on the road. We ride from Nubra to Pangong Tso along the Shyok River route, a quieter path with mountain views stretching the whole way.\nPangong sits at 4,350M and stretches from India into Tibet. The lake shifts colour through the day depending on the light, deep blue in the morning, turquoise by afternoon, and almost silver as the sun drops.\nCheck into your camp by the water. The rest of the day is yours.\nAfter Turtuk yesterday, Pangong feels like the other side of Ladakh completely. Both are worth it. Sunset here is something you will not forget."
+        "n": "Day 05",
+        "t": "Nubra Valley to Pangong Tso via Shyok Route",
+        "d": "Following the Shyok River towards Pangong Tso\nToday is a longer day on the road as we leave Nubra Valley and travel towards Pangong Tso through the Shyok River route.\nThe road follows sections of the Shyok River through remote mountain terrain. Along the way, we pass small settlements and long stretches of rugged valley, with the river appearing and disappearing beside the road.\nThe route takes us towards Durbuk and Tangtse before continuing to Pangong Tso. As we approach the lake, the landscape opens up to reveal a long stretch of water surrounded by barren mountain ranges.\nLocated at approximately 4,350 metres, Pangong Tso is a high-altitude lake extending from eastern Ladakh into Tibet. Its appearance changes with the light, shifting between shades of blue, turquoise and grey throughout the day.\nAfter reaching Pangong, we check in to our camp near the lake. The rest of the day is kept free to explore the surroundings and enjoy the open landscape.\nMeals: Breakfast and dinner\nOvernight stay: Pangong Tso\nRoute note: The Shyok route is dependent on road conditions and local access. An alternative route may be required if the road is closed."
       },
       {
-        "n": "Day 6",
-        "t": "Pangong to Leh via Chang La",
-        "d": "Wake up early for sunrise over Pangong Tso. The colours on the water in the morning are different from any other time of day. Worth the early alarm.\nWe ride back to Leh over Chang La at 5,360M, the last high pass of the trip and a proper one.\nOn the way we stop at Thiksey Monastery, a beautiful 12-storey monastery on a hill with views of the full valley, and Shey Palace, the former summer capital of Ladakh.\nWe arrive back in Leh by evening for a farewell dinner together.\nFull loop done. Khardung La, Turtuk, Pangong, Chang La. That is a proper week in Ladakh."
+        "n": "Day 06",
+        "t": "Pangong Tso to Leh via Chang La",
+        "d": "Returning to Leh through another high mountain pass\nWe begin the morning at Pangong Tso, with time to experience the lake during the early hours when the changing light creates different shades across the water.\nAfter breakfast, we get back on our motorcycles and begin the return journey towards Leh, crossing Chang La at approximately 5,360 metres. The road climbs through a series of mountain bends before reaching the pass, offering another high-altitude riding experience on this expedition.\nAfter crossing Chang La, we descend towards the Indus Valley. Along the way, we plan a stop at Thiksey Monastery, one of Ladakh's prominent Buddhist monasteries. Built across a hillside, its multi-level complex overlooks the surrounding valley.\nWe also visit Shey Palace, the former summer residence of the kings of Ladakh. The palace offers an insight into the region's royal history and traditional architecture.\nAfter exploring these places, we continue towards Leh and reach the town by evening. The group comes together for a farewell dinner, bringing the riding expedition to a close.\nMeals: Breakfast and dinner\nOvernight stay: Leh"
       },
       {
-        "n": "Day 7",
+        "n": "Day 07",
         "t": "Departure from Leh",
-        "d": "Last breakfast in Leh before you check out and head to the airport.\nThe trip ends here, but Turtuk, Pangong, the Bactrian camels in Hunder, the quiet of the Shyok route, all of that travels back with you.\nA famous pass.  A border village most miss.  A lake that shifts colour.  Ladakh the way it should be seen."
+        "d": "The expedition concludes\nAfter breakfast, check out from the hotel and transfer to Leh Airport according to your flight schedule.\nYour expedition concludes in Leh after seven days of riding through Ladakh's mountain passes, river valleys, traditional settlements and high-altitude lakes.\nFrom crossing Khardung La to spending time in the Balti village of Turtuk and following the Shyok River towards Pangong Tso, this route brings together some of the region's most distinctive landscapes and cultural experiences.\nMeals: Breakfast"
       }
     ]
   },
@@ -2922,5 +3429,250 @@ export const journeys = [
         "d": "Reach Delhi early morning with a refreshed mind and lasting memories."
       }
     ]
+  },
+  {
+    "slug": "tawang",
+    "source": "tawang-kaziranga",
+    "title": "Tawang & Kaziranga",
+    "subtitle": "An experience-led journey through the Eastern Himalayas",
+    "destination": "Arunachal Pradesh",
+    "place": "arunachal",
+    "kind": "Road Journey · Culture · Wildlife",
+    "nights": "9 Nights | 10 Days",
+    "pickup": "Guwahati",
+    "route": "Guwahati → Bhalukpong → Dirang → Tawang → Bum La → Bomdila → Kaziranga → Guwahati",
+    "season": "November to April is the usual window. July and August are not recommended.",
+    "overviewTitle": "The Journey",
+    "regionStyle": "cards",
+    "regionKicker": "Arunachal & Assam",
+    "regionHeading": "Understanding the Region",
+    "mealCodes": true,
+    "coverPanels": true,
+    "itineraryHeading": "10 days on the road",
+    "reading": "",
+    "closing": "",
+    "terms": [],
+    "image": "https://driftmates.com/photos/uploads/2026/09/IMG_9844-scaled.jpg",
+    "gallery": [
+      "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
+      "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg",
+      "https://driftmates.com/photos/uploads/2026/09/b2a386f3-82d5-4c6c-8824-76f22570eff7-scaled.jpg"
+    ],
+    "summary": "A road journey from the forested foothills of Arunachal Pradesh to Tawang, then down to the grasslands of Kaziranga.",
+    "overview": "There is a different side to Northeast India, where the mountains of Arunachal Pradesh rise from forested foothills into high-altitude valleys, remote settlements and landscapes shaped by centuries of cultural exchange. The region of West Kameng and Tawang, in particular, offers a closer understanding of the Eastern Himalayas through its mountain communities, Buddhist heritage and history.\nFor generations, this region has been home to indigenous communities, including the Monpa, whose traditions are closely connected with Tibetan Buddhist culture. Monasteries, traditional architecture, local festivals and village life remain an important part of the region's identity. Its mountain passes also hold a significant place in India's modern history, particularly during the 1962 Indo-China War.\nOur journey takes us from the foothills of Bhalukpong through the mountain settlements of Bomdila and Dirang, where the landscape gradually changes from forested valleys to higher mountain terrain. We explore the monasteries and surroundings of Dirang, spend time in Sangti Valley and continue towards Tawang across Sela Pass. Along the way we visit Jaswant Garh War Memorial and Nuranang Waterfall before reaching Tawang, a mountain town known for its Buddhist heritage and its proximity to the international border.\nIn Tawang we visit the historic Tawang Monastery, the high-altitude lakes of PT Tso and Sangetsar, and travel towards Bum La Pass, where the mountain landscape meets one of India's strategically important border regions.\nThe return journey takes us through Bomdila before descending towards Assam and the grasslands of Kaziranga National Park. Here the mountain scenery gives way to the floodplains and wetlands of the Brahmaputra, home to the Indian one-horned rhinoceros and a diverse range of wildlife. A morning jeep safari is the chance to explore this landscape.\nThis is not a journey designed around covering as many places as possible. Time is kept for Dirang and Tawang, so there is room to understand their cultural landscape and to feel the contrast between the high mountains of Arunachal Pradesh and the wildlife habitats of Assam.",
+    "highlights": [
+      "9 nights of accommodation on a twin-sharing basis.",
+      "Private transportation from Guwahati to Guwahati, with Inner Line Permit assistance.",
+      "Bum La Pass excursion, subject to permit and military clearance, and one Kaziranga jeep safari."
+    ],
+    "included": [
+      "9 nights' accommodation on a twin-sharing basis.",
+      "Breakfast and dinner as mentioned in the itinerary.",
+      "Private transportation throughout the journey, from Guwahati to Guwahati.",
+      "Airport transfers as per the itinerary.",
+      "Sightseeing and excursions mentioned in the itinerary.",
+      "Bum La Pass excursion, subject to permit and military clearance.",
+      "One jeep safari in Kaziranga National Park.",
+      "Inner Line Permit assistance and arrangement.",
+      "Trip coordination and on-ground assistance by Driftmates.",
+      "Local 4x4 vehicle for the Bum La excursion.",
+      "Kaziranga jeep safari, park entry charges, guide or vehicle fees."
+    ],
+    "notIncluded": [
+      "Flights, train tickets or travel to and from Guwahati.",
+      "Lunch, snacks, beverages and meals not mentioned in the itinerary.",
+      "Entry fees, camera fees and optional activities not mentioned under inclusions.",
+      "Personal expenses such as shopping, laundry and room service.",
+      "Travel insurance and personal medical expenses.",
+      "Any additional cost arising from weather conditions, road closures or unforeseen circumstances.",
+      "Anything not specifically mentioned under inclusions."
+    ],
+    "payment": [],
+    "cancellation": [],
+    "altitude": [],
+    "region": [
+      {
+        "t": "Bhalukpong",
+        "img": "https://driftmates.com/photos/uploads/2026/09/b2a386f3-82d5-4c6c-8824-76f22570eff7-scaled.jpg",
+        "d": "Bhalukpong sits along the Kameng River at the entrance to Arunachal Pradesh. It marks the transition from the plains of Assam into the forested hills of the Eastern Himalayas, and it is the entry point into West Kameng district. The landscape begins to change with every kilometre beyond the town."
+      },
+      {
+        "t": "Bomdila",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg",
+        "d": "Bomdila lies at approximately 2,400 metres and is an important centre of the Monpa community, as well as the administrative headquarters of West Kameng district.\nBomdila Monastery, also known as Gentse Gaden Rabgyel Ling, introduces the Buddhist traditions of the region through its prayer halls, traditional architecture and views across the surrounding mountains. The local market is known for traditional carpets, masks and other regional work."
+      },
+      {
+        "t": "Dirang and Sangti Valley",
+        "img": "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
+        "d": "Dirang is more than a stop on the road to Tawang. The valley is known for apple orchards, traditional villages and Buddhist heritage. Mandala Top has 108 Buddhist stupas arranged in a circle, with views over the surrounding ranges and forested slopes. Thupsung Dhargye Ling Monastery is an important centre of Buddhist learning.\nSangti Valley is one of the quieter landscapes around Dirang. It opens into broad meadows along the Sangti River, with traditional settlements and forested slopes. In winter it is a seasonal habitat for migratory black-necked cranes."
+      },
+      {
+        "t": "Sela Pass and Tawang",
+        "img": "https://driftmates.com/photos/uploads/2026/09/IMG_9844-scaled.jpg",
+        "d": "Sela Pass, at approximately 4,170 metres, is one of the significant mountain crossings in Arunachal Pradesh. The pass and Sela Lake are surrounded by high slopes, with snow in the colder months. Jaswant Garh War Memorial, dedicated to Rifleman Jaswant Singh Rawat, commemorates his role in the 1962 Indo-China War. Nuranang Waterfall, also known as Jang Falls, drops through the forested slopes nearby.\nTawang Monastery was founded in the 17th century by Merak Lama Lodre Gyatso. It is one of the largest Buddhist monasteries in the world and an important centre of the Gelugpa tradition. Its prayer halls, murals and scriptures are part of the spiritual life of the region. Urgelling Monastery is traditionally associated with the birthplace of the Sixth Dalai Lama."
+      },
+      {
+        "t": "Bum La and the high lakes",
+        "img": "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg",
+        "d": "Bum La Pass sits at approximately 4,572 metres near the Indo-China border. It holds considerable historical significance in connection with the 1962 Indo-China War. Its location, and the presence of the Indian Army, make the visit subject to military clearance, weather and road conditions.\nOn the return, Pangateng Tso, known as PT Tso, sits among mountain slopes. Sangetsar Lake, popularly known as Madhuri Lake, was formed after the 1950 earthquake. Standing tree trunks rise from the water against the mountains."
+      },
+      {
+        "t": "Kaziranga",
+        "img": "https://driftmates.com/photos/uploads/2026/09/b2a386f3-82d5-4c6c-8824-76f22570eff7-scaled.jpg",
+        "d": "Kaziranga National Park lies on the floodplains of the Brahmaputra and is one of India's most important wildlife conservation landscapes. It is internationally recognised for the Indian one-horned rhinoceros, and also supports wild elephants, wild water buffalo, swamp deer, tigers and a wide variety of resident and migratory birds.\nA morning jeep safari crosses grasslands, wetlands and forest corridors. Sightings are never guaranteed. They depend on the season, habitat conditions and animal movement. Safari operations are seasonal and generally run in the cooler months."
+      }
+    ],
+    "bestTime": {
+      "heading": "Best Time to Travel",
+      "intro": "The park generally operates during the cooler months, with November to April a commonly recommended period. Exact opening and closing dates can vary.",
+      "key": "July and August are not recommended for this fixed-route departure. Heavy rain can affect mountain roads, and Kaziranga can flood.",
+      "months": [
+        { "m": "Jan", "tone": "open" },
+        { "m": "Feb", "tone": "open" },
+        { "m": "Mar", "tone": "open" },
+        { "m": "Apr", "tone": "open" },
+        { "m": "May", "tone": "quiet" },
+        { "m": "Jun", "tone": "quiet" },
+        { "m": "Jul", "tone": "closed" },
+        { "m": "Aug", "tone": "closed" },
+        { "m": "Sep", "tone": "quiet" },
+        { "m": "Oct", "tone": "quiet" },
+        { "m": "Nov", "tone": "open" },
+        { "m": "Dec", "tone": "open" }
+      ],
+      "seasons": [
+        {
+          "title": "November to April",
+          "when": "Cooler months",
+          "tone": "open",
+          "d": "November to April is a commonly recommended period for this journey. Kaziranga safari operations generally run in these cooler months, subject to the park's official schedule and zone conditions."
+        },
+        {
+          "title": "July to August",
+          "when": "Peak monsoon",
+          "tone": "closed",
+          "d": "This fixed-route group departure is not recommended in July and August. Heavy rainfall can affect mountain roads, visibility and access to remote locations. Kaziranga also experiences seasonal flooding, which can affect park operations."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is this trip suitable for solo travellers?",
+        "a": "Yes. Solo travellers are welcome to join the group departure. It is a good opportunity for people who enjoy meeting fellow travellers and exploring new destinations together. Room-sharing arrangements will be communicated before booking. Private rooms can be requested at an additional cost, subject to availability."
+      },
+      {
+        "q": "Is this journey open to international travellers?",
+        "a": "Yes. International travellers can join, subject to the applicable entry permissions for Arunachal Pradesh. Foreign nationals require the relevant Protected Area Permit. Allow sufficient time for permit arrangements and for international flight connections."
+      },
+      {
+        "q": "Do I need an Inner Line Permit to visit Arunachal Pradesh?",
+        "a": "Yes. Indian nationals who are not native residents of Arunachal Pradesh require an Inner Line Permit to enter the state. Foreign nationals require the applicable Protected Area Permit instead. The team can share the application guidance before departure. Permits should be valid for the entire journey."
+      },
+      {
+        "q": "Is Bum La Pass included in the regular sightseeing route?",
+        "a": "Bum La Pass is part of the planned itinerary, but visiting the pass requires additional permission and a separate local vehicle. Access is subject to military clearance, weather and road conditions. The excursion may need to be modified or cancelled if permission is not granted."
+      },
+      {
+        "q": "How difficult is this journey?",
+        "a": "The journey is primarily a road-based exploration rather than a trekking expedition. No technical trekking experience is required. There are several long mountain drives, winding roads and visits to high-altitude locations. Travellers should be comfortable spending extended periods in a vehicle and walking around sightseeing stops."
+      },
+      {
+        "q": "What is the highest altitude reached during the journey?",
+        "a": "The highest planned point is Bum La Pass, at approximately 4,630 metres. Sela Pass is approximately 4,170 metres, and Tawang town is around 3,000 metres. The high-altitude excursion should be taken seriously, and the trip leader's guidance followed."
+      },
+      {
+        "q": "Can I skip the Bum La excursion?",
+        "a": "Yes. Travellers who do not wish to visit Bum La can remain in Tawang, subject to the group's local arrangements. The alternative should be discussed with the trip leader in advance."
+      },
+      {
+        "q": "What can we expect to see during the Kaziranga safari?",
+        "a": "Kaziranga is particularly known for the Indian one-horned rhinoceros. The park also supports wild elephants, wild water buffalo, swamp deer, tigers and a wide variety of resident and migratory birds. Wildlife sightings are never guaranteed. They depend on the season, habitat conditions and animal movement within the park."
+      },
+      {
+        "q": "Is the Kaziranga safari available throughout the year?",
+        "a": "No. Safari operations are seasonal and depend on the park's official opening schedule, weather and individual zone conditions. The park generally operates during the cooler months, with November to April a commonly recommended period. Exact opening and closing dates can vary."
+      },
+      {
+        "q": "Are meals included throughout the journey?",
+        "a": "The package includes nine breakfasts and nine dinners. Dinner starts on Day 01 in Bhalukpong, while breakfast begins on Day 02 and continues through Day 10 in Guwahati. Lunches, snacks, beverages and other meals are not included."
+      },
+      {
+        "q": "Is mobile network available throughout the journey?",
+        "a": "Network coverage varies. Larger towns generally have better connectivity, while remote mountain sections, high-altitude lakes and border areas may have limited or no signal. Download important information and keep essential contacts available offline."
+      },
+      {
+        "q": "What happens if weather affects the itinerary?",
+        "a": "Weather and road conditions can change quickly in the Eastern Himalayas. Snowfall, landslides, road closures and military restrictions can affect access, particularly to Sela Pass and Bum La. The trip leader and local team will decide with safety as the priority. Activities may be rearranged, modified or cancelled when required."
+      },
+      {
+        "q": "Are the flights included in the package?",
+        "a": "The journey starts and ends in Guwahati. Flights to and from Guwahati are not included. Arrange your own flights and allow sufficient time around the joining and departure dates."
+      },
+      {
+        "q": "What time should I book my return flight?",
+        "a": "Book the return flight from Guwahati on Day 10, after the included breakfast. The previous evening is spent in Guwahati, so the drive from Kaziranga on Day 09 does not have to connect directly to a flight."
+      },
+      {
+        "q": "Is this journey suitable during the monsoon?",
+        "a": "This fixed-route group departure is not recommended during July and August. Heavy rainfall can affect mountain roads, visibility and access to remote locations. Kaziranga also experiences seasonal flooding, which can affect park operations."
+      },
+      {
+        "q": "Will the itinerary remain exactly the same?",
+        "a": "The itinerary is the planned route and sightseeing programme. Mountain travel involves changing road and weather conditions, and some excursions require local permissions. The trip leader may adjust the sequence or make alternative arrangements when that is necessary for safety."
+      }
+    ],
+    "days": [
+      {
+        "n": "Day 01",
+        "t": "Guwahati to Bhalukpong",
+        "d": "The gateway to Arunachal Pradesh\nOur journey begins in Guwahati, travelling west towards the foothills of Arunachal Pradesh. Leaving the city behind, the road passes through the countryside of Assam, with the Brahmaputra valley and its surrounding settlements shaping much of the landscape.\nWe stop around Tezpur for refreshments and lunch before continuing towards Bhalukpong, situated along the Kameng River at the entrance to Arunachal Pradesh. Bhalukpong marks the transition from the plains of Assam into the forested hills of the Eastern Himalayas. It is also the entry point into West Kameng district, where the landscape gradually begins to change with every kilometre.\nOn reaching Bhalukpong, we complete the necessary entry formalities and check in. The evening is free to explore the river surroundings and settle into the mountain atmosphere.\nDistance: Approximately 230–240 km\nDriving time: 5–6 hours\nOvernight: Bhalukpong\nMeals: Dinner"
+      },
+      {
+        "n": "Day 02",
+        "t": "Bhalukpong to Dirang",
+        "d": "Through the mountain roads of West Kameng\nThe road from Bhalukpong follows the Kameng River as it gradually climbs into the mountains. Forested hills, river crossings and winding stretches mark the beginning of the journey through West Kameng.\nAlong the way we stop at Nichiphula Waterfall, a natural cascade surrounded by green mountain slopes. Further ahead, Nag Mandir offers a short stop at a shrine maintained by the Indian Army.\nWe reach Bomdila around lunchtime. Located at approximately 2,400 metres, the town is an important centre of the Monpa community and the administrative headquarters of West Kameng district. Bomdila Monastery, also known as Gentse Gaden Rabgyel Ling, introduces the Buddhist traditions of the region through its prayer halls, traditional architecture and views across the surrounding mountains.\nFrom Bomdila the road descends into the Dirang valley, known for its apple orchards, traditional villages and Buddhist heritage. The evening is free to explore the nearby surroundings.\nDistance: Approximately 140 km\nDriving time: 4–5 hours, excluding stops\nOvernight: Dirang\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 03",
+        "t": "Exploring Dirang",
+        "d": "Mandala Top, Buddhist heritage and Sangti Valley\nDirang is more than a stop along the road to Tawang. Its surrounding villages, monasteries and open valleys offer a closer look at life in the mountains of West Kameng.\nWe begin towards Mandala Top, known for its 108 Buddhist stupas arranged in a circular formation. Set above the valleys, the site opens onto the mountain ranges and forested slopes.\nReturning towards Dirang, we visit Thupsung Dhargye Ling Monastery, an important centre of Buddhist learning. Its architecture and setting reflect the region's longstanding Buddhist traditions.\nThe journey continues to Sangti Valley, one of the quieter landscapes around Dirang. The valley opens into broad meadows along the Sangti River, with traditional settlements and forested slopes. During winter it becomes a seasonal habitat for migratory black-necked cranes. At other times of the year, the open countryside and the river make it a pleasant place to walk.\nWe return to Dirang by evening.\nDistance: Approximately 60–80 km\nOvernight: Dirang\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 04",
+        "t": "Dirang to Tawang",
+        "d": "Crossing Sela Pass into the high Himalayas\nThe drive towards Tawang moves into a different landscape. As the road climbs beyond Dirang, the green valleys give way to rugged mountain terrain, high-altitude lakes and the surroundings of Sela Pass.\nSituated at approximately 4,170 metres, Sela Pass is one of the most significant mountain crossings in Arunachal Pradesh. The pass and nearby Sela Lake are surrounded by high slopes, with snow during the colder months. We spend time around the lake and the pass before continuing to Jaswant Garh War Memorial. Dedicated to Rifleman Jaswant Singh Rawat, the memorial commemorates his role during the 1962 Indo-China War and remains an important landmark on this route.\nFurther ahead we stop at Nuranang Waterfall, also known as Jang Falls. Surrounded by forested slopes, the waterfall drops through the mountains and is one of the most recognisable natural stops near Tawang.\nFrom here the road continues to Tawang, where we check in.\nDistance: Approximately 140 km\nDriving time: 5–6 hours, excluding stops\nOvernight: Tawang\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 05",
+        "t": "Bum La Pass and the high lakes",
+        "d": "Towards the Indo-China frontier\nBeyond Tawang, the road climbs further into high-altitude lakes, open mountain terrain and remote border settlements.\nOur destination is Bum La Pass, at approximately 4,572 metres near the Indo-China border. The pass holds considerable historical significance in connection with the 1962 Indo-China War. Its strategic location, and the presence of the Indian Army, make it one of the most distinctive places on the journey. The route itself passes through exposed mountain terrain and several high-altitude viewpoints. The visit goes ahead only with military clearance, and only if weather and road conditions allow.\nOn the return we explore the lakes around Tawang. Pangateng Tso, commonly known as PT Tso, is surrounded by mountain slopes. We also visit Sangetsar Lake, popularly known as Madhuri Lake. Formed after the 1950 earthquake, it is known for the standing tree trunks that rise from the water against the mountains.\nAfter the high-altitude surroundings, we return to Tawang for the evening.\nDistance: Approximately 80–100 km round trip\nDriving time: 5–6 hours\nOvernight: Tawang\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 06",
+        "t": "Exploring Tawang",
+        "d": "Monasteries, history and the cultural heritage of Monpa country\nTawang is known for its mountain setting and for a deep-rooted Buddhist culture. Today is for the town and its significant cultural landmarks.\nWe visit Tawang Monastery, founded in the 17th century by Merak Lama Lodre Gyatso. It is one of the largest Buddhist monasteries in the world and an important centre of the Gelugpa tradition. Its prayer halls, murals, traditional architecture and collection of Buddhist scriptures offer an insight into the spiritual life of the region.\nThe Giant Buddha Statue gives another view of the Tawang valley, overlooking the surrounding mountains and settlements. Tawang War Memorial, built in memory of the Indian soldiers who died in the 1962 Indo-China War, is a place to understand the region's military history and its strategic importance.\nDepending on the time available, we also explore Urgelling Monastery, traditionally associated with the birthplace of the Sixth Dalai Lama, along with Ani Gompa and Khinmey Monastery.\nThe remainder of the day can be spent in the local market, where Monpa handicrafts, handwoven carpets and regional products reflect the area's cultural identity.\nDistance: Approximately 20–30 km\nOvernight: Tawang\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 07",
+        "t": "Tawang to Bomdila",
+        "d": "Retracing the mountain roads of West Kameng\nWe leave Tawang and begin the return towards Bomdila, travelling once again through the high mountain landscapes of Sela Pass. The road offers another look at the changing mountain scenery. Depending on weather and road conditions, we stop along the way for refreshments and photographs.\nAs we descend towards West Kameng, the landscape changes from exposed high-altitude terrain to forested slopes and mountain settlements.\nOn reaching Bomdila we check in. If time permits, the evening can be spent in the local market and handicraft shops, known for traditional carpets, masks and other regional products.\nDistance: Approximately 180 km\nDriving time: 6–7 hours, including stops\nOvernight: Bomdila\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 08",
+        "t": "Bomdila to Kaziranga",
+        "d": "From the Eastern Himalayas to the plains of Assam\nLeaving the mountain landscapes of Arunachal Pradesh behind, we descend towards Assam and continue to Kaziranga National Park. The route passes the lower settlements of West Kameng before opening into the plains. Forested hills give way to agricultural fields, tea gardens and open countryside. That change of landscape is one of the defining parts of the drive. We take breaks along the way for refreshments and lunch.\nKaziranga lies on the floodplains of the Brahmaputra and is one of India's most important wildlife conservation landscapes. The park is internationally recognised for its population of the Indian one-horned rhinoceros and for the variety of wildlife around it.\nOn reaching the Kaziranga area we check in near the national park. The rest of the evening is free, before the morning safari.\nDistance: Approximately 220–250 km\nDriving time: Allow 7–8 hours\nOvernight: Kaziranga\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 09",
+        "t": "Kaziranga safari and Guwahati",
+        "d": "Into the grasslands of Kaziranga\nThe day begins early with a morning jeep safari in Kaziranga National Park. Spread across grasslands, wetlands and forest corridors, the park supports an extraordinary variety of wildlife. It is particularly known for the Indian one-horned rhinoceros, alongside wild elephants, wild water buffalo, swamp deer and several species of birds.\nThe safari is a chance to move through these habitats and see wildlife in its surroundings. Sightings depend on the season and on conditions in the park, so every morning is different.\nWe return to the accommodation for breakfast and check out, then drive towards Guwahati. The road follows the countryside of Assam, through tea-growing regions, settlements and agricultural land, with stops for refreshments and lunch.\nOn reaching Guwahati we check in. The evening is free after the drive.\nDistance: Approximately 200–220 km to Guwahati\nOvernight: Guwahati\nMeals: Breakfast and dinner"
+      },
+      {
+        "n": "Day 10",
+        "t": "Guwahati departure",
+        "d": "The journey comes to an end\nOur journey through Arunachal Pradesh and Assam ends today. The morning is free for breakfast and departure preparations. After breakfast we check out and transfer to Guwahati Airport according to individual flight schedules.\nFrom the mountain valleys of Dirang to the monasteries of Tawang and the grasslands of Kaziranga, the route has brought together the landscapes that make this part of Northeast India distinct.\nWe conclude in Guwahati.\nMeals: Breakfast"
+      }
+    ]
   }
+
 ];

@@ -32,7 +32,14 @@ export default function SeasonBox({ journey }) {
   const seasonIndex = Math.max(0, seasons.findIndex((season) => season.id === active.id));
   const photo = frames[seasonIndex % Math.max(frames.length, 1)];
   const lines = (active.note || "").split("\n").filter((line) => line.trim());
-  const titled = lines.length > 1 && !/^(The Experience|What to Expect)\b/.test(lines[0]);
+  const heading = lines[0]?.trim() || "";
+  const colon = heading.indexOf(":");
+  const shortHeading = heading.length > 0
+    && heading.length <= 64
+    && !/[.!?]$/.test(heading)
+    && !/^(The Experience|What to Expect)\b/.test(heading)
+    && !(colon >= 0 && heading.length - colon > 28);
+  const titled = lines.length > 1 && shortHeading;
   const title = titled ? lines[0] : "";
   const body = titled ? lines.slice(1) : lines;
 
