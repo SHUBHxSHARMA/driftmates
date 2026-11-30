@@ -612,6 +612,19 @@ section { padding: 96px 0; }
 
 .split { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 28px; align-items: start; }
 .overview-split { grid-template-columns: 1fr 1fr; gap: 40px; }
+@media (min-width: 981px) {
+  .overview-split { align-items: stretch; }
+  .overview-split > .prose {
+    height: 0;
+    min-height: 100%;
+    overflow-y: auto;
+    padding-right: 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #c4b8a4 transparent;
+  }
+  .overview-split > .prose::-webkit-scrollbar { width: 8px; }
+  .overview-split > .prose::-webkit-scrollbar-thumb { background: #c4b8a4; border-radius: 8px; }
+}
 .prose h2 { font-size: 36px; margin: 0 0 10px; font-weight: 400; }
 .prose p { color: var(--ink-soft); }
 .day {

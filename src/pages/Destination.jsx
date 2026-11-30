@@ -75,7 +75,7 @@ export default function Destination() {
       </header>
 
       <section>
-        <div className="wrap split">
+        <div className="wrap split overview-split">
           <div className="prose">
             <p className="kicker">{destination.region}</p>
             <h2>About {destination.name}</h2>
