@@ -609,7 +609,7 @@ function BestTime({ visit }) {
           </div>
           {visit.key && <p className="visit-key">{visit.key}</p>}
         </div>
-        <div className={`season-board${visit.seasons.length === 3 ? " is-three" : visit.seasons.length === 5 ? " is-five" : ""}`}>
+        <div className={`season-board${visit.seasons.length === 3 ? " is-three" : visit.seasons.length === 5 ? " is-five" : visit.seasons.length > 6 ? " is-many" : ""}`}>
           {visit.seasons.map((season) => (
             <article className={`visit-panel is-${season.tone}`} key={season.title}>
               <h3>{season.title}</h3>

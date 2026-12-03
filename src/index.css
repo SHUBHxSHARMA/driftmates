@@ -1029,7 +1029,7 @@ section { padding: 96px 0; }
 @media (min-width: 981px) {
   .region-cards.is-six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .region-cards.is-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .season-board.is-five { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .season-board.is-five, .season-board.is-many { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .season-board.is-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .region-fit { padding-top: 12px; padding-bottom: 8px; }

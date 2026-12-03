@@ -3453,7 +3453,7 @@ export const journeys = [
     "nights": "9 Nights | 10 Days",
     "pickup": "Guwahati",
     "route": "Guwahati → Bhalukpong → Dirang → Tawang → Bum La → Bomdila → Kaziranga → Guwahati",
-    "season": "November to April is the usual window. July and August are not recommended.",
+    "season": "April, May, October and November are among the finest months. July and August are not recommended.",
     "overviewTitle": "The Journey",
     "regionStyle": "cards",
     "regionKicker": "Arunachal & Assam",
@@ -3535,35 +3535,95 @@ export const journeys = [
       }
     ],
     "bestTime": {
-      "heading": "Best Time to Travel",
-      "intro": "The park generally operates during the cooler months, with November to April a commonly recommended period. Exact opening and closing dates can vary.",
-      "key": "July and August are not recommended for this fixed-route departure. Heavy rain can affect mountain roads, and Kaziranga can flood.",
+      "heading": "Season & Best Time to Visit",
+      "intro": "Each month brings a different character to Tawang, from spring rhododendrons and clear autumn skies to winter snow around Sela Pass.",
+      "key": "July and August are not suitable for a fixed-departure group trip. June and early September can still be wet, so keep some flexibility in the schedule.",
       "months": [
         { "m": "Jan", "tone": "open" },
         { "m": "Feb", "tone": "open" },
         { "m": "Mar", "tone": "open" },
         { "m": "Apr", "tone": "open" },
-        { "m": "May", "tone": "quiet" },
+        { "m": "May", "tone": "open" },
         { "m": "Jun", "tone": "quiet" },
         { "m": "Jul", "tone": "closed" },
         { "m": "Aug", "tone": "closed" },
         { "m": "Sep", "tone": "quiet" },
-        { "m": "Oct", "tone": "quiet" },
+        { "m": "Oct", "tone": "open" },
         { "m": "Nov", "tone": "open" },
         { "m": "Dec", "tone": "open" }
       ],
       "seasons": [
         {
-          "title": "November to April",
-          "when": "Cooler months",
+          "title": "March",
+          "when": "The Arrival of Spring",
           "tone": "open",
-          "d": "November to April is a commonly recommended period for this journey. Kaziranga safari operations generally run in these cooler months, subject to the park's official schedule and zone conditions."
+          "d": "Winter gradually gives way to spring. Snow begins to recede from lower areas, while higher stretches around Sela Pass may still have snow. The weather remains cold, especially in the mornings and evenings."
         },
         {
-          "title": "July to August",
-          "when": "Peak monsoon",
+          "title": "April",
+          "when": "Spring in the Himalayas",
+          "tone": "open",
+          "d": "One of the most beautiful months to explore Tawang. Rhododendrons begin to bloom across the mountain slopes, valleys turn greener and the weather becomes more pleasant for sightseeing and road journeys."
+        },
+        {
+          "title": "May",
+          "when": "Pleasant Mountain Weather",
+          "tone": "open",
+          "d": "A great month for travelling through Bomdila, Dirang and Tawang. Days are generally comfortable, mountain landscapes are vibrant and snow can still be found at higher elevations. Occasional pre-monsoon showers may occur."
+        },
+        {
+          "title": "June",
+          "when": "Beginning of the Monsoon",
+          "tone": "quiet",
+          "d": "The landscape becomes lush and green, with waterfalls flowing at their fullest. Rainfall gradually increases, and mountain roads may experience occasional disruptions. Keep some flexibility in the travel schedule."
+        },
+        {
+          "title": "July",
+          "when": "Peak Monsoon",
           "tone": "closed",
-          "d": "This fixed-route group departure is not recommended in July and August. Heavy rainfall can affect mountain roads, visibility and access to remote locations. Kaziranga also experiences seasonal flooding, which can affect park operations."
+          "d": "Heavy rainfall, mist and low visibility can affect the journey. Landslides and road blockages are possible along mountain routes, making this month unsuitable for fixed-departure group trips."
+        },
+        {
+          "title": "August",
+          "when": "Monsoon Continues",
+          "tone": "closed",
+          "d": "Rainfall remains frequent, with cloudy skies and limited mountain views. Road accessibility can be unpredictable, and travel delays are possible. Not recommended for a fixed-route departure."
+        },
+        {
+          "title": "September",
+          "when": "The Monsoon Retreats",
+          "tone": "quiet",
+          "d": "Rain gradually begins to ease, although early September can still be wet. Towards the end of the month, clearer skies and improving road conditions make the region increasingly inviting."
+        },
+        {
+          "title": "October",
+          "when": "Autumn at Its Best",
+          "tone": "open",
+          "d": "One of the finest months to experience Tawang. Clear skies, crisp mountain air and excellent Himalayan views make the journey especially rewarding. A wonderful time for photography and exploring the region."
+        },
+        {
+          "title": "November",
+          "when": "Clear Skies & Early Winter",
+          "tone": "open",
+          "d": "Another excellent month for travelling. The air becomes colder, mountain views remain spectacular and early snowfall may appear at higher elevations. Carry warm clothing for the chilly evenings and high-altitude excursions."
+        },
+        {
+          "title": "December",
+          "when": "Winter Begins",
+          "tone": "open",
+          "d": "Temperatures drop considerably, and snowfall becomes more frequent around Sela Pass and higher mountain areas. The region takes on a beautiful winter character, although snow can occasionally affect road accessibility."
+        },
+        {
+          "title": "January",
+          "when": "The Snow Season",
+          "tone": "open",
+          "d": "A beautiful time for travellers looking for a winter Himalayan experience. Tawang and surrounding high-altitude areas can receive substantial snowfall, with freezing temperatures and possible temporary road restrictions."
+        },
+        {
+          "title": "February",
+          "when": "Deep Winter & Local Festivities",
+          "tone": "open",
+          "d": "Winter conditions continue, although the weather gradually begins transitioning towards spring later in the month. Snow remains possible at higher elevations, and visitors may also experience local Monpa celebrations around Losar."
         }
       ]
     },
