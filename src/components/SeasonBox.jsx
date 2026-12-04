@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { inr, stayLabel } from "../data";
 import { seasonsFor } from "../journeySeasons";
+import Photo from "./Photo";
 
 export default function SeasonBox({ journey }) {
   const seasons = useMemo(
@@ -63,7 +64,7 @@ export default function SeasonBox({ journey }) {
       )}
       <div className="season-panel">
       <div className="season-visual">
-      {photo && <img key={photo} className="season-photo" src={photo} alt={journey.title} />}
+      {photo && <Photo key={photo} className="season-photo" src={photo} alt={journey.title} sizes="(max-width: 900px) 100vw, 520px" max={800} />}
       <ul className={`facts${photo ? " season-on-photo" : ""}`}>
         {(active.details || []).map(([label, value]) => (
           <li key={label}>

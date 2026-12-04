@@ -1,4 +1,5 @@
 import Seo from "../components/Seo";
+import Photo from "../components/Photo";
 import TripCard from "../components/TripCard";
 import { journeys, photos } from "../data";
 import { absolute, breadcrumb, organization } from "../seo";
@@ -33,9 +34,12 @@ export default function Journeys() {
         }}
       />
       <header className="page-hero">
-        <img
+        <Photo
           src={photos.og}
           alt="Driftmates on the road"
+          sizes="100vw"
+          max={1600}
+          priority
         />
         <div className="shade" />
         <div className="wrap">

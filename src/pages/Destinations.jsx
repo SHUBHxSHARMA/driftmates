@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Reveal from "../components/Reveal";
 import Seo from "../components/Seo";
+import Photo from "../components/Photo";
 import { destinations, photos } from "../data";
 
 export default function Destinations() {
@@ -13,7 +14,7 @@ export default function Destinations() {
         image={photos.leh}
       />
       <header className="page-hero">
-        <img src={photos.leh} alt="Leh Ladakh" />
+        <Photo src={photos.leh} alt="Leh Ladakh" sizes="100vw" max={1600} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Destinations</div>
@@ -30,7 +31,7 @@ export default function Destinations() {
           <section key={d.slug} id={d.slug} className={i % 2 ? "band" : ""}>
             <Reveal className={`wrap story dest-row ${reverse ? "reverse" : ""}`}>
               <Link className="story-photo" to={`/destinations/${d.slug}`}>
-                <img src={d.portrait || d.image} alt={`${d.name}, ${d.region}`} />
+                <Photo src={d.portrait || d.image} alt={`${d.name}, ${d.region}`} sizes="(max-width: 800px) 100vw, 560px" max={1200} />
                 <span className="enter-tag">Enter {d.name}</span>
               </Link>
               <div className="dest-copy">

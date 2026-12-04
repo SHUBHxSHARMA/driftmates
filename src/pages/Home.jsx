@@ -7,6 +7,7 @@ import OfficeMap from "../components/OfficeMap";
 import GoogleReviews from "../components/GoogleReviews";
 import Credentials from "../components/Credentials";
 import JoinStrip from "../components/JoinStrip";
+import Photo from "../components/Photo";
 import { organization } from "../seo";
 import {
   address,
@@ -58,14 +59,15 @@ export default function Home() {
         jsonLd={{ "@context": "https://schema.org", "@graph": [organization] }}
       />
       <section className="hero">
-        <img
+        <Photo
           className="hero-img"
           src={photos.hero}
           alt="Driftmates journey in the Himalaya"
-          width="1920"
-          height="1280"
-          fetchPriority="high"
-          decoding="async"
+          width={1920}
+          height={1280}
+          sizes="100vw"
+          max={1600}
+          priority
         />
         <div className="hero-shade" />
         <div className="hero-copy">
@@ -96,7 +98,7 @@ export default function Home() {
       <section className="statement">
         <div className="wrap hold">
           <Reveal className="hold-photo">
-            <img src="/route-briefing.jpg?v=3" alt="A Driftmates lead going over the route map with the group" />
+            <Photo src="/route-briefing.jpg?v=3" alt="A Driftmates lead going over the route map with the group" sizes="(max-width: 800px) 100vw, 520px" max={800} />
           </Reveal>
           <div className="hold-copy">
             <div className="hold-grid">
@@ -142,7 +144,7 @@ export default function Home() {
             {destinations.map((d, i) => (
               <Reveal as="article" className="dest-card" delay={(i % 3) * 90} key={d.slug} id={d.slug}>
                 <Link to={`/destinations/${d.slug}`} className="dest-photo">
-                  <img src={d.image} alt={d.name} />
+                  <Photo src={d.image} alt={d.name} sizes="(max-width: 720px) 100vw, 420px" max={800} />
                 </Link>
                 <div className="dest-body">
                   <h3>{d.name}</h3>

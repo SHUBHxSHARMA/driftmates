@@ -1,36 +1,49 @@
 import { photos } from "./data";
 
+const shot = (file) => `/inspiration/${file}`;
+
+export const inspirationHero = shot("hero-panchachuli.jpg");
+export const deskPhoto = shot("desk-panchachuli.webp");
+
 export const collections = [
   {
     journey: "munsiyari-johar",
     kicker: "A week under the Panchachuli",
     title: "Munsyari",
-    image: photos.munsiyari,
-    alt: "Munsyari and the Johar Valley",
+    image: shot("for-2027-munsyari.webp"),
+    alt: "Stone houses in the Johar Valley, with a bird over the ridge",
   },
   {
     journey: "adi-kailash",
     kicker: "The road to Chhota Kailash",
     title: "Adi Kailash",
-    image: photos.adi,
-    alt: "The high road toward Adi Kailash",
+    image: shot("for-2027-adi-kailash.webp"),
+    alt: "Adi Kailash beyond a shrine horse in the snow",
   },
   {
     journey: "darma-panchachuli",
     kicker: "Past the last town",
     title: "Darma Valley",
-    image: photos.darma,
-    alt: "Darma Valley below the Panchachuli massif",
+    image: shot("for-2027-darma.webp"),
+    alt: "Darma Valley, green slopes and snow peaks above the river",
   },
 ];
 
 export const gallery = [
-  { src: photos.munsiyari, alt: "Ridgelines above Munsyari" },
-  { src: photos.adi, alt: "A bend on the Adi Kailash road" },
-  { src: photos.darma, alt: "Darma Valley in clear weather" },
-  { src: photos.johar, alt: "Morning in the Johar Valley" },
-  { src: photos.wide, alt: "The high Kumaon road after rain" },
-  { src: photos.camp, alt: "Camp at the end of a riding day" },
+  { src: shot("gallery-peaks-munsyari.webp"), alt: "The Panchachuli peaks from Munsyari at sunset" },
+  { src: shot("gallery-khaliya.webp"), alt: "The stone path on the Khaliya trek in evening light" },
+  { src: shot("gallery-darma.webp"), alt: "A village house in Darma Valley under the snow peaks" },
+  { src: shot("gallery-vyas.webp"), alt: "A green meadow in the Vyas Valley" },
+  { src: shot("gallery-om-parvat.webp"), alt: "Om Parvat under cloud" },
+  { src: shot("gallery-terraces.webp"), alt: "Terraced fields and a village in the Kumaon hills" },
+  { src: shot("gallery-birthi.webp"), alt: "Birthi Falls" },
+  { src: shot("gallery-cairn.webp"), alt: "A stone cairn on a ridge above the clouds" },
+  { src: shot("gallery-valley-bridge.webp"), alt: "A river bridge and buckwheat fields in a high valley" },
+  { src: shot("gallery-brahmakamal.webp"), alt: "Brahma Kamal in bloom on a high slope" },
+  { src: shot("gallery-local.webp"), alt: "A woman at a village doorway, with meat drying in the sun" },
+  { src: shot("gallery-monal.webp"), alt: "A Himalayan monal on a snowy slope" },
+  { src: shot("gallery-musk-deer.webp"), alt: "A musk deer in the forest" },
+  { src: shot("gallery-kalij.webp"), alt: "A kalij pheasant" },
 ];
 
 export const articles = [
@@ -43,8 +56,8 @@ export const articles = [
       "The Panchachuli stays in front of you for days, and the road up from the plains is slow enough to feel the climb.",
     date: "2026-10-18",
     dateLabel: "October 18, 2026",
-    image: photos.munsiyari,
-    alt: "The Panchachuli range above Munsyari",
+    image: shot("why-munsyari.webp"),
+    alt: "Snow peaks above a sea of cloud near Munsyari",
     journey: "munsiyari-johar",
     paragraphs: [
       "Munsyari works because it does not ask you to collect sights. You leave Delhi on an overnight Volvo, meet the group in Haldwani, and the Tempo Traveller climbs toward Chaukori before the week has properly started. Birthi Falls is on the way. None of that is the point. It is how the road teaches you to stop rushing.",
@@ -62,8 +75,8 @@ export const articles = [
       "A riding week toward Chhota Kailash, close to the Nepal border, in the only months the road is honestly open.",
     date: "2026-09-22",
     dateLabel: "September 22, 2026",
-    image: photos.adi,
-    alt: "High country on the way to Adi Kailash",
+    image: shot("why-adi-kailash.webp"),
+    alt: "The trail toward Adi Kailash",
     journey: "adi-kailash",
     paragraphs: [
       "Adi Kailash is the journey for people who want the map to get quieter and the road to get more serious. It begins at Kathgodam and rides into the Kumaon Himalaya toward the Indo-Nepal border. The peak is often called Chhota Kailash, and the resemblance people talk about is not a marketing line. The geography up there feels set apart.",
@@ -81,8 +94,8 @@ export const articles = [
       "Temples, border towns, and the Panchachuli from the valley most travellers never turn into.",
     date: "2026-08-14",
     dateLabel: "August 14, 2026",
-    image: photos.darma,
-    alt: "Darma Valley and the Panchachuli",
+    image: shot("why-darma.webp"),
+    alt: "Darma Valley, green slopes under snow peaks",
     journey: "darma-panchachuli",
     paragraphs: [
       "Darma is the Kumaon road that still surprises people who think they know the hills. The week leaves from Kathgodam and takes six nights and seven days to go properly in: mountain roads, old temples, border towns, and villages that are not arranged for a day trip.",
@@ -172,8 +185,10 @@ export const articles = [
       "A frozen valley, a long road from Delhi, and a week that is beautiful exactly because most people stay away.",
     date: "2026-01-20",
     dateLabel: "January 20, 2026",
-    image: photos.wide2,
-    alt: "Winter light on a high Himalayan road",
+    image: shot("season-spiti-valley.webp"),
+    alt: "A frozen Spiti valley at sunset",
+    secondary: shot("season-spiti-monastery.webp"),
+    secondaryAlt: "Key Monastery above the snow in Spiti",
     journey: "winter-spiti",
     paragraphs: [
       "Winter Spiti is not a softened version of the summer circuit. The valley is snowed in, the road from Kashmere Gate is long, and the cold is the subject of the week rather than a detail. That is why it is one of the journeys people remember, and why it is the wrong week for someone who wanted Himachal in the gentle months.",

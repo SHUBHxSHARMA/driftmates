@@ -5,6 +5,7 @@ import RouteTraveller from "../components/RouteTraveller";
 import RouteOverview from "../components/RouteOverview";
 import SeasonBox from "../components/SeasonBox";
 import Seo from "../components/Seo";
+import Photo from "../components/Photo";
 import TripCard from "../components/TripCard";
 import { getJourney, journeys } from "../data";
 import { routeFor } from "../routeStops";
@@ -834,7 +835,7 @@ export default function Journey() {
             {journey.region.map((item) => (
               <article className="region-card" key={item.t}>
                 {item.img
-                  ? <img src={item.img} alt={item.t} />
+                  ? <Photo src={item.img} alt={item.t} sizes="(max-width: 720px) 100vw, 360px" max={800} />
                   : <div className="region-card-fallback" aria-hidden="true" />}
                 <div className="region-card-body">
                   <h3>{item.t}</h3>
@@ -875,7 +876,7 @@ export default function Journey() {
         jsonLd={jsonLd}
       />
       <header className="page-hero journey-hero">
-        <img src={journey.image} alt={`${journey.title} in ${journey.destination}`} />
+        <Photo src={journey.image} alt={`${journey.title} in ${journey.destination}`} sizes="100vw" max={1600} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">
@@ -930,7 +931,7 @@ export default function Journey() {
                 </div>
                 {photos.length > 0 && (
                   <div className="day-photo">
-                    <img src={photos[i % photos.length]} alt={`${day.t}, ${journey.destination}`} />
+                    <Photo src={photos[i % photos.length]} alt={`${day.t}, ${journey.destination}`} sizes="(max-width: 900px) 100vw, 480px" max={800} />
                   </div>
                 )}
               </article>

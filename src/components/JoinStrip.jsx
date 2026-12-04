@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { inr, stayLabel } from "../data";
+import Photo from "./Photo";
 
 function kindPill(kind) {
   const parts = String(kind || "")
@@ -22,7 +23,7 @@ function Card({ journey, clone }) {
         aria-hidden={clone ? "true" : undefined}
       >
         <div className="join-photo">
-          <img src={journey.image} alt={clone ? "" : journey.title} draggable="false" />
+          <Photo src={journey.image} alt={clone ? "" : journey.title} draggable="false" sizes="320px" max={800} />
           <span className="join-pill">{kindPill(journey.kind)}</span>
         </div>
         <div className="join-body">

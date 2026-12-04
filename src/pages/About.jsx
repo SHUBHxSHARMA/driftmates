@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Reveal from "../components/Reveal";
+import Photo from "../components/Photo";
 import Seo from "../components/Seo";
 import EnquiryForm from "../components/EnquiryForm";
 import SocialLinks from "../components/SocialLinks";
@@ -103,7 +104,7 @@ export default function About() {
       />
 
       <header className="page-hero">
-        <img src={photos.johar} alt="Munsyari and the Johar Valley" />
+        <Photo src={photos.johar} alt="Munsyari and the Johar Valley" sizes="100vw" max={1600} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">How we work</div>
@@ -120,7 +121,7 @@ export default function About() {
       <section>
         <Reveal className="wrap story story-beside">
           <div className="story-photo">
-            <img src={photos.about} alt="Driftmates gathered over a map on the trail" />
+            <Photo src={photos.about} alt="Driftmates gathered over a map on the trail" sizes="(max-width: 800px) 100vw, 560px" max={1200} />
           </div>
           <div className="story-copy">
             <p className="kicker">About Driftmates</p>
@@ -291,9 +292,9 @@ export default function About() {
               </div>
               <article className="chat-card">
                 <div className="polaroids">
-                  <img src="/sunset-thatch.jpg?v=1" alt="Sunset under a thatched roof" />
-                  <img src={photos.munsiyari} alt="Munsyari" />
-                  <img src={photos.johar} alt="The Johar Valley above Munsyari" />
+                  <Photo src="/sunset-thatch.jpg?v=1" alt="Sunset under a thatched roof" sizes="180px" max={480} />
+                  <Photo src={photos.munsiyari} alt="Munsyari" sizes="180px" max={480} />
+                  <Photo src={photos.johar} alt="The Johar Valley above Munsyari" sizes="180px" max={480} />
                 </div>
                 <p className="kicker">Next batch</p>
                 <h3>Munsyari</h3>
@@ -351,7 +352,7 @@ export default function About() {
       </section>
 
       <section className="night">
-        <img src={photos.leh} alt="Ladakh after the light drops" />
+        <Photo src={photos.leh} alt="Ladakh after the light drops" sizes="100vw" max={1600} />
         <div className="night-shade" />
         <div className="wrap">
           <Reveal className="center">

@@ -1,4 +1,5 @@
 import EnquiryForm from "../components/EnquiryForm";
+import Photo from "../components/Photo";
 import Seo from "../components/Seo";
 import { photos } from "../data";
 import { breadcrumb, organization } from "../seo";
@@ -23,9 +24,12 @@ export default function Plan() {
         }}
       />
       <header className="page-hero">
-        <img
+        <Photo
           src={photos.route}
           alt="A Driftmates route through the mountains"
+          sizes="100vw"
+          max={1600}
+          priority
         />
         <div className="shade" />
         <div className="wrap">

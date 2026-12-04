@@ -1,7 +1,8 @@
 import { Link, useParams } from "react-router-dom";
 import Seo from "../components/Seo";
+import Photo from "../components/Photo";
 import { getJourney } from "../data";
-import { articles, getArticle } from "../guides";
+import { articles, deskPhoto, getArticle } from "../guides";
 import { breadcrumb, organization } from "../seo";
 
 export default function Article() {
@@ -62,7 +63,22 @@ export default function Article() {
           <p className="byline">Written by the Driftmates desk in Haldwani. The same people who walk the route and answer the phone.</p>
         </header>
         <div className="wrap essay-photo">
-          <img src={article.image} alt={article.alt} />
+          <Photo
+            src={article.image}
+            alt={article.alt}
+            sizes="(max-width: 800px) 100vw, 760px"
+            max={1200}
+            priority
+            style={article.secondary ? { objectPosition: "center 20%" } : undefined}
+          />
+          {article.secondary && (
+            <Photo
+              src={article.secondary}
+              alt={article.secondaryAlt}
+              sizes="(max-width: 800px) 100vw, 760px"
+              max={1200}
+            />
+          )}
         </div>
         <div className="wrap narrow essay-body">
           {article.paragraphs.map((paragraph) => (
@@ -83,11 +99,19 @@ export default function Article() {
             <p className="kicker">Keep reading</p>
             <h2>More from the desk</h2>
           </div>
+          <div className="desk-photo">
+            <Photo
+              src={deskPhoto}
+              alt="The Panchachuli range from Munsyari"
+              sizes="(max-width: 900px) 100vw, 1100px"
+              max={1600}
+            />
+          </div>
           <div className="guide-grid">
             {more.map((item) => (
               <article className="guide-card" key={item.slug}>
                 <Link className="guide-photo" to={`/inspiration/${item.slug}`}>
-                  <img src={item.image} alt={item.alt} />
+                  <Photo src={item.image} alt={item.alt} sizes="(max-width: 720px) 100vw, 360px" max={800} />
                 </Link>
                 <div className="guide-copy">
                   <h3>

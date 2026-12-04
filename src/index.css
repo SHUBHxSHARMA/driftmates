@@ -2140,7 +2140,10 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   margin: 10px 0 12px;
   max-width: 16ch;
 }
+.essay-photo { display: grid; gap: 12px; }
 .essay-photo img { width: 100%; max-height: 620px; object-fit: cover; }
+.desk-photo { margin: 4px 0 28px; }
+.desk-photo img { width: 100%; max-height: 520px; object-fit: cover; object-position: center 42%; }
 .essay-body { padding-top: 28px; padding-bottom: 10px; }
 .essay-body p { color: var(--ink-soft); font-size: 18px; }
 .essay-next { margin-top: 28px; }

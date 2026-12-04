@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
 import { inr, stayLabel } from "../data";
+import Photo from "./Photo";
 
 export default function TripCard({ journey }) {
   const priced = Number.isFinite(journey.price);
   return (
     <article className="trip-card">
       <Link to={`/journeys/${journey.slug}`} className="trip-photo">
-        <img src={journey.image} alt={`${journey.title} in ${journey.destination}`} />
+        <Photo src={journey.image} alt={`${journey.title} in ${journey.destination}`} sizes="(max-width: 720px) 100vw, 420px" max={800} />
         {priced && <span className="price-chip">From {inr(journey.price)}</span>}
       </Link>
       <div className="trip-body">

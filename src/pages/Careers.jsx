@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Seo from "../components/Seo";
+import Photo from "../components/Photo";
 import { photos } from "../data";
 import { saveEnquiry } from "../saveEnquiry";
 import { breadcrumb, organization } from "../seo";
@@ -27,7 +28,7 @@ export default function Careers() {
         }}
       />
       <header className="page-hero">
-        <img src={photos.about} alt="Driftmates gathered over a map" />
+        <Photo src={photos.about} alt="Driftmates gathered over a map" sizes="100vw" max={1600} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Careers</div>

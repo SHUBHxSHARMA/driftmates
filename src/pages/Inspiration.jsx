@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
-import { photos } from "../data";
-import { articles, collections, gallery } from "../guides";
+import Photo from "../components/Photo";
+import { articles, collections, gallery, inspirationHero } from "../guides";
 import { breadcrumb, organization } from "../seo";
 
 function Stamp({ id }) {
@@ -36,7 +36,7 @@ function CalendarIcon() {
 export default function Inspiration() {
   const featured = articles.filter((article) => article.kind === "journey");
   const seasonal = articles.filter((article) => article.kind === "season");
-  const mosaic = gallery.slice(0, 5);
+  const mosaic = gallery;
   const [open, setOpen] = useState(null);
 
   useEffect(() => {
@@ -56,7 +56,7 @@ export default function Inspiration() {
         title="Inspiration & planning | Driftmates"
         description="Three Driftmates journeys for 2027 — Munsiyari, Adi Kailash, and Darma Valley — with notes on why they matter and when to go."
         path="/inspiration"
-        image={photos.hero}
+        image={inspirationHero}
         jsonLd={{
           "@context": "https://schema.org",
           "@graph": [
@@ -69,7 +69,14 @@ export default function Inspiration() {
         }}
       />
       <header className="page-hero">
-        <img src={photos.hero} alt="A Driftmates road in the Himalaya" />
+        <Photo
+          src={inspirationHero}
+          alt="The Panchachuli range in evening light"
+          sizes="100vw"
+          max={1600}
+          priority
+          style={{ objectPosition: "center 42%" }}
+        />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Inspiration & planning</div>
@@ -96,7 +103,7 @@ export default function Inspiration() {
             {collections.map((item) => (
               <Link className="collect-card" to={`/journeys/${item.journey}`} key={item.journey}>
                 <span className="collect-photo">
-                  <img src={item.image} alt={item.alt} />
+                  <Photo src={item.image} alt={item.alt} sizes="(max-width: 720px) 100vw, 380px" max={800} />
                   <Stamp id={item.journey} />
                 </span>
                 <span className="collect-copy">
@@ -119,7 +126,7 @@ export default function Inspiration() {
             {featured.map((article) => (
               <article className="note-card" key={article.slug}>
                 <Link className="note-photo" to={`/inspiration/${article.slug}`}>
-                  <img src={article.image} alt={article.alt} />
+                  <Photo src={article.image} alt={article.alt} sizes="(max-width: 720px) 100vw, 380px" max={800} />
                 </Link>
                 <div className="note-body">
                   <p className="note-date">
@@ -161,7 +168,7 @@ export default function Inspiration() {
                 key={shot.src}
                 onClick={() => setOpen(index)}
               >
-                <img src={shot.src} alt={shot.alt} />
+                <Photo src={shot.src} alt={shot.alt} sizes="(max-width: 720px) 50vw, 420px" max={800} />
               </button>
             ))}
           </div>
@@ -179,7 +186,7 @@ export default function Inspiration() {
             {seasonal.map((article) => (
               <article className="guide-card" key={article.slug}>
                 <Link className="guide-photo" to={`/inspiration/${article.slug}`}>
-                  <img src={article.image} alt={article.alt} />
+                  <Photo src={article.image} alt={article.alt} sizes="(max-width: 720px) 100vw, 380px" max={800} />
                 </Link>
                 <div className="guide-copy">
                   <h3>
@@ -207,7 +214,7 @@ export default function Inspiration() {
             ‹
           </button>
           <figure>
-            <img src={gallery[open].src} alt={gallery[open].alt} />
+            <Photo src={gallery[open].src} alt={gallery[open].alt} sizes="100vw" max={1600} priority />
             <figcaption>{gallery[open].alt}</figcaption>
           </figure>
           <button

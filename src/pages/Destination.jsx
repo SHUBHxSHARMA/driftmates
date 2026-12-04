@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Seo from "../components/Seo";
+import Photo from "../components/Photo";
 import TripCard from "../components/TripCard";
 import { destinations, getDestination, journeys, stayLabel } from "../data";
 import { RouteBox } from "../components/RouteOverview";
@@ -63,7 +64,7 @@ export default function Destination() {
         }}
       />
       <header className="page-hero journey-hero welcome-cover">
-        <img src={destination.image} alt={`${destination.name} with Driftmates`} />
+        <Photo src={destination.image} alt={`${destination.name} with Driftmates`} sizes="100vw" max={1600} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">
@@ -148,7 +149,7 @@ export default function Destination() {
                   {safaris.filter((s) => s.country === country).map((s) => (
                     <article className="trip-card" key={s.title}>
                       <div className="trip-photo">
-                        <img src={s.image} alt={s.title} />
+                        <Photo src={s.image} alt={s.title} sizes="(max-width: 720px) 100vw, 420px" max={800} />
                       </div>
                       <div className="trip-body">
                         <p className="trip-meta">
