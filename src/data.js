@@ -1,4 +1,5 @@
 import { journeys as publishedJourneys } from "./officialJourneys.js";
+import { destinationPhotos, placePhotos, safariPhotos } from "./placePhotos.js";
 
 const keptOrder = [
   "munsiyari-johar",
@@ -13,11 +14,43 @@ const keptOrder = [
   "bhutan-bike",
   "tawang",
   "annapurna-base-camp",
+  "sandakphu-phalut",
 ];
+
+function withPlacePhotos(journey) {
+  const pack = placePhotos[journey.slug];
+  if (!pack) return journey;
+  const days = (journey.days || []).map((day) => {
+    const match = String(day.n || "").match(/(\d+)/);
+    const img = match && pack.days?.[String(Number(match[1]))];
+    return img ? { ...day, img } : day;
+  });
+  const region = (journey.region || []).map((item) => {
+    const img = pack.regions?.[item.t];
+    return img ? { ...item, img } : item;
+  });
+  const extra = !journey.region?.length && pack.extraRegion?.length
+    ? pack.extraRegion
+    : region;
+  return {
+    ...journey,
+    image: pack.image || pack.days?.["1"] || pack.days?.["0"] || journey.image,
+    days,
+    region: extra,
+    regionStyle: extra.length && !journey.region?.length ? "cards" : journey.regionStyle,
+    regionHeading: !journey.region?.length && pack.extraRegion?.length
+      ? "Understanding the region"
+      : journey.regionHeading,
+    regionKicker: !journey.region?.length && pack.extraRegion?.length
+      ? journey.destination
+      : journey.regionKicker,
+  };
+}
 
 export const journeys = keptOrder
   .map((slug) => publishedJourneys.find((journey) => journey.slug === slug))
-  .filter(Boolean);
+  .filter(Boolean)
+  .map(withPlacePhotos);
 
 const dm = (path) => `https://driftmates.com/photos/uploads/${path}`;
 
@@ -80,7 +113,7 @@ export function stayLabel(value) {
   });
 }
 
-export const destinations = [
+const destinationList = [
   {
     slug: "uttarakhand",
     name: "Uttarakhand",
@@ -306,6 +339,19 @@ export const destinations = [
     ],
   },
 ];
+
+export const destinations = destinationList.map((destination) => {
+  const photo = destinationPhotos[destination.slug];
+  const next = photo ? { ...destination, image: photo, portrait: photo } : destination;
+  if (!next.safaris) return next;
+  return {
+    ...next,
+    safaris: next.safaris.map((safari) => ({
+      ...safari,
+      image: safariPhotos[safari.title] || safari.image,
+    })),
+  };
+});
 
 export const beliefs = [
   {

@@ -1,5 +1,3 @@
-import { photos } from "./data";
-
 const shot = (file) => `/inspiration/${file}`;
 
 export const inspirationHero = shot("hero-panchachuli.jpg");
@@ -113,8 +111,8 @@ export const articles = [
       "The town can be visited in more than one season. What changes is the snow, the clarity, and how long you stand still looking at the range.",
     date: "2026-10-02",
     dateLabel: "October 2, 2026",
-    image: photos.johar,
-    alt: "Clear light over the Johar Valley",
+    image: "/journeys/munsiyari-johar/hero.webp",
+    alt: "Prayer flags above the Panchachuli range at Munsyari",
     journey: "munsiyari-johar",
     paragraphs: [
       "Munsyari is one of the few weeks we run where the season changes the picture more than it changes the plan. The road from Delhi, the nights in Kumaon, and the time in the Johar Valley stay. The Panchachuli does not.",
@@ -131,8 +129,8 @@ export const articles = [
       "May to June, then September to October. Those are the months the road toward Chhota Kailash is honestly rideable.",
     date: "2026-09-04",
     dateLabel: "September 4, 2026",
-    image: photos.adi,
-    alt: "Open country on the Adi Kailash route",
+    image: "/journeys/adi-kailash/hero.webp",
+    alt: "A motorcycle parked below the snow peaks on the Adi Kailash ride",
     journey: "adi-kailash",
     paragraphs: [
       "Adi Kailash is not a journey we stretch across the calendar. The ride from Kathgodam toward the Nepal border depends on a road that closes, softens, or simply stops being wise. The working months are May to June, and again September to October.",
@@ -149,8 +147,8 @@ export const articles = [
       "The valley rewards a clear week. Cloud on the Panchachuli is part of Kumaon, but this journey is built for the days the range actually shows.",
     date: "2026-08-28",
     dateLabel: "August 28, 2026",
-    image: photos.darma,
-    alt: "Weather lifting over Darma Valley",
+    image: "/journeys/darma-panchachuli/hero.webp",
+    alt: "Snow peaks and autumn slopes in Darma Valley",
     journey: "darma-panchachuli",
     paragraphs: [
       "Darma is a long road into a quiet valley, and it is at its best when the weather lets the Panchachuli be seen from the approach rather than guessed at. The journey leaves from Kathgodam and needs the full week. A rushed version in bad weather is just a bus ride with better intentions.",
@@ -167,8 +165,8 @@ export const articles = [
       "Umling La, Nubra, and Pangong are a summer road. The expedition starts when the high passes are actually open, not when the posters say they are.",
     date: "2026-06-16",
     dateLabel: "June 16, 2026",
-    image: photos.leh,
-    alt: "High Ladakh on a clear riding day",
+    image: "/journeys/leh-ladakh-umling-la/hero.webp",
+    alt: "A motorcycle beside a high lake in Ladakh, with prayer flags",
     journey: "leh-ladakh-umling-la",
     paragraphs: [
       "The Ladakh ride is a summer journey. Khardung La, the road to Pangong, the long way toward Hanle, and the climb to Umling La all depend on passes that spend half the year closed. We start from Leh once those roads are honestly open, usually from late spring into September.",
@@ -205,8 +203,8 @@ export const articles = [
       "March to May, then September to November. The kingdom is worth the week in both, and they do not feel like the same trip.",
     date: "2026-03-11",
     dateLabel: "March 11, 2026",
-    image: photos.bhutan,
-    alt: "A Bhutan valley in clear weather",
+    image: "/journeys/bhutan/season-spring.webp",
+    alt: "Bhutan in spring",
     journey: "bhutan",
     paragraphs: [
       "Bhutan has two seasons we plan around. March to May is the spring crossing: valleys turning green, days lengthening, and the dzongs sitting in a softer light. September to November is the clear one. The air dries, the mountains come forward, and the week feels more precise.",

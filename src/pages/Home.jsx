@@ -17,7 +17,6 @@ import {
   journeys,
   phone,
   phoneHref,
-  photos,
   reviews,
   steps,
   whatsapp,
@@ -31,23 +30,6 @@ const joining = [
 
 const thoughts = beliefs;
 
-const places = [
-  "Ladakh",
-  "Umling La",
-  "Turtuk",
-  "Munsiyari",
-  "Darma Valley",
-  "Adi Kailash",
-  "Winter Spiti",
-  "Spiti Valley Bike",
-  "Bhutan",
-  "Annapurna",
-  "Kumaon",
-  "Masai Mara",
-  "Serengeti",
-  "Kilimanjaro",
-];
-
 export default function Home() {
   return (
     <div className="home">
@@ -55,16 +37,17 @@ export default function Home() {
         title="Driftmates Adventure | Ladakh, Spiti, Kumaon, Bhutan and Annapurna"
         description="Motorcycle, backpacking, and trek departures in Ladakh, Spiti, Kumaon, Bhutan, and Annapurna. Driftmates, Haldwani."
         path="/"
-        image={photos.hero}
+        image="/home/hero.webp"
         jsonLd={{ "@context": "https://schema.org", "@graph": [organization] }}
       />
       <section className="hero">
         <Photo
           className="hero-img"
-          src={photos.hero}
-          alt="Driftmates journey in the Himalaya"
-          width={1920}
-          height={1280}
+          src="/home/hero.webp"
+          alt="Terraced green hills and cloud in the Kumaon Himalaya"
+          width={1800}
+          height={2400}
+          style={{ objectPosition: "center 42%" }}
           sizes="100vw"
           max={1600}
           priority
@@ -87,18 +70,10 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="marquee" aria-hidden="true">
-        <div className="marquee-track">
-          {[...places, ...places].map((p, i) => (
-            <span key={i}>✦ {p}</span>
-          ))}
-        </div>
-      </div>
-
       <section className="statement">
         <div className="wrap hold">
           <Reveal className="hold-photo">
-            <Photo src="/route-briefing.jpg?v=3" alt="A Driftmates lead going over the route map with the group" sizes="(max-width: 800px) 100vw, 520px" max={800} />
+            <Photo src="/home/help-is-never-far.webp" alt="Climbers on the Himalayan Mountaineering Institute wall: may you climb from peak to peak" sizes="(max-width: 800px) 100vw, 1100px" max={1400} />
           </Reveal>
           <div className="hold-copy">
             <div className="hold-grid">

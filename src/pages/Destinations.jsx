@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import Reveal from "../components/Reveal";
 import Seo from "../components/Seo";
 import Photo from "../components/Photo";
-import { destinations, photos } from "../data";
+import { destinations } from "../data";
 
 export default function Destinations() {
   return (
@@ -11,10 +11,10 @@ export default function Destinations() {
         title="Destinations | Uttarakhand, Himachal, Ladakh, Bhutan, Nepal, Africa | Driftmates"
         description="The regions Driftmates actually runs: Ladakh, Kumaon and Garhwal, Himachal and Spiti, Bhutan, the Annapurna region of Nepal, and safaris in Kenya and Tanzania."
         path="/destinations"
-        image={photos.leh}
+        image="/destinations/hero.webp"
       />
       <header className="page-hero">
-        <Photo src={photos.leh} alt="Leh Ladakh" sizes="100vw" max={1600} priority />
+        <Photo src="/destinations/hero.webp" alt="Prayer flags above Leh and the mountains" sizes="100vw" max={1600} priority style={{ objectPosition: "center 46%" }} />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Destinations</div>

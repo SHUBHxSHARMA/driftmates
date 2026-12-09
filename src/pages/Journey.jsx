@@ -7,7 +7,7 @@ import SeasonBox from "../components/SeasonBox";
 import Seo from "../components/Seo";
 import Photo from "../components/Photo";
 import TripCard from "../components/TripCard";
-import { getJourney, journeys } from "../data";
+import { destinations, getJourney, journeys } from "../data";
 import { routeFor } from "../routeStops";
 import { breadcrumb, journeyDescription, organization } from "../seo";
 
@@ -740,7 +740,7 @@ export default function Journey() {
       organization,
       breadcrumb([
         { name: "Home", path: "/" },
-        { name: journey.destination, path: `/destinations/${journey.place}` },
+        { name: journey.destination, path: destinations.some((item) => item.slug === journey.place) ? `/destinations/${journey.place}` : path },
         { name: journey.title, path },
       ]),
       {
@@ -880,7 +880,9 @@ export default function Journey() {
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">
-            <Link to={`/destinations/${journey.place}`}>{journey.destination}</Link>
+            {destinations.some((item) => item.slug === journey.place)
+              ? <Link to={`/destinations/${journey.place}`}>{journey.destination}</Link>
+              : <span>{journey.destination}</span>}
             <span> · {journey.kind}</span>
           </div>
           <h1>{journey.title}</h1>
@@ -931,7 +933,7 @@ export default function Journey() {
                 </div>
                 {photos.length > 0 && (
                   <div className="day-photo">
-                    <Photo src={photos[i % photos.length]} alt={`${day.t}, ${journey.destination}`} sizes="(max-width: 900px) 100vw, 480px" max={800} />
+                    <Photo src={day.img || photos[i % photos.length]} alt={`${day.t}, ${journey.destination}`} sizes="(max-width: 900px) 100vw, 480px" max={800} />
                   </div>
                 )}
               </article>

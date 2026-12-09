@@ -281,11 +281,12 @@ export const journeys = [
     "reading": "",
     "closing": "",
     "terms": [],
-    "image": "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
+    "image": "/journeys/bhutan/hero.webp",
     "gallery": [
-      "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
-      "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
-      "https://driftmates.com/photos/uploads/2026/09/d9cbd1d5-0e2a-46d4-82ce-ad740feeb6d1-scaled.jpg"
+      "/journeys/bhutan/season-spring.webp",
+      "/journeys/bhutan/season-monsoon.webp",
+      "/journeys/bhutan/season-autumn.webp",
+      "/journeys/bhutan/season-winter.webp"
     ],
     "summary": "Bhutan offers a distinctive experience of the Himalayas, where mountain landscapes, Buddhist traditions and everyday life remain closely connected.",
     "overview": "Bhutan offers a distinctive experience of the Himalayas, where mountain landscapes, Buddhist traditions and everyday life remain closely connected. Its valleys are home to centuries-old monasteries, traditional settlements and architectural landmarks that continue to reflect the country's cultural identity.\nThis journey begins in Bagdogra, travelling through the tea-growing landscapes of North Bengal before crossing the border into Bhutan at Phuentsholing. From here, the road leads towards Thimphu, the country's capital, before continuing across the mountain landscapes of Dochula Pass into the fertile Punakha Valley.\nExplore important religious landmarks, traditional architecture and the river landscapes that define this part of Bhutan. A day excursion to Phobjikha introduces a different side of the country, with its expansive valley, quiet settlements and seasonal habitat of the black-necked crane.\nThe journey then continues to Paro, where the surrounding mountains provide the setting for one of Bhutan's most celebrated landmarks, Taktsang Monastery. The hike to Tiger's Nest, positioned dramatically against a forested cliffside, offers a memorable experience towards the end of the journey.\nOver eight days, the route brings together Bhutan's cultural heritage, mountain roads and distinctive landscapes, allowing travellers to experience several important regions of western Bhutan.",
@@ -531,11 +532,12 @@ export const journeys = [
     "itineraryHeading": "8 days on the road",
     "reading": "",
     "terms": [],
-    "image": "https://driftmates.com/photos/uploads/2026/04/IMG_5566.jpg",
+    "image": "/journeys/bhutan-bike/hero.webp",
     "gallery": [
-      "https://driftmates.com/photos/uploads/2026/03/IMG_4682.jpg",
-      "https://driftmates.com/photos/uploads/2026/09/IMG_6219-scaled.jpg",
-      "https://driftmates.com/photos/uploads/2026/09/d9cbd1d5-0e2a-46d4-82ce-ad740feeb6d1-scaled.jpg"
+      "/journeys/bhutan/season-spring.webp",
+      "/journeys/bhutan/season-autumn.webp",
+      "/journeys/bhutan/season-monsoon.webp",
+      "/journeys/bhutan/season-winter.webp"
     ],
     "summary": "Bhutan has a distinct place in the Himalayas. Its identity is closely connected with Buddhist traditions, traditional architecture and a way of life in which culture and the natural environment remain deeply intertwined.",
     "overview": "Bhutan has a distinct place in the Himalayas. Its identity is closely connected with Buddhist traditions, traditional architecture and a way of life in which culture and the natural environment remain deeply intertwined. From the southern foothills to the higher valleys of the west, the country offers a fascinating insight into a Himalayan kingdom that has retained much of its cultural character.\nThe dzongs of Thimphu and Punakha, the monasteries of Paro and Gangtey, and the traditional settlements scattered across the valleys tell different parts of Bhutan's history. Its religious traditions are visible in everyday life, from prayer flags and chortens along mountain roads to the festivals and rituals that bring local communities together.\nOur motorcycle journey begins at Phuentsholing and follows the mountain roads towards Thimphu. From the capital, we cross Dochula Pass and descend into Punakha, exploring its historic dzong and surrounding villages. A separate ride takes us into Phobjikha, where open grasslands, forested hills and the seasonal presence of black-necked cranes offer a glimpse of Bhutan's natural heritage.\nThe journey continues towards Paro, one of the country's most historically significant valleys. Here, we explore its traditional town and make the walk to Taktsang Monastery, perched high above the valley. The return ride to Phuentsholing completes our circuit through the western part of the country.\nWe have kept the route focused on western Bhutan, with additional time in Punakha and Paro to explore beyond the main road. The combination of motorcycle rides, cultural landmarks, village landscapes and the walk to Tiger's Nest gives the journey a balance of riding and exploration.\nWith locally arranged motorcycles, a Bhutanese road captain and guide, backup support and Driftmates trip management, we bring together the arrangements needed to experience the country on two wheels, while giving attention to the places and traditions along the way.",
@@ -2017,107 +2019,370 @@ export const journeys = [
     "closing": "",
     "closingLast": true
   },
-  {
+      {
     "slug": "annapurna-base-camp",
     "source": "annapurna-base-camp-trek-package",
-    "title": "Annapurna Base Camp Trek Package",
+    "title": "Annapurna Base Camp Trek",
     "destination": "Nepal",
     "place": "nepal",
     "kind": "Trek",
-    "nights": "7 Nights 8 Days",
+    "nights": "9 Nights | 10 Days",
     "group": "15 to 20 people",
     "price": 42000,
     "was": 55000,
-    "pickup": "Pokhara Bus Station",
-    "season": "Spring (March–May) and autumn (September–November).",
+    "pickup": "Pokhara",
+    "season": "Spring and autumn. We recommend March–April and October–early November.",
     "terms": [],
-    "image": "https://driftmates.com/photos/uploads/2026/04/IMG_5663-scaled.jpg",
+    "image": "/journeys/annapurna-base-camp/base-camp.webp",
     "gallery": [
-      "https://driftmates.com/photos/uploads/2026/09/IMG_5970-scaled.jpg",
-      "https://driftmates.com/photos/uploads/2026/09/IMG_9844-scaled.jpg",
-      "https://driftmates.com/photos/uploads/2024/08/IMG_5529-scaled.jpg"
+      "/journeys/annapurna-base-camp/day-01.webp",
+      "/journeys/annapurna-base-camp/day-05.webp",
+      "/journeys/annapurna-base-camp/day-06.webp"
     ],
-    "summary": "The Annapurna Base Camp trek is a perfect blend of mountain adventure and cultural experience, starting from the scenic town of Pokhara. The journey takes you through forests, rivers, and traditional villages like Ghandruk and Chhomrong, gradually leading you into the high-altitu…",
-    "overview": "The Annapurna Base Camp trek is a perfect blend of mountain adventure and cultural experience, starting from the scenic town of Pokhara.\nThe journey takes you through forests, rivers, and traditional villages like Ghandruk and Chhomrong, gradually leading you into the high-altitude Annapurna Sanctuary.\nAs you reach base camp, you’re surrounded by massive Himalayan peaks, making it one of the most rewarding trekking experiences in Nepal.",
+    "summary": "10 days and 9 nights from Pokhara to Annapurna Base Camp at 4,130 m, through Gurung villages and the Modi Khola valley, with a stop at the Jhinu Danda hot springs.",
+    "overviewTitle": "The journey",
+    "overview": "The Annapurna Base Camp Trek takes you deep into the heart of Nepal's Annapurna region, following traditional mountain trails through Gurung villages, terraced hillsides, dense forests and dramatic Himalayan valleys.\nStarting from Pokhara, the journey gradually moves towards the mountains, with Ghandruk marking the beginning of the trekking experience. From here, the trail winds through Chhomrong and Bamboo, following the Modi Khola valley as the landscape slowly changes from green hillsides and forested paths to rugged alpine terrain.\nAs you gain altitude, the views become increasingly dramatic. The trail eventually reaches Machhapuchhre Base Camp before opening into the spectacular Annapurna Sanctuary, where Annapurna Base Camp sits at 4,130 metres, surrounded by an impressive wall of Himalayan peaks.\nThe return journey follows the same mountain corridor, with a stop at Jhinu Danda, where you can take a short walk to the natural hot springs before heading back to Pokhara.\nIt is a journey that brings together village life, forest trails, mountain hospitality and the experience of standing among some of the most remarkable peaks in the Himalaya.",
     "highlights": [
-      "Accommodation (Hotel + Teahouse)",
-      "Permits (Indian nationals)",
-      "Experienced guide & trek leader"
+      "Annapurna Base Camp at 4,130 m / 13,550 ft",
+      "Machhapuchhre Base Camp at 3,700 m / 12,139 ft",
+      "Ghandruk and Chhomrong",
+      "Hot springs at Jhinu Danda"
     ],
     "included": [
-      "Accommodation (Hotel + Teahouse)",
-      "Permits (Indian nationals)",
-      "Experienced guide & trek leader",
-      "Meals during trek (Breakfast, Lunch, Dinner)",
-      "Staff support (insurance, logistics)",
-      "Backpack offloading (10 kg)"
+      "Accommodation for the entire journey, including hotel stays in Pokhara and teahouse accommodation during the trek.",
+      "Two nights of hotel accommodation in Pokhara, on Day 1 and Day 9.",
+      "Mountain teahouse accommodation from Ghandruk to Jhinu Danda.",
+      "Meals during the trekking section, from Kilyu to Jhinu Danda, as per the final meal plan.",
+      "Farewell lunch in Pokhara on return, as per the reference itinerary.",
+      "Ground transportation from Pokhara to Kilyu at the beginning of the trek.",
+      "Return transportation from Jhinu Bridge to Pokhara on Day 9.",
+      "Local transportation arrangements required for the planned itinerary.",
+      "Trek coordination and assistance throughout the journey by the Driftmates team, subject to the final operating arrangement."
     ],
     "notIncluded": [
-      "Personal expenses",
-      "Meals in Pokhara / during travel",
-      "Travel insurance & evacuation",
-      "Tips (INR 2500 mandatory)",
-      "Gear rentals (microspikes, sleeping bag, gaiters)",
-      "Extra permit fees (non-Indians)"
+      "Flights or other transportation required to reach Pokhara and onward travel after the trip.",
+      "Meals in Pokhara, except any meal specifically mentioned in the inclusions.",
+      "Personal expenses, beverages, snacks and meals not mentioned in the package.",
+      "Additional food, hot drinks, bottled water and refreshments purchased at teahouses, unless covered in the final meal plan.",
+      "Personal expenses such as Wi-Fi, charging facilities, hot showers, laundry and room-heater charges.",
+      "Nepal visa fees, where applicable.",
+      "Annapurna Conservation Area permits, TIMS card or other applicable trekking permits, unless specifically included in the final package price.",
+      "Personal trekking equipment, clothing, footwear and other individual gear.",
+      "Porter services and additional luggage support, unless specifically included.",
+      "Travel and high-altitude trekking insurance (mandatory and to be arranged by the participant).",
+      "Medical expenses, medicines, hospitalization and emergency evacuation.",
+      "Any expenses arising due to natural calamities, landslides, roadblocks, weather changes, political disturbances, flight delays or other unforeseen circumstances.",
+      "Additional accommodation or transportation arising from itinerary changes, delays or early returns.",
+      "Tips and gratuities for local staff, guides, drivers and support teams.",
+      "Anything not specifically mentioned under Inclusions."
     ],
     "payment": [],
     "cancellation": [],
-    "altitude": [
-      "Day 0 Pokhara 822 m —",
-      "Day 1 Ghandruk 2,012 m ⬆ +1,190 m",
-      "Day 2 Lower Sinuwa 2,260 m ⬆ +248 m",
-      "Day 3 Deurali 3,170 m ⬆ +910 m",
-      "Day 4 Annapurna Base Camp 4,130 m ⬆ +960 m",
-      "Day 5 Bamboo 2,310 m ⬇ -1,820 m",
-      "Day 6 Jhinu Danda 1,725 m ⬇ -585 m",
-      "Day 7 Pokhara 822 m ⬇ -903 m"
+    "altitude": [],
+    "faqs": [
+      {
+        "q": "How many days are required for the Annapurna Base Camp Trek?",
+        "a": "The Annapurna Base Camp Trek can be completed in around 7–10 days, depending on the starting point and route. Our Driftmates itinerary is planned over 10 days and 9 nights, beginning and ending in Pokhara. It includes the drive to Kilyu, the trekking journey through Ghandruk, Chhomrong and Bamboo, a night at Annapurna Base Camp, the return through Jhinu Danda and time in Pokhara."
+      },
+      {
+        "q": "What is the difficulty level of the Annapurna Base Camp Trek?",
+        "a": "The Annapurna Base Camp Trek is considered a moderate to challenging Himalayan trek. The route involves long walking days, steep stone staircases, uneven trails, forest paths and considerable elevation changes. Most days require around 5–7 hours of walking, with a longer descent from Annapurna Base Camp to Bamboo. Although technical climbing is not required, good physical fitness and preparation are important."
+      },
+      {
+        "q": "What is the best time to visit Annapurna Base Camp?",
+        "a": "The best time to trek to Annapurna Base Camp is generally during spring (March–May) and autumn (September–November). Spring is known for its blooming rhododendron forests and pleasant daytime temperatures, while autumn generally offers clearer skies and excellent opportunities for mountain views. October and early November are particularly popular. Monsoon and winter departures require additional consideration due to rainfall, snowfall and changing trail conditions."
+      },
+      {
+        "q": "What is the maximum altitude of Annapurna Base Camp?",
+        "a": "Annapurna Base Camp is located at 4,130 metres (13,550 ft) above sea level. On the way, trekkers also pass Machhapuchhre Base Camp at approximately 3,700 metres. As the route gains altitude, temperatures become colder and walking can feel more demanding. A steady pace and awareness of altitude-related symptoms are essential."
+      },
+      {
+        "q": "Can beginners do the Annapurna Base Camp Trek?",
+        "a": "Yes, beginners can undertake the Annapurna Base Camp Trek, provided they have reasonable physical fitness and prepare properly. Previous Himalayan trekking experience is not compulsory, but participants should be comfortable walking for several hours on consecutive days. Regular walking, stair climbing and uphill hikes before departure will make the experience considerably more manageable."
+      },
+      {
+        "q": "How much does the Annapurna Base Camp Trek cost?",
+        "a": "The cost of an Annapurna Base Camp Trek depends on the trip duration, accommodation, meals, transportation, permits, guide arrangements and additional services included in the package. With Driftmates, the package price and its inclusions will be shared clearly before booking, so you know what is covered and which expenses need to be arranged separately. International travel to Nepal and personal expenses should also be considered while planning your budget."
+      },
+      {
+        "q": "What is the Annapurna Base Camp Trek route?",
+        "a": "The Annapurna Base Camp route followed in our itinerary starts from Pokhara and reaches Kilyu by road. The trekking journey continues through Ghandruk, Chhomrong, Bamboo and Deurali before reaching Machhapuchhre Base Camp and Annapurna Base Camp. The return follows the same mountain corridor towards Bamboo and Jhinu Danda, from where we walk to Jhinu Bridge and drive back to Pokhara."
+      },
+      {
+        "q": "What kind of accommodation is available during the Annapurna Base Camp Trek?",
+        "a": "Accommodation during the trek is primarily in local mountain teahouses. These are simple lodges with basic rooms, beds and blankets, while bathrooms are often shared. Facilities vary between villages and become more limited at higher elevations. In Pokhara, we arrange hotel accommodation. Travellers should be prepared for simpler facilities during the mountain section, where the experience is more about the surroundings than hotel-style comfort."
+      },
+      {
+        "q": "What food is available during the Annapurna Base Camp Trek?",
+        "a": "Food is available at teahouses throughout the established trekking route. Common options include traditional Nepali Dal Bhat, rice, noodles, pasta, soups, potatoes, eggs and pancakes. Vegetarian meals are widely available, although menu choices may become more limited at higher elevations. Carrying a few personal energy snacks is also useful for the longer walking days."
+      },
+      {
+        "q": "Is altitude sickness common during the Annapurna Base Camp Trek?",
+        "a": "Altitude sickness is a possible risk on the Annapurna Base Camp Trek because the route reaches 4,130 metres. Symptoms can include headache, nausea, dizziness, loss of appetite and unusual fatigue. It can affect anyone, regardless of fitness or trekking experience. Maintaining a steady pace, staying hydrated and reporting symptoms early are important. If altitude illness is suspected, further ascent should stop and descent may be necessary."
+      },
+      {
+        "q": "What permits are required for the Annapurna Base Camp Trek?",
+        "a": "Trekkers need an Annapurna Conservation Area Permit (ACAP) to enter the conservation area. Applicable trekking registration and guide requirements must also be followed under the prevailing Nepal regulations. The required documentation and permit arrangements will be communicated before departure, along with details of what is covered in the Driftmates package."
+      },
+      {
+        "q": "What should I pack for the Annapurna Base Camp Trek?",
+        "a": "Your packing list should include comfortable trekking shoes, moisture-wicking base layers, warm thermals, an insulated jacket, waterproof outerwear, gloves, a warm cap and suitable trekking socks. A daypack, reusable water bottle, sunscreen, sunglasses, personal medication and power bank are also useful. Since temperatures can fall below freezing at higher elevations, proper cold-weather clothing is particularly important."
+      },
+      {
+        "q": "Is there mobile network and Wi-Fi during the Annapurna Base Camp Trek?",
+        "a": "Mobile connectivity is available in some villages, but network coverage becomes unreliable as you move deeper into the Modi Khola valley. Some teahouses provide Wi-Fi and charging facilities at additional costs, although availability and connection quality vary. We recommend carrying a power bank and downloading important travel information before starting the trek."
+      },
+      {
+        "q": "Can we visit the Jhinu Danda hot springs during the Annapurna Base Camp Trek?",
+        "a": "Yes. Our itinerary includes a stop at Jhinu Danda on the return journey. From the accommodation, the natural hot springs are approximately a 20-minute walk downhill towards the river. It is a pleasant opportunity to relax after several days of trekking before heading back to Pokhara. Carry a change of clothes and a small towel if you plan to visit."
+      },
+      {
+        "q": "Is travel insurance required for the Annapurna Base Camp Trek?",
+        "a": "Yes. We strongly require participants to arrange travel insurance that specifically covers high-altitude trekking up to at least 4,130 metres. The policy should also include emergency medical treatment and helicopter evacuation. Standard travel insurance may not automatically cover high-altitude trekking, so check the policy conditions carefully before travelling."
+      },
+      {
+        "q": "How do I reach Pokhara from Kathmandu for the Annapurna Base Camp Trek?",
+        "a": "Pokhara can be reached from Kathmandu by domestic flight or road. Flights are generally the quicker option, while road journeys take longer and pass through Nepal's countryside, river valleys and hillside settlements. Our itinerary begins in Pokhara, so participants should arrange their arrival at the designated hotel on Day 1. We recommend reaching a little earlier if you have a tight connecting travel schedule."
+      },
+      {
+        "q": "What happens if bad weather affects the Annapurna Base Camp Trek?",
+        "a": "Weather in the Himalaya can change quickly, particularly at higher elevations. Heavy rainfall, snowfall, strong winds, landslides or trail restrictions may affect the planned route. If conditions become unsafe, the trek leader and local team may adjust the itinerary or arrange an early descent. Reaching Annapurna Base Camp is always subject to safe mountain conditions."
+      },
+      {
+        "q": "How should I prepare physically for the Annapurna Base Camp Trek?",
+        "a": "Ideally, begin your preparation 6–8 weeks before departure. Focus on regular walking, stair climbing, uphill hikes and exercises that strengthen your legs and improve cardiovascular endurance. Practising longer walks on consecutive days is especially useful because the trek involves sustained activity over several days. You should also break in your trekking shoes before arriving in Nepal."
+      },
+      {
+        "q": "Can I trek to Annapurna Base Camp without technical mountaineering experience?",
+        "a": "Yes. Annapurna Base Camp is a trekking destination and does not require technical mountaineering skills, ropes or climbing equipment under normal route conditions. However, it is still a high-altitude journey involving challenging walking terrain. Appropriate preparation, suitable equipment and responsible trekking practices remain essential."
+      },
+      {
+        "q": "How many extra days should I keep after completing the Annapurna Base Camp Trek?",
+        "a": "We recommend keeping one or two additional days in your Nepal travel schedule, particularly if you have connecting flights or fixed onward commitments. Our planned itinerary returns to Pokhara on Day 9, but road conditions and unexpected mountain delays can affect travel arrangements. A little extra time helps avoid rushing your onward journey."
+      }
     ],
-    "faqs": [],
+    "regionStyle": "cards",
+    "regionHeading": "Understanding the region",
+    "regionKicker": "Nepal",
+    "region": [
+      {
+        "t": "Pokhara – the gateway to Annapurna",
+        "img": "/journeys/annapurna-base-camp/pokhara-gateway-annapurna.webp",
+        "d": "Situated beside Phewa Lake, Pokhara is one of Nepal's most popular travel destinations and the starting point for several journeys into the Annapurna Himalaya. The city has a relaxed lakeside atmosphere, with cafés, local markets and mountain views on clear days. It is also where trekkers gather before heading towards the surrounding mountain trails. For our journey, Pokhara serves as the starting and ending point, offering a comfortable introduction to Nepal before we head into the mountains."
+      },
+      {
+        "t": "Annapurna massif – the mountains behind the journey",
+        "img": "/journeys/annapurna-base-camp/annapurna-massif-mountains-behind-journey.webp",
+        "d": "The Annapurna Massif is a major Himalayan mountain group in north-central Nepal, known for its collection of high peaks and dramatic mountain landscapes. Annapurna I, standing at 8,091 metres, is its highest summit. The massif also includes Annapurna South, Gangapurna and several other prominent peaks. As we move deeper into the region, these mountains gradually become a constant presence along the trail, eventually surrounding the Annapurna Sanctuary."
+      },
+      {
+        "t": "Machhapuchhre – the sacred Fishtail mountain",
+        "img": "/journeys/annapurna-base-camp/machhapuchhre-sacred-fishtail-mountain.webp",
+        "d": "Machhapuchhre, meaning Fishtail in Nepali, is among the most recognisable mountains in Nepal. Its distinctive twin summit gives it the appearance of a fish's tail, making it a familiar landmark throughout the Annapurna region. The mountain holds cultural and religious significance for local communities and is regarded as sacred. Climbing it is prohibited. During our trek, we get particularly close to its impressive profile at Machhapuchhre Base Camp, situated at approximately 3,700 metres."
+      },
+      {
+        "t": "Annapurna Sanctuary – a natural mountain amphitheatre",
+        "img": "/journeys/annapurna-base-camp/annapurna-sanctuary-natural-mountain-amphitheatre.webp",
+        "d": "The Annapurna Sanctuary is a high-altitude glacial basin surrounded by a remarkable collection of Himalayan peaks. The landscape opens up dramatically as the trail moves beyond Deurali towards Machhapuchhre Base Camp and Annapurna Base Camp. Unlike the forested valleys below, this upper section is characterised by open mountain terrain, rocky slopes and expansive views. Annapurna Base Camp, at 4,130 metres, sits within this natural mountain amphitheatre, making it the defining destination of our journey."
+      },
+      {
+        "t": "Gurung villages – life in the Annapurna hills",
+        "img": "/journeys/annapurna-base-camp/gurung-villages-life-in-annapurna-hills.webp",
+        "d": "The villages of Ghandruk and Chhomrong offer a glimpse into the traditional mountain communities of the Annapurna region. Both are closely associated with Gurung heritage, known for their distinctive cultural traditions, local hospitality and connection with the surrounding mountains. Stone houses, terraced fields and small village settlements form an important part of the landscape. Walking through these villages gives the journey a cultural dimension beyond the mountain scenery."
+      },
+      {
+        "t": "Modi Khola valley – the trail into the mountains",
+        "img": "/journeys/annapurna-base-camp/modi-khola-valley-trail-into-mountains.webp",
+        "d": "Much of the Annapurna Base Camp route follows the Modi Khola valley, which gradually leads towards the Annapurna Sanctuary. The trail passes through a changing landscape of terraced hillsides, suspension bridges, bamboo groves and rhododendron forests. As we gain altitude, the vegetation becomes thinner and the valley gradually opens into rugged alpine surroundings. This changing landscape is one of the most distinctive features of the Annapurna Base Camp journey."
+      }
+    ],
+    "bestTime": {
+      "heading": "Best time to visit",
+      "intro": "The Annapurna Base Camp Trek is best experienced during spring and autumn, when the weather generally favours mountain walking and the surrounding peaks are more likely to remain visible. Both seasons offer a different experience, from flowering forests in spring to clear mountain panoramas in autumn. For this journey, we recommend March–April and October–early November. Spring is ideal if you'd like to experience the rhododendron forests and warmer daytime conditions. Autumn is particularly suited to those looking for clearer mountain views and generally more settled trekking weather. Both seasons offer a rewarding way to experience the Annapurna region, although mountain weather can never be guaranteed.",
+      "months": [
+        {
+          "m": "Jan",
+          "tone": "quiet"
+        },
+        {
+          "m": "Feb",
+          "tone": "quiet"
+        },
+        {
+          "m": "Mar",
+          "tone": "open"
+        },
+        {
+          "m": "Apr",
+          "tone": "open"
+        },
+        {
+          "m": "May",
+          "tone": "open"
+        },
+        {
+          "m": "Jun",
+          "tone": "closed"
+        },
+        {
+          "m": "Jul",
+          "tone": "closed"
+        },
+        {
+          "m": "Aug",
+          "tone": "closed"
+        },
+        {
+          "m": "Sep",
+          "tone": "open"
+        },
+        {
+          "m": "Oct",
+          "tone": "open"
+        },
+        {
+          "m": "Nov",
+          "tone": "open"
+        },
+        {
+          "m": "Dec",
+          "tone": "quiet"
+        }
+      ],
+      "seasons": [
+        {
+          "title": "Spring",
+          "when": "March – May",
+          "tone": "open",
+          "d": "Spring gradually brings warmth back to the Annapurna hills. The lower forests begin to bloom, with rhododendrons adding shades of red and pink to sections of the trail. March and April are particularly pleasant for experiencing these forest landscapes, while May brings warmer days and occasional afternoon clouds.\nThe experience: Blooming forests, green hillsides and comfortable daytime trekking conditions."
+        },
+        {
+          "title": "Summer and monsoon",
+          "when": "June – August",
+          "tone": "closed",
+          "d": "This is the monsoon period in the Annapurna region. Frequent rainfall turns the hillsides greener, fills the streams and brings more activity to the waterfalls. However, the trails can become muddy and slippery, while leeches, cloud cover and occasional landslides can affect the journey.\nThe experience: Lush landscapes and flowing waterfalls, but unpredictable weather and more challenging trail conditions."
+        },
+        {
+          "title": "Autumn",
+          "when": "September – November",
+          "tone": "open",
+          "d": "Autumn is one of the finest periods to explore the Annapurna region. As the monsoon retreats, the skies often become clearer and the surrounding mountains stand out against the blue sky. October and early November are particularly popular for their generally stable weather and excellent opportunities for mountain views.\nTemperatures gradually become colder towards the end of November, especially around the base camp.\nThe experience: Clear mountain views, fresh post-monsoon landscapes and favourable trekking conditions."
+        },
+        {
+          "title": "Winter",
+          "when": "December – February",
+          "tone": "quiet",
+          "d": "Winter brings a quieter atmosphere to the Annapurna trails. The lower villages can still offer pleasant daytime walks, but temperatures drop considerably as the route climbs higher. Snowfall can transform the upper valley, particularly around Deurali, Machhapuchhre Base Camp and Annapurna Base Camp.\nThis season requires proper winter equipment and careful assessment of snow and trail conditions before proceeding.\nThe experience: Quieter trails, snow-covered mountain surroundings and colder high-altitude conditions."
+        }
+      ]
+    },
+    "chapters": [
+      {
+        "title": "Important information",
+        "after": "included",
+        "box": true,
+        "parts": [
+          {
+            "h": "Altitude and acclimatisation"
+          },
+          {
+            "p": "The trek reaches 4,130 metres at Annapurna Base Camp. Participants should maintain a steady pace, stay hydrated and follow the trek leader's instructions."
+          },
+          {
+            "h": "Trail conditions"
+          },
+          {
+            "p": "Expect stone staircases, forest trails, suspension bridges, uneven terrain and sustained ascents and descents."
+          },
+          {
+            "h": "Weather"
+          },
+          {
+            "p": "Mountain weather can change quickly. The itinerary may be adjusted depending on trail conditions and local circumstances."
+          },
+          {
+            "h": "Accommodation"
+          },
+          {
+            "p": "Accommodation during the trek is in local teahouses. Facilities are basic and may vary between settlements. Twin-sharing arrangements and attached bathrooms are subject to availability."
+          },
+          {
+            "h": "Hot springs"
+          },
+          {
+            "p": "The natural hot springs at Jhinu Danda are approximately a 20-minute walk from the stay. Entry fees, if applicable, are not included unless specified."
+          },
+          {
+            "h": "Identification"
+          },
+          {
+            "p": "Participants must carry valid identification documents required for trekking permits and local registrations."
+          },
+          {
+            "h": "Buffer days"
+          },
+          {
+            "p": "We recommend keeping 1–2 additional buffer days in your overall travel plan for unexpected delays or changes in mountain conditions."
+          },
+          {
+            "h": "Itinerary flexibility"
+          },
+          {
+            "p": "The itinerary is planned according to normal trail and road conditions. The trek leader may make necessary adjustments in the interest of participant safety."
+          }
+        ]
+      }
+    ],
     "days": [
       {
-        "n": "Day 1",
+        "n": "Day 01",
         "t": "Arrival in Pokhara",
-        "d": "You arrive in Pokhara, the beautiful gateway to the Annapurna region.\nMeet your Driftmates group and your trek leader for the first time.\nWe’ll have a quick briefing where everything will be explained — the route, weather, safety, and what to expect in the coming days.\nTake this time to sort your gear and relax after your journey.\nSleep well tonight — tomorrow, the mountains begin."
+        "d": "Altitude: 825 m / 2,700 ft\nArrive in Pokhara, Nepal's beautiful lakeside city and the starting point of our Annapurna journey. Check in to your hotel from 12 noon and take some time to settle in after your travel.\nThe rest of the day is free to explore the surroundings, enjoy the lakeside atmosphere or simply relax. Pokhara offers a lovely introduction to Nepal, with mountain views, a relaxed pace of life and plenty of small cafés along the lake.\nWe will meet for a trek briefing and go through the journey ahead, including the route, essential preparations and a final equipment check.\nOvernight: Hotel in Pokhara."
       },
       {
-        "n": "Day 2",
-        "t": "Pokhara to Ghandruk",
-        "d": "After breakfast, we begin our scenic drive towards Ghandruk.\nEn route, we stop at Nayapul for permit formalities before continuing uphill.\nAs we reach Ghandruk, you’ll notice traditional stone houses and a peaceful mountain vibe.\nIn the evening, if the weather is clear, enjoy stunning views of Machapuchare and surrounding peaks.\nA relaxed day to ease into the mountains."
+        "n": "Day 02",
+        "t": "Pokhara to Kilyu and trek to Ghandruk",
+        "d": "Drive: Approximately 48 km / 2 hours\nTrek: 7 km / 4–5 hours\nAltitude at Ghandruk: 2,000 m / 6,562 ft\nAfter breakfast, we leave Pokhara and drive towards Kilyu, the starting point of our trek. The drive takes us through Nepal's countryside, passing terraced fields, small settlements and beautiful hillside landscapes.\nFrom Kilyu, we begin walking towards Ghandruk. The trail gradually climbs through traditional villages and cultivated hillsides, offering our first experience of the mountain trails in the Annapurna region.\nGhandruk is one of the well-known Gurung settlements in the region, known for its traditional stone houses, local culture and beautiful views of the surrounding mountains. It is a lovely place to spend our first evening in the mountains.\nOvernight: Teahouse in Ghandruk."
       },
       {
-        "n": "Day 3",
-        "t": "Ghandruk to Lower Sinuwa",
-        "d": "Today is your first real trekking day — and it’s a mix of ups and downs.\nWe start by walking through the village and gradually climb towards Kimrong Danda.\nAfter that, a steep descent takes us to the river, followed by a long climb to Chhomrong.\nPost lunch, we descend again and then climb stone steps to reach Lower Sinuwa.\nIt’s a tiring day, but this is where your trekking rhythm begins."
+        "n": "Day 03",
+        "t": "Ghandruk to Chhomrong",
+        "d": "Trek: 10 km / 6–7 hours\nWe begin the day with mountain views around Ghandruk before continuing along the trail towards Chhomrong.\nThe route takes us through forested sections, small settlements and stepped mountain paths. There are a few ascents and descents along the way, with the trail gradually leading deeper into the Annapurna region.\nChhomrong is an important village on the Annapurna Base Camp route, sitting above the Modi Khola valley. From here, the views towards Machhapuchhre and the surrounding Himalayan peaks become increasingly impressive.\nWe settle into our teahouse and prepare for the next section of the trek.\nOvernight: Teahouse in Chhomrong."
       },
       {
-        "n": "Day 4",
-        "t": "Lower Sinuwa to Deurali",
-        "d": "We start with a short climb and then enter dense forest trails filled with bamboo and rhododendron.\nThe trail is peaceful, shaded, and one of the most beautiful sections of the trek.\nWe pass through Bamboo, Dovan, and Himalaya villages along the way.\nAs we move higher, the landscape starts changing — more open, more rugged.\nBy evening, we reach Deurali.\nYou’ll start feeling the altitude slightly from here."
+        "n": "Day 04",
+        "t": "Chhomrong to Bamboo",
+        "d": "Trek: 10 km / 5–6 hours\nAfter breakfast, we continue towards Bamboo. The trail first descends through stone steps towards the river before climbing back through the forested mountain slopes.\nWe cross the suspension bridge over the Chhomrong Khola and continue along a series of stone staircases and forest trails. The route passes through Sinuwa and gradually enters a beautiful stretch of dense bamboo and rhododendron forest.\nAs the trail follows the valley deeper into the mountains, the surroundings become quieter and more enclosed by forest.\nBy afternoon, we reach Bamboo, a small mountain settlement surrounded by thick vegetation and steep Himalayan slopes.\nOvernight: Teahouse in Bamboo."
       },
       {
-        "n": "Day 5",
-        "t": "Deurali to Annapurna Base Camp",
-        "d": "Today is the most important day of the trek.\nWe start early and slowly make our way towards Machapuchare Base Camp.\nThe valley opens up, and suddenly you’re surrounded by massive snow-covered peaks.\nFrom MBC, we continue towards Annapurna Base Camp.\nStanding at base camp, you are surrounded 360° by giants like Annapurna I — it’s an unreal feeling.\nThis is the moment you came for."
+        "n": "Day 05",
+        "t": "Bamboo to Deurali",
+        "d": "Trek: 9 km / 5–6 hours\nToday's trail continues along the Modi Khola valley, gradually gaining altitude as we move towards Deurali.\nWe walk through dense forests, passing sections of bamboo, rhododendron and rocky mountain terrain. Along the way, the valley begins to open up, and the surrounding landscape gradually takes on a more alpine character.\nThe vegetation becomes thinner as we gain height, with the mountains appearing closer and more dramatic. We pass through the Himalayan teahouse settlements along the route before reaching Deurali.\nThis is an important day for maintaining a comfortable walking pace and staying well hydrated as we approach higher elevations.\nOvernight: Teahouse in Deurali."
       },
       {
-        "n": "Day 6",
-        "t": "ABC to Bamboo",
-        "d": "Wake up early for a magical sunrise over the Annapurna range\nAfter breakfast, we begin our descent.\nWe follow the same trail back through MBC, Deurali, and Dovan.\nIt’s a long walk, but going downhill feels easier on the lungs. By evening, we reach Bamboo and rest."
+        "n": "Day 06",
+        "t": "Deurali to Machhapuchhre Base Camp and Annapurna Base Camp",
+        "d": "Trek: 8 km / approximately 6 hours\nMachhapuchhre Base Camp: 3,700 m / 12,139 ft\nAnnapurna Base Camp: 4,130 m / 13,550 ft\nToday is the highlight of our journey as we make our way towards Annapurna Base Camp.\nWe start early from Deurali and follow the trail through the upper Modi Khola valley. The landscape becomes increasingly rugged, with rocky slopes, open mountain terrain and towering Himalayan peaks surrounding the route.\nOur first major stop is Machhapuchhre Base Camp, located at approximately 3,700 metres. The iconic Fishtail Mountain rises above the valley, creating an impressive backdrop.\nAfter a short break, we continue towards Annapurna Base Camp. The trail gradually opens into the Annapurna Sanctuary, a spectacular high-altitude basin surrounded by an extraordinary collection of Himalayan peaks.\nAt 4,130 metres, Annapurna Base Camp offers an unforgettable mountain setting, with Annapurna I, Annapurna South, Hiunchuli and Machhapuchhre forming the surrounding skyline.\nWe settle into the teahouse and, weather permitting, take in the mountain views as the evening light changes across the peaks.\nOvernight: Teahouse at Annapurna Base Camp."
       },
       {
-        "n": "Day 7",
+        "n": "Day 07",
+        "t": "Annapurna Base Camp to Bamboo",
+        "d": "Trek: 13 km / 8–9 hours\nWe wake up early to experience the mountain surroundings at Annapurna Base Camp. If the weather is clear, the early morning light across the Annapurna range is particularly beautiful.\nAfter breakfast, we begin our descent along the same trail, passing Machhapuchhre Base Camp and Deurali before continuing through the Modi Khola valley.\nAlthough the return route follows familiar terrain, descending over long stretches of rocky trail and stone steps requires care and a steady pace.\nWe continue through the forested sections and eventually reach Bamboo, where we spend the night.\nOvernight: Teahouse in Bamboo."
+      },
+      {
+        "n": "Day 08",
         "t": "Bamboo to Jhinu Danda",
-        "d": "We retrace our steps towards Chhomrong once again.\nFrom here, a long descent takes us to Jhinu Danda.\nIf you’re up for it, head down to the natural hot springs nearby.\nWarm water, tired legs, and mountains around — perfect end to the trek."
+        "d": "Trek: 8 km / 5–6 hours\nAfter breakfast, we leave Bamboo and continue towards Jhinu Danda.\nThe trail takes us back through the familiar forested landscape, crossing suspension bridges and ascending and descending along the mountain paths. We pass through the lower settlements before reaching Jhinu Danda.\nJhinu is particularly known for its natural hot springs, located a short walk downhill from the accommodation area.\nAfter checking in and taking some time to rest, we can walk approximately 20 minutes to reach the hot springs beside the river. It is a pleasant way to unwind after several days of walking in the mountains.\nOvernight: Teahouse in Jhinu Danda."
       },
       {
-        "n": "Day 8",
-        "t": "Jhinu to Pokhara",
-        "d": "We start with a gentle walk along the river and pass through small villages and farms.\nReach Nayapul and complete exit formalities.\nDrive back to Pokhara.\nEvening is free — relax at Phewa Lake, explore cafés, or just unwind.\nBack to comfort after days in the mountains."
+        "n": "Day 09",
+        "t": "Jhinu Danda to Jhinu Bridge and drive to Pokhara",
+        "d": "Walk: Approximately 2 km / 45 minutes\nDrive: Approximately 60 km / 3 hours\nAfter breakfast, we begin the final walk towards Jhinu Bridge. The trail takes us downhill through the surrounding hillside before reaching the designated pickup point.\nOur vehicle and pickup arrangements will be managed from Jhinu Bridge. From here, we drive back towards Pokhara, bringing our mountain journey to an end.\nOnce back in the city, check in to the hotel and enjoy a relaxed evening. It is a good time to look back on the journey, share photographs and enjoy a farewell meal together.\nOvernight: Hotel in Pokhara."
       },
       {
-        "n": "Day 9",
-        "t": "Departure",
-        "d": "Breakfast and check-out.\nTrip ends, but the memories of Annapurna stay with you for a long time."
+        "n": "Day 10",
+        "t": "Departure from Pokhara",
+        "d": "Check-out: By 12 noon\nAfter breakfast, check out from the hotel by 12 noon and proceed with your onward journey.\nOur Annapurna Base Camp adventure comes to an end here, taking back memories of mountain villages, forest trails, Himalayan landscapes and the experience of reaching the heart of the Annapurna Sanctuary.\nEnd of the journey."
       }
     ]
   },
@@ -3746,5 +4011,375 @@ export const journeys = [
       }
     ]
   }
-
+,
+    {
+    "slug": "sandakphu-phalut",
+    "source": "sandakphu-phalut-trek",
+    "title": "Sandakphu–Phalut Trek",
+    "destination": "West Bengal",
+    "place": "west-bengal",
+    "kind": "Trek",
+    "nights": "6 Nights | 7 Days",
+    "pickup": "New Jalpaiguri (NJP)",
+    "season": "March and April for rhododendrons. October and early November for mountain views.",
+    "terms": [],
+    "image": "/journeys/sandakphu-phalut/hero.webp",
+    "gallery": [
+      "/journeys/sandakphu-phalut/day-03.webp",
+      "/journeys/sandakphu-phalut/day-06.webp"
+    ],
+    "summary": "7 days along the Singalila Ridge, about 68 km, from NJP to Sepi, over Phalut and Sandakphu at 3,660 m, and back through Timburey.",
+    "overviewTitle": "About the journey",
+    "overview": "In the Darjeeling Himalayas, the Singalila Ridge forms a natural boundary between India and Nepal. Its trails connect small mountain settlements, deep forest valleys and high open ridges, eventually reaching Sandakphu, the highest point in West Bengal.\nThe Sandakphu–Phalut trek follows this ridge through a changing landscape. It begins in the lower hills around Sepi, where the route passes through terraced fields and villages such as Ramam, Samanden and Gorkhey. Beyond the settlements, the trail climbs through oak, bamboo and rhododendron forests before opening into the grasslands and exposed slopes of the higher Singalila range.\nOne of the defining features of this journey is that the mountain views develop gradually. The Kanchenjunga range begins to appear through gaps in the forest, then becomes a constant presence as the trail reaches the higher ground. From Sandakphu, on a clear day, the horizon includes four of the world's highest mountains: Everest, Kanchenjunga, Lhotse and Makalu. The familiar outline of Kanchenjunga is often recognised as the Sleeping Buddha.\nThe route also goes beyond Sandakphu. It continues through Phalut and the quieter settlements of Thokum and Aal before turning downhill through Gurdum and Timburey. This longer circuit is what makes the journey distinctive: rather than walking to a viewpoint and returning by the same trail, you experience different sides of the Singalila landscape over seven days.\nExpect long walking days, simple mountain accommodation and weather that can change quickly on the exposed ridge. The reward is a closer understanding of this borderland region, where the forests, villages and mountain trails are as much a part of the experience as the views from the top.",
+    "highlights": [
+      "The Himalayan panorama from Sandakphu: Everest, Kanchenjunga, Lhotse and Makalu on a clear day.",
+      "The Sleeping Buddha outline of the Kanchenjunga range.",
+      "Oak, bamboo and rhododendron forest on the Singalila ridge.",
+      "Samanden and Gorkhey.",
+      "The Phalut ridge.",
+      "The India–Nepal border trail.",
+      "A different route back through Gurdum and Timburey."
+    ],
+    "included": [
+      "Mountain tea-house and homestay accommodation on the trek.",
+      "Trek coordination with the Driftmates team."
+    ],
+    "notIncluded": [
+      "Trains or flights to New Jalpaiguri, and onward travel.",
+      "Personal snacks, drinks and meals beyond the tea-house plan.",
+      "Personal gear, insurance and evacuation."
+    ],
+    "payment": [],
+    "cancellation": [],
+    "altitude": [],
+    "faqs": [
+      {
+        "q": "Where is the Sandakphu–Phalut trek located?",
+        "a": "The trek is located in the Darjeeling district of West Bengal, along the Singalila Ridge on the India–Nepal border. Much of the route passes through Singalila National Park and connects mountain villages such as Samanden and Gorkhey with the higher settlements of Phalut and Sandakphu."
+      },
+      {
+        "q": "How long is the Sandakphu–Phalut trek?",
+        "a": "This itinerary takes 7 days and covers approximately 68 km of trekking, beginning at Sepi and returning towards NJP via Srikhola. The total distance includes the short final walk from Timburey to Srikhola."
+      },
+      {
+        "q": "What is the highest altitude reached on this trek?",
+        "a": "The highest point is Sandakphu, at approximately 3,660 metres or 12,000 feet above sea level. It is the highest point in West Bengal."
+      },
+      {
+        "q": "Can you see Mount Everest from Sandakphu?",
+        "a": "Yes. On a clear day, Everest can be seen from Sandakphu along with Kanchenjunga, Lhotse and Makalu. Visibility depends on weather conditions, cloud cover and the time of day."
+      },
+      {
+        "q": "What is the Sleeping Buddha?",
+        "a": "The Sleeping Buddha is the name given to the distinctive outline formed by the peaks of the Kanchenjunga range. When viewed from Sandakphu and parts of the Singalila Ridge, the mountain profile resembles a reclining figure."
+      },
+      {
+        "q": "What is the difference between Sandakphu and Phalut?",
+        "a": "Both are high points along the Singalila Ridge, but they offer different experiences. Sandakphu is the highest point in West Bengal and is known for its wide Himalayan panorama. Phalut lies further along the ridge and offers a quieter, more open mountain setting. Including both gives the trek a longer and more varied route."
+      },
+      {
+        "q": "Is the Sandakphu–Phalut trek suitable for beginners?",
+        "a": "It can be suitable for beginners who have good physical fitness and are prepared for long walking days. The route is not technical, but it involves several consecutive days of trekking, sustained climbs and a long descent. Some prior walking or hiking experience is helpful."
+      },
+      {
+        "q": "Is there snow on the Sandakphu trek?",
+        "a": "Snowfall is possible during winter, particularly from December to February, but it is not guaranteed. Conditions vary from year to year. If snow is an important part of your travel plan, check the latest local weather and trail conditions before departure."
+      },
+      {
+        "q": "What kind of accommodation is available?",
+        "a": "Accommodation is generally in local tea houses and homestays. Facilities are basic and vary between settlements. Electricity and other amenities can be limited at higher stops such as Phalut, Thokum and Aal."
+      },
+      {
+        "q": "Is mobile network available throughout the trek?",
+        "a": "Mobile connectivity is inconsistent along the route. Some settlements may have network coverage, but signal can be weak or unavailable on forest trails and higher sections. Do not rely on continuous mobile connectivity during the trek."
+      },
+      {
+        "q": "Are permits required for the Sandakphu–Phalut trek?",
+        "a": "The route passes through Singalila National Park, where entry permissions and applicable park formalities are required. Requirements and fees can change, so confirm the current arrangements before departure. Carry valid identification and follow the instructions of the local authorities."
+      },
+      {
+        "q": "What should I pack for the trek?",
+        "a": "Carry broken-in trekking shoes, warm layers, a waterproof jacket, rain protection, a daypack, water bottles, sunglasses, sunscreen, personal medication and essential toiletries. The higher settlements can be cold and windy even when the lower villages feel comfortable."
+      },
+      {
+        "q": "What is the nearest railway station and airport?",
+        "a": "New Jalpaiguri (NJP) is the nearest major railway station, while Bagdogra is the nearest major airport. Both connect to the road journey towards Sepi, the starting point of this itinerary."
+      },
+      {
+        "q": "What happens if the weather is cloudy at Sandakphu?",
+        "a": "Mountain visibility depends on the weather, and clouds can cover the Himalayan range even during the recommended trekking seasons. The trek continues through the villages, forests and ridges regardless, but views of the major peaks cannot be guaranteed."
+      },
+      {
+        "q": "Why does the itinerary include Phalut instead of returning from Sandakphu?",
+        "a": "Continuing to Phalut takes you further along the Singalila Ridge and adds a quieter, more remote section to the journey. It also allows the return to follow a different route through Thokum, Aal, Gurdum and Timburey, rather than retracing the trail back to the starting point."
+      }
+    ],
+    "regionStyle": "cards",
+    "regionHeading": "Understanding the region",
+    "regionKicker": "Darjeeling",
+    "region": [
+      {
+        "t": "The Singalila Ridge",
+        "img": "/journeys/sandakphu-phalut/singalila.webp",
+        "d": "The Singalila Ridge runs along the boundary of West Bengal and Nepal, forming part of the Eastern Himalayan landscape. The trekking route passes through the Singalila National Park, an area known for its forests, mountain ecosystems and high-altitude biodiversity.\nThe lower sections are greener and more sheltered, with villages, streams and cultivated slopes. As the trail climbs, the forest changes and eventually gives way to open grasslands and exposed ridgelines. This gradual transition is one of the most interesting parts of the trek."
+      },
+      {
+        "t": "Sandakphu",
+        "img": "/journeys/sandakphu-phalut/sandakphu.webp",
+        "d": "At approximately 3,660 metres, Sandakphu is the highest point in West Bengal. Its position on the ridge gives it an unusually wide mountain panorama. The Kanchenjunga range dominates the view, while Everest, Lhotse and Makalu can also be seen when visibility is good.\nSandakphu is not simply a summit to reach. It is a high mountain settlement and an important stop on the longer Singalila route."
+      },
+      {
+        "t": "Phalut",
+        "img": "/journeys/sandakphu-phalut/phalut.webp",
+        "d": "Phalut lies further along the ridge from Sandakphu, at around 3,600 metres. The trail between the two passes through open slopes, grasslands and stretches of rhododendron vegetation.\nMany trekkers focus on reaching Sandakphu, but continuing towards Phalut adds another character to the journey. The ridge becomes quieter and more open, and the mountain views remain a constant feature of the walk."
+      },
+      {
+        "t": "Samanden and Gorkhey",
+        "img": "/journeys/sandakphu-phalut/samanden-gorkhey.webp",
+        "d": "These villages offer a different experience from the exposed upper ridge. Samanden is known for its open fields and traditional homes, while Gorkhey sits beside the Gorkhey Khola in a green valley surrounded by forested slopes.\nThey are not just overnight stops. They offer a glimpse into the settlements and everyday life of the Singalila region."
+      }
+    ],
+    "bestTime": {
+      "heading": "Best time to visit Sandakphu–Phalut",
+      "intro": "The Sandakphu–Phalut trail changes its character with every season. In spring, the forests come alive with blooming rhododendrons, while autumn brings clearer skies and some of the best opportunities to see the Himalayan peaks. Winter offers a different experience altogether, with cold mountain mornings and the possibility of snow along the higher ridge. March and April are ideal for those who want to experience the rhododendron forests in bloom, while October and November are generally the better choices for mountain visibility. If the Himalayan panorama is your main reason for undertaking this trek, we recommend planning around October or early November.",
+      "months": [
+        {
+          "m": "Jan",
+          "tone": "quiet"
+        },
+        {
+          "m": "Feb",
+          "tone": "quiet"
+        },
+        {
+          "m": "Mar",
+          "tone": "open"
+        },
+        {
+          "m": "Apr",
+          "tone": "open"
+        },
+        {
+          "m": "May",
+          "tone": "plain"
+        },
+        {
+          "m": "Jun",
+          "tone": "plain"
+        },
+        {
+          "m": "Jul",
+          "tone": "plain"
+        },
+        {
+          "m": "Aug",
+          "tone": "plain"
+        },
+        {
+          "m": "Sep",
+          "tone": "plain"
+        },
+        {
+          "m": "Oct",
+          "tone": "open"
+        },
+        {
+          "m": "Nov",
+          "tone": "open"
+        },
+        {
+          "m": "Dec",
+          "tone": "quiet"
+        }
+      ],
+      "seasons": [
+        {
+          "title": "Winter",
+          "when": "December – February",
+          "tone": "quiet",
+          "d": "Winter brings cold temperatures to the Singalila Ridge, particularly around Sandakphu and Phalut, where nights can be freezing. Snowfall is possible, and the forested sections take on a quieter winter character. The trail can become slippery or difficult to access after heavy snowfall, so this season requires proper winter clothing and careful planning. It is best suited to trekkers who are comfortable with cold-weather conditions."
+        },
+        {
+          "title": "The beginning of spring",
+          "when": "March",
+          "tone": "open",
+          "d": "March marks the transition into spring. The forests begin to change colour as rhododendrons start flowering across the hills, and the lower sections of the trail become greener. Temperatures gradually become more comfortable for walking, although mornings and evenings remain cold at higher altitudes. Flowering is usually more prominent as the season progresses."
+        },
+        {
+          "title": "Blooming rhododendrons",
+          "when": "April",
+          "tone": "open",
+          "d": "April is one of the most rewarding months for experiencing the forests of Singalila. Rhododendrons bloom across the mountain slopes, adding shades of red and pink to the trail. The contrast between the flowering forests and the snow-covered Himalayan peaks makes this a particularly attractive time to trek. Weather is generally suitable for walking, though clouds can sometimes affect mountain visibility."
+        },
+        {
+          "title": "Clear Himalayan views",
+          "when": "October",
+          "tone": "open",
+          "d": "October is among the best months for the Sandakphu–Phalut trek. Following the monsoon, the skies often become clearer, offering excellent opportunities to see the Kanchenjunga range and, on particularly clear days, Everest, Lhotse and Makalu. The air feels crisp, the landscape remains fresh, and the conditions are generally favourable for long days on the trail. Nights at higher camps can be quite cold."
+        },
+        {
+          "title": "Crisp autumn days",
+          "when": "November",
+          "tone": "open",
+          "d": "November continues the clear-weather trekking season, with cool days and increasingly cold nights. The forests begin to lose their autumn colours, while the open ridge offers wide mountain views on clear mornings. As winter approaches, temperatures drop further, particularly at Sandakphu and Phalut. It is a good month for trekkers looking for quieter trails and clear Himalayan panoramas."
+        }
+      ]
+    },
+    "chapters": [
+      {
+        "title": "Highlights of the journey",
+        "after": "days",
+        "parts": [
+          {
+            "list": [
+              "The Himalayan panorama from Sandakphu: see Everest, Kanchenjunga, Lhotse and Makalu from the same ridge on a clear day.",
+              "The Sleeping Buddha: recognise the distinctive outline of the Kanchenjunga range as it stretches across the horizon.",
+              "The Singalila forests: walk through sections of oak, bamboo and rhododendron forest, with the landscape changing as you gain altitude.",
+              "Samanden and Gorkhey: spend time in small mountain villages surrounded by terraced fields, wooden homes and streams.",
+              "The Phalut ridge: explore the quieter, open high-altitude landscape beyond Sandakphu.",
+              "The India–Nepal border trail: walk through a region where the trail and local life connect the two sides of the Singalila range.",
+              "A different route back: descend through Gurdum and Timburey, experiencing the forested slopes from another direction."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Trek difficulty",
+        "after": "days",
+        "box": true,
+        "parts": [
+          {
+            "p": "The Sandakphu–Phalut trek is generally graded moderate. It does not involve technical climbing, glacier travel or specialised mountaineering skills, but it does require a reasonable level of fitness and the ability to walk for several consecutive days."
+          },
+          {
+            "p": "The main challenge is the distance covered each day. The second and third days involve long walks, with a significant climb between Samanden and Phalut. The sixth day is also demanding because of the ascent to Sandakphu followed by a long descent to Timburey."
+          },
+          {
+            "p": "The trail includes forest paths, uneven ground, gradual climbs, steep sections and exposed mountain slopes. Weather can change quickly at higher elevations, and cold winds can make walking more demanding."
+          },
+          {
+            "h": "Is it suitable for beginners?"
+          },
+          {
+            "p": "Yes, beginners with good fitness and some preparation can attempt this trek. You should be comfortable walking for several hours, managing consecutive trekking days and carrying a daypack. Regular walking, stair climbing and endurance training before the trek will make the experience more manageable."
+          }
+        ]
+      },
+      {
+        "title": "Accommodation",
+        "after": "days",
+        "box": true,
+        "parts": [
+          {
+            "p": "Accommodation along the Sandakphu–Phalut route is in local mountain tea houses and homestays. These are simple stays in remote settlements, not conventional hotels."
+          },
+          {
+            "p": "Rooms and facilities vary from village to village. You should expect basic bedding, shared facilities in some locations and limited electricity, particularly around the higher settlements of Phalut, Thokum and Aal."
+          },
+          {
+            "p": "The experience is part of travelling through this region. Staying in small mountain settlements gives you a closer look at local life, but comfort and facilities should be kept in perspective."
+          }
+        ]
+      },
+      {
+        "title": "Food on the trail",
+        "after": "days",
+        "box": true,
+        "parts": [
+          {
+            "p": "Food options along the route are generally simple and filling. Local tea houses and homestays serve meals suited to the needs of trekkers, with options varying by settlement and availability."
+          },
+          {
+            "p": "Rice, dal, vegetables, noodles, eggs, soups and other basic preparations are commonly available in the region. Food variety may be more limited at higher and more remote stops."
+          },
+          {
+            "p": "Carry a few personal snacks for the longer walking sections. If you have dietary restrictions or specific food requirements, inform the team before the trek so arrangements can be discussed in advance."
+          }
+        ]
+      },
+      {
+        "title": "How to reach",
+        "after": "days",
+        "box": true,
+        "parts": [
+          {
+            "h": "By train"
+          },
+          {
+            "p": "New Jalpaiguri (NJP) is the most convenient railway station for reaching the trek's starting point at Sepi. It is well connected to major Indian cities, including Kolkata and Delhi. From NJP, Sepi is approximately 130 km away and takes around seven hours by road, depending on traffic and road conditions."
+          },
+          {
+            "h": "By air"
+          },
+          {
+            "p": "Bagdogra Airport is the nearest major airport. It is approximately 75–90 km from NJP, depending on the route, and is connected to several major Indian cities. From the airport, you can travel by road to NJP or arrange a direct transfer towards Sepi."
+          },
+          {
+            "h": "By road"
+          },
+          {
+            "p": "NJP and Siliguri are connected to Darjeeling and the surrounding hill towns by road. The drive to Sepi passes through the hills and can take around seven hours. We recommend reaching NJP early on Day 1 so there is enough time for the road journey to Sepi."
+          }
+        ]
+      },
+      {
+        "title": "What to prepare for",
+        "after": "days",
+        "box": true,
+        "parts": [
+          {
+            "p": "A little preparation makes a considerable difference on a trek with several consecutive walking days."
+          },
+          {
+            "list": [
+              "Walking fitness: build your endurance with regular walks, stair climbing and longer weekend walks before departure.",
+              "Footwear: use well-broken-in trekking shoes with good grip. Avoid starting the trek in brand-new footwear.",
+              "Layering: carry warm base layers, a fleece or insulated layer, and a windproof and waterproof outer jacket.",
+              "Rain protection: weather can change quickly, so carry a rain jacket and a waterproof cover for your backpack.",
+              "Daypack: keep water, snacks, medicines, an extra layer and personal essentials accessible while walking.",
+              "Sun protection: sunglasses, sunscreen and a cap are useful, especially on exposed sections of the ridge.",
+              "Personal medication: carry any regular medication you need, along with a small personal first-aid kit."
+            ]
+          }
+        ]
+      }
+    ],
+    "days": [
+      {
+        "n": "Day 01",
+        "t": "NJP to Sepi",
+        "d": "NJP → Mirik → Sepi\nDrive Distance: Approximately 130 km\nDrive Duration: 7 hours\nAltitude: 1,950 m / 6,400 ft\nStay: Tea house\nMeet the team at New Jalpaiguri Railway Station and begin the drive towards Sepi, the starting point of the trek.\nThe road gradually leaves the plains behind and winds through the hills of Darjeeling. Along the way, you'll pass tea gardens, small hill towns and traditional mountain settlements. A stop at Mirik offers time to stretch your legs and explore the area around its lake before continuing towards Sepi.\nThe final stretch takes you deeper into the forested hills. Sepi is a small mountain settlement, and the change from the busy railway town to this quieter landscape marks the beginning of the journey. Settle into your tea house, meet the local team and get some rest before the first trekking day."
+      },
+      {
+        "n": "Day 02",
+        "t": "Sepi to Samanden via Ramam",
+        "d": "Through village paths and the forests of Singalila\nTrek Distance: 14–15 km\nTrek Duration: 7–8 hours\nAltitude: 2,300 m / 7,500 ft\nAltitude Gain: Approximately 1,100 ft\nStay: Tea house\nThe first walking day takes you through the lower settlements and forested slopes of the Singalila region. Leaving Sepi, the trail passes terraced fields, wooden houses and small cultivated patches before entering the forest.\nThe route includes a bridge crossing followed by a short, steep climb. As you continue towards Ramam, you'll notice small details along the trail, including stone benches dedicated to local people who have passed away. These are quiet reminders of the communities that have lived in these hills for generations.\nBeyond Ramam, the walk continues towards Samanden through green forest sections and agricultural clearings. The village is surrounded by open fields and traditional wooden homes, giving it a very different feel from the higher settlements you'll reach later in the trek.\nReach Samanden by afternoon and settle into your tea house. The village is a good place to experience the slower pace of life in this part of the hills."
+      },
+      {
+        "n": "Day 03",
+        "t": "Samanden to Phalut via Gorkhey",
+        "d": "From a green mountain valley to the high ridge\nTrek Distance: Approximately 15 km\nTrek Duration: 7–8 hours\nAltitude: 3,500 m / 11,500 ft\nAltitude Gain: Approximately 4,000 ft\nStay: Tea house\nToday is one of the more demanding days of the trek. The route leaves Samanden and descends towards Gorkhey before beginning a long climb towards Phalut.\nGorkhey is a small village set beside the Gorkhey Khola, with wooden houses and cultivated slopes surrounded by forest. The stream running through the valley is one of the defining features of the settlement. Take a short break here before continuing uphill.\nBeyond Gorkhey, the trail enters long stretches of oak and rhododendron forest. The climb is sustained, and the surroundings gradually change as you gain height. The forested slopes eventually begin to open, revealing the higher ridges of the Singalila range and views towards the Kanchenjunga massif.\nPhalut sits high above the lower villages, with a more exposed mountain setting. Reach the tea house and settle in for the night. Electricity facilities here are limited, and the wind can make the temperature feel considerably colder."
+      },
+      {
+        "n": "Day 04",
+        "t": "Phalut to Thokum",
+        "d": "Along the open slopes of the Singalila Ridge\nTrek Distance: 11–12 km\nTrek Duration: 6–7 hours\nAltitude: 3,415 m / 11,200 ft\nAltitude Loss: Approximately 300 ft\nStay: Tea house\nLeaving Phalut, today's trail follows open mountain slopes, grasslands and stretches of rhododendron vegetation. After the longer forest climb of the previous day, the landscape feels more exposed, with wide views across the surrounding ridges.\nThe route crosses into Nepal as it continues towards Thokum. Along the way, you'll pass old grazing grounds and abandoned huts that reflect the area's traditional pastoral use. Depending on the season, you may also spot yaks grazing across the open slopes.\nThe Sleeping Buddha formation can be seen from sections of the trail when the weather is clear. Unlike a day dominated by one major climb, today's walk is a steady journey across the high ridge, with the landscape changing gradually along the way.\nReach Thokum by afternoon and settle into the tea house for the night."
+      },
+      {
+        "n": "Day 05",
+        "t": "Thokum to Aal",
+        "d": "Across high-altitude grasslands\nTrek Distance: 9–10 km\nTrek Duration: 4–5 hours\nAltitude: 3,535 m / 11,600 ft\nAltitude Gain: Approximately 400 ft\nStay: Tea house\nToday's walk is shorter and follows the Nepal side of the Singalila range through open meadows and rolling mountain slopes.\nThe trail moves across high-altitude grasslands, with occasional patches of shrubs and rhododendron. The Kanchenjunga range remains a familiar presence on clear days, and the Sleeping Buddha formation becomes easier to recognise as you move closer to Sandakphu.\nAal is a small settlement near the upper ridge and serves as the overnight stop before reaching Sandakphu. Arrive by afternoon, take time to rest and prepare for the following day's summit walk and descent."
+      },
+      {
+        "n": "Day 06",
+        "t": "Aal to Timburey via Sandakphu",
+        "d": "The highest point of the trek and the descent through Gurdum\nTrek Distance: Approximately 14 km\nTrek Duration: 7–8 hours\nSandakphu Altitude: 3,660 m / 12,000 ft\nTimburey Altitude: 2,080 m / 6,800 ft\nAltitude Gain: Approximately 400 ft\nAltitude Loss: Approximately 5,200 ft\nStay: Tea house\nBegin the day with a climb towards Sandakphu, the highest point in West Bengal. If the weather is clear, the early light brings out the snow-covered peaks of the Kanchenjunga range, creating the distinctive Sleeping Buddha formation.\nFrom Sandakphu, the Himalayan horizon stretches across the mountains of Nepal, Sikkim and beyond. Everest, Kanchenjunga, Lhotse and Makalu can all be seen from here on a clear day. Take some time at the top before beginning the descent.\nThe trail then drops significantly in altitude, leaving the open ridge behind and moving towards forested slopes. Along the way, you'll pass Gurdum, a small mountain village surrounded by greenery. The route continues downhill through forest trails and scattered settlements towards Timburey.\nThis is a long day, with a considerable descent. Take it at a steady pace and allow your legs time to adjust to the changing gradient. Reach Timburey by evening and settle into your tea house for the final night of the trek."
+      },
+      {
+        "n": "Day 07",
+        "t": "Timburey to NJP",
+        "d": "Timburey → Srikhola → Sepi → NJP\nTrek Distance: Approximately 3 km\nTrek Duration: Around 1 hour\nSrikhola Altitude: 1,920 m / 6,300 ft\nDrive Distance: Approximately 130 km\nDrive Duration: 7 hours\nAfter breakfast, take the final short walk from Timburey to Srikhola. The trail descends through the forest towards the river valley, where the road journey begins.\nFrom Srikhola, drive towards Sepi and continue onward to New Jalpaiguri. The road winds through the familiar hill settlements before gradually bringing you back towards the plains.\nThe expected arrival at NJP is around 6:00–7:00 PM, depending on road and traffic conditions. Keep sufficient time between your arrival and any onward train or flight connection.\nWith this, the Sandakphu–Phalut journey comes to an end, after seven days of walking through forest villages, open ridges and the high landscapes of the Eastern Himalayas."
+      }
+    ]
+  }
 ];

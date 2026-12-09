@@ -23,12 +23,12 @@ import {
 import { breadcrumb, organization } from "../seo";
 
 function Face({ n, label, focus }) {
-  if (!focus) return <img className="face" src={`/faces/${n}.jpg?v=5`} alt={label} />;
+  if (!focus) return <img className="face" src={`/r/w480/faces/${n}.webp`} alt={label} />;
   const [x, y, scale] = focus;
   return (
     <span className="face face-shot">
       <img
-        src={`/faces/${n}.jpg?v=6`}
+        src={`/r/w480/faces/${n}.webp`}
         alt={label}
         style={{
           width: `${scale * 100}%`,
@@ -82,7 +82,7 @@ export default function About() {
         title="How we work | Driftmates Adventure"
         description="How Driftmates plans a journey: small groups, local guides, a desk in Haldwani, and routes that have already been walked."
         path="/about"
-        image={photos.about}
+        image="/about/riders.webp"
         jsonLd={{
           "@context": "https://schema.org",
           "@graph": [
@@ -104,7 +104,7 @@ export default function About() {
       />
 
       <header className="page-hero">
-        <Photo src={photos.johar} alt="Munsyari and the Johar Valley" sizes="100vw" max={1600} priority />
+        <Photo src="/about/hero.webp" alt="A waterfall on a green Himalayan slope" sizes="100vw" max={1600} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">How we work</div>
@@ -121,7 +121,7 @@ export default function About() {
       <section>
         <Reveal className="wrap story story-beside">
           <div className="story-photo">
-            <Photo src={photos.about} alt="Driftmates gathered over a map on the trail" sizes="(max-width: 800px) 100vw, 560px" max={1200} />
+            <Photo src="/about/riders.webp" alt="Driftmates riders together on a mountain road" sizes="(max-width: 800px) 100vw, 560px" max={1200} style={{ objectPosition: "center 62%" }} />
           </div>
           <div className="story-copy">
             <p className="kicker">About Driftmates</p>

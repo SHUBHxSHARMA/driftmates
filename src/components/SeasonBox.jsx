@@ -31,7 +31,7 @@ export default function SeasonBox({ journey }) {
   const named = seasons.length > 1 || active.id !== "departure";
   const frames = [journey.image, ...(journey.gallery || [])].filter(Boolean);
   const seasonIndex = Math.max(0, seasons.findIndex((season) => season.id === active.id));
-  const photo = frames[seasonIndex % Math.max(frames.length, 1)];
+  const photo = active.image || frames[seasonIndex % Math.max(frames.length, 1)];
   const lines = (active.note || "").split("\n").filter((line) => line.trim());
   const heading = lines[0]?.trim() || "";
   const colon = heading.indexOf(":");

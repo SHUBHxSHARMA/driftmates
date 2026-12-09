@@ -148,29 +148,66 @@ const seasons = {
       id: "spring",
       label: "Spring",
       when: "March – May",
-      note: "Rhododendron Blooms & The Classic Sanctuary Trek\nThe Experience: The premier trekking window in the Nepal Himalayas. Lower forest trails between Ulleri, Ghorepani, and Chomrong burst into crimson, pink, and white wild rhododendron blossoms. The high sanctuary opens up with stable trail conditions and clear morning views of Machapuchare and Annapurna South.\nWhat to Expect: Mild, comfortable trekking weather (12°C to 20°C) along lower valley sections, cooling down to -2°C to 5°C at base camp teahouses. Afternoons occasionally bring localized mountain cloud buildup, making early morning starts ideal for crisp summit panoramas.",
+      note: "Blooming forests and comfortable days\nSpring gradually brings warmth back to the Annapurna hills. The lower forests begin to bloom, with rhododendrons adding shades of red and pink to sections of the trail. March and April are particularly pleasant for these forest landscapes, while May brings warmer days and occasional afternoon clouds.\nThe experience: Blooming forests, green hillsides and comfortable daytime trekking conditions.",
       open: true,
     },
     {
       id: "monsoon",
       label: "Monsoon",
       when: "June – August",
-      note: "Lush Green Terraces & Roaring Modi Khola Gorges\nThe Experience: The Annapurna massif intercepts intense monsoon moisture, transforming the valleys into dripping, cloud-wrapped moss forests and raging glacial rivers.\nWhat to Expect: Daily rainfall, muddy trails, active leeches in low forest belts, and cloud cover concealing the high peaks. Approach highways connecting Kathmandu and Pokhara experience frequent mudslides and traffic hold-ups. Generally not recommended for standard trekking itineraries; best left to botanical researchers and slow backcountry travelers.",
+      note: "Lush landscapes, more difficult trails\nThis is the monsoon period in the Annapurna region. Frequent rainfall turns the hillsides greener, fills the streams and brings more activity to the waterfalls. The trails can become muddy and slippery, while leeches, cloud cover and occasional landslides can affect the journey.\nThe experience: Lush landscapes and flowing waterfalls, but unpredictable weather and more challenging trail conditions.",
       open: false,
     },
     {
       id: "autumn",
       label: "Autumn",
       when: "September – November",
-      note: "Crisp Blue Skies & Sharpest Himalayan Visibility\nThe Experience: The most reliable, photogenic window of the entire year. With all monsoon humidity cleared, the sky turns deep sapphire blue, delivering razor-sharp, 360-degree views of the Annapurna amphitheater from sunrise to dusk.\nWhat to Expect: Dry, clear hiking conditions with daytime temperatures between 10°C and 18°C on trail, dropping to -5°C to -10°C at ABC at night. Excellent trail grip, clear starry nights for astrophotography, and vibrant post-monsoon festive atmosphere in Pokhara and Kathmandu.",
+      note: "Clear mountain views\nAutumn is one of the finest periods to explore the Annapurna region. As the monsoon retreats, the skies often become clearer and the surrounding mountains stand out against the blue sky. October and early November are particularly popular for their generally stable weather and excellent opportunities for mountain views. Temperatures become colder towards the end of November, especially around base camp.\nThe experience: Clear mountain views, fresh post-monsoon landscapes and favourable trekking conditions.",
       open: true,
     },
     {
       id: "winter",
       label: "Winter",
       when: "December – February",
-      note: "Dry Mountain Trails, Open Access & Crisp Winter Sun\nThe Experience: Lower and mid-elevation trails through Ghandruk, Chomrong, and Bamboo remain dry, open, and fully accessible under bright winter sunshine. Deep snowdrifts are mostly confined to the upper gorge between Deurali and ABC, giving winter trekkers empty teahouses and serene, solitary mountain trails.\nWhat to Expect: Cold, dry days (5°C to 12°C) under cloudless skies, with sub-zero nights (-10°C to -15°C) at Machapuchare Base Camp (MBC) and ABC. The sanctuary remains clear with minimal wind during the morning, though microspikes/crampons and thermal layering are required for shaded, icy gorge sections past Dovan.",
+      note: "Quieter trails and colder heights\nWinter brings a quieter atmosphere to the Annapurna trails. The lower villages can still offer pleasant daytime walks, but temperatures drop considerably as the route climbs higher. Snowfall can transform the upper valley, particularly around Deurali, Machhapuchhre Base Camp and Annapurna Base Camp. This season requires proper winter equipment and a careful look at snow and trail conditions before proceeding.\nThe experience: Quieter trails, snow-covered mountain surroundings and colder high-altitude conditions.",
       open: false,
+    },
+  ],
+  "sandakphu-phalut": [
+    {
+      id: "winter",
+      label: "Winter",
+      when: "December – February",
+      note: "Cold ridge and possible snow\nWinter brings cold temperatures to the Singalila Ridge, particularly around Sandakphu and Phalut, where nights can be freezing. Snowfall is possible, and the trail can become slippery or difficult after heavy snow. It needs proper winter clothing and careful planning.",
+      open: true,
+    },
+    {
+      id: "march",
+      label: "March",
+      when: "March",
+      note: "The beginning of spring\nThe forests begin to change colour as rhododendrons start flowering, and the lower sections of the trail become greener. Mornings and evenings remain cold at higher altitudes. Flowering is usually more prominent as the season progresses.",
+      open: true,
+    },
+    {
+      id: "april",
+      label: "April",
+      when: "April",
+      note: "Blooming rhododendrons\nApril is one of the most rewarding months for the forests of Singalila. Rhododendrons bloom across the mountain slopes, adding shades of red and pink to the trail. Clouds can sometimes affect mountain visibility.",
+      open: true,
+    },
+    {
+      id: "october",
+      label: "October",
+      when: "October",
+      note: "Clear Himalayan views\nOctober is among the best months for this trek. Following the monsoon, the skies often become clearer, with chances to see the Kanchenjunga range and, on particularly clear days, Everest, Lhotse and Makalu. Nights at higher camps can be quite cold.",
+      open: true,
+    },
+    {
+      id: "november",
+      label: "November",
+      when: "November",
+      note: "Crisp autumn days\nNovember continues the clear-weather season, with cool days and increasingly cold nights. The open ridge offers wide mountain views on clear mornings. Temperatures drop further at Sandakphu and Phalut.",
+      open: true,
     },
   ],
   "tungnath-chandrashila": [
@@ -373,8 +410,56 @@ const seasons = {
       open: true,
     },
   ],
+  tawang: [
+    {
+      id: "autumn",
+      label: "Autumn",
+      when: "October – November",
+      note: "April, May, October and November are among the finest months for Tawang and Kaziranga. The skies are often clearer, and the mountain roads are more settled after the rains.",
+      open: true,
+    },
+    {
+      id: "monsoon",
+      label: "Monsoon",
+      when: "July – August",
+      note: "July and August are not recommended. Heavy rain can affect the mountain roads, visibility and the pace of the journey.",
+      open: false,
+    },
+    {
+      id: "winter",
+      label: "Winter",
+      when: "December – February",
+      note: "Winter brings colder days in Tawang, especially around Sela and Bum La. Warm layers are essential, and high passes can see snow.",
+      open: true,
+    },
+  ],
+};
+
+const seasonPhotoIds = {
+  bhutan: ["spring", "monsoon", "autumn", "winter"],
+  "bhutan-bike": ["spring", "monsoon", "autumn", "winter"],
+  "adi-kailash": ["spring", "monsoon", "autumn"],
+  "adi-kailash-car": ["spring", "monsoon", "autumn"],
+  "darma-panchachuli": ["spring", "monsoon", "autumn"],
+  "winter-spiti": ["winter"],
+  "summer-spiti": ["summer"],
+  "himachal-backpacking": ["winter", "monsoon", "autumn"],
+  "turtuk-bike": ["spring", "summer", "autumn"],
+  "leh-ladakh-umling-la": ["early", "summer", "autumn"],
+  "munsiyari-johar": ["spring", "monsoon", "autumn", "winter"],
+  "annapurna-base-camp": ["spring", "monsoon", "autumn", "winter"],
+  tawang: ["autumn", "monsoon", "winter"],
+  "sandakphu-phalut": ["winter", "march", "april", "october", "november"],
 };
 
 export function seasonsFor(slug) {
-  return seasons[slug] || null;
+  const list = seasons[slug];
+  if (!list) return null;
+  const ids = seasonPhotoIds[slug];
+  if (!ids) return list;
+  return list.map((season) =>
+    ids.includes(season.id)
+      ? { ...season, image: `/journeys/${slug}/season-${season.id}.webp` }
+      : season
+  );
 }

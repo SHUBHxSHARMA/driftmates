@@ -1,7 +1,6 @@
 import EnquiryForm from "../components/EnquiryForm";
 import Photo from "../components/Photo";
 import Seo from "../components/Seo";
-import { photos } from "../data";
 import { breadcrumb, organization } from "../seo";
 
 export default function Plan() {
@@ -11,7 +10,7 @@ export default function Plan() {
         title="Plan a Himalayan trip | Driftmates, Haldwani"
         description="Tell Driftmates who is coming. Ladakh, Spiti, Kumaon, Manali, Bhutan, or Annapurna. The desk in Haldwani answers on WhatsApp."
         path="/plan"
-        image={photos.route}
+        image="/plan/hero.webp"
         jsonLd={{
           "@context": "https://schema.org",
           "@graph": [
@@ -25,8 +24,8 @@ export default function Plan() {
       />
       <header className="page-hero">
         <Photo
-          src={photos.route}
-          alt="A Driftmates route through the mountains"
+          src="/plan/hero.webp"
+          alt="Driftmates riders and motorcycles on a high mountain road"
           sizes="100vw"
           max={1600}
           priority

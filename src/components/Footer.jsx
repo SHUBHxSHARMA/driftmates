@@ -12,6 +12,7 @@ const shortJourney = {
   "turtuk-bike": "Turtuk",
   "darma-panchachuli": "Darma Valley",
   "annapurna-base-camp": "Annapurna Base Camp",
+  "sandakphu-phalut": "Sandakphu–Phalut",
   "munsiyari-johar": "Munsyari",
   "winter-spiti": "Winter Spiti 2027",
   "summer-spiti": "Spiti Valley Bike",

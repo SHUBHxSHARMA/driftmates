@@ -1,7 +1,6 @@
 import { useState } from "react";
 import Seo from "../components/Seo";
 import Photo from "../components/Photo";
-import { photos } from "../data";
 import { saveEnquiry } from "../saveEnquiry";
 import { breadcrumb, organization } from "../seo";
 
@@ -15,7 +14,7 @@ export default function Careers() {
         title="Careers | Driftmates Adventure"
         description="Apply to Driftmates. Graphic Designer, listed for Noida and Delhi."
         path="/careers"
-        image={photos.about}
+        image="/about/riders.webp"
         jsonLd={{
           "@context": "https://schema.org",
           "@graph": [
@@ -28,7 +27,7 @@ export default function Careers() {
         }}
       />
       <header className="page-hero">
-        <Photo src={photos.about} alt="Driftmates gathered over a map" sizes="100vw" max={1600} priority />
+        <Photo src="/about/riders.webp" alt="Driftmates riders together on a mountain road" sizes="100vw" max={1600} priority style={{ objectPosition: "center 62%" }} />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Careers</div>
