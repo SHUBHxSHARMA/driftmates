@@ -54,7 +54,7 @@ export default function Photo({
   draggable,
   style,
 }) {
-  const version = "?v=4";
+  const version = "?v=5";
   const local = localFile(src);
   const file = local ? "" : photoFile(src);
   const eager = priority ? "eager" : "lazy";

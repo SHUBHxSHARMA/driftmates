@@ -121,7 +121,7 @@ export default function About() {
       <section>
         <Reveal className="wrap story story-beside">
           <div className="story-photo">
-            <Photo src="/about/riders.webp" alt="Driftmates riders together on a mountain road" sizes="(max-width: 800px) 100vw, 560px" max={1200} style={{ objectPosition: "center 62%" }} />
+            <Photo src="/about/riders.webp" alt="Driftmates riders together on a mountain road" sizes="(max-width: 800px) 100vw, 1200px" max={2400} style={{ objectPosition: "center 62%" }} />
           </div>
           <div className="story-copy">
             <p className="kicker">About Driftmates</p>
