@@ -668,9 +668,18 @@ export const journeys = [
         ]
       },
       {
+        "title": "Why travel with Driftmates?",
+        "after": "included",
+        "row": "ride-notes",
+        "parts": [
+          { "p": "At Driftmates, we believe a motorcycle journey is about more than the distance covered. It is about understanding the places we ride through, meeting the people who call them home and allowing enough time to experience the landscape beyond the road." },
+          { "p": "For this journey, we work alongside a local Bhutanese team while a Driftmates trip leader accompanies the group throughout. From the riding schedule to the cultural visits and daily coordination, the aim is to make the expedition well-organised without taking away the freedom and character of travelling by motorcycle." }
+        ]
+      },
+      {
         "title": "Riding experience and preparation",
         "after": "included",
-        "box": true,
+        "row": "ride-notes",
         "parts": [
           { "p": "This expedition is best suited to riders who are comfortable handling a motorcycle on winding mountain roads and have previous experience with longer-distance rides." },
           { "h": "Riders should be prepared for:" },
@@ -689,7 +698,7 @@ export const journeys = [
       {
         "title": "Documents and entry requirements",
         "after": "included",
-        "box": true,
+        "row": "ride-notes",
         "parts": [
           { "p": "Indian nationals do not require a visa for Bhutan but must obtain the required entry permit. A valid Indian passport or Voter ID card is accepted as a travel document for entry." },
           { "h": "Riders should carry:" },
@@ -701,15 +710,6 @@ export const journeys = [
               "Travel insurance covering motorcycle riding, where available"
             ]
           }
-        ]
-      },
-      {
-        "title": "Why travel with Driftmates?",
-        "after": "included",
-        "box": true,
-        "parts": [
-          { "p": "At Driftmates, we believe a motorcycle journey is about more than the distance covered. It is about understanding the places we ride through, meeting the people who call them home and allowing enough time to experience the landscape beyond the road." },
-          { "p": "For this journey, we work alongside a local Bhutanese team while a Driftmates trip leader accompanies the group throughout. From the riding schedule to the cultural visits and daily coordination, the aim is to make the expedition well-organised without taking away the freedom and character of travelling by motorcycle." }
         ]
       }
     ],

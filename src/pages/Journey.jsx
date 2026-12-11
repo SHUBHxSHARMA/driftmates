@@ -63,6 +63,24 @@ function ChapterBody({ parts }) {
   let i = 0;
   while (i < parts.length) {
     const part = parts[i];
+    if (part.h && parts[i + 1]?.p && !parts[i + 1].list) {
+      const roles = [];
+      while (parts[i]?.h && parts[i + 1]?.p && !parts[i + 1].list) {
+        roles.push({ h: parts[i].h, p: parts[i + 1].p });
+        i += 2;
+      }
+      nodes.push(
+        <div className={`chapter-roles${roles.length === 4 ? " is-four" : ""}`} key={`roles-${i}`}>
+          {roles.map((role) => (
+            <article key={role.h}>
+              <h3>{role.h}</h3>
+              <p>{role.p}</p>
+            </article>
+          ))}
+        </div>
+      );
+      continue;
+    }
     if (part.h && parts[i + 1]?.list) {
       const columns = [];
       while (parts[i]?.h && parts[i + 1]?.list) {
@@ -91,18 +109,46 @@ function ChapterBody({ parts }) {
 function Chapters({ journey, after }) {
   const items = (journey.chapters || []).filter((chapter) => (chapter.after || "days") === after);
   if (!items.length) return null;
-  return items.map((chapter) => (
-    <section key={chapter.title}>
-      <div className="wrap">
-        <div className={chapter.box ? "chapter-box" : undefined}>
-          <div className="section-head">
-            <h2>{chapter.title}</h2>
+  const blocks = [];
+  let i = 0;
+  while (i < items.length) {
+    const chapter = items[i];
+    if (chapter.row) {
+      const row = [];
+      const key = chapter.row;
+      while (items[i]?.row === key) {
+        row.push(items[i]);
+        i += 1;
+      }
+      blocks.push(
+        <section key={key}>
+          <div className="wrap companion-grid is-three">
+            {row.map((item) => (
+              <article key={item.title}>
+                <h2>{item.title}</h2>
+                <ChapterBody parts={item.parts} />
+              </article>
+            ))}
           </div>
-          <ChapterBody parts={chapter.parts} />
+        </section>
+      );
+      continue;
+    }
+    blocks.push(
+      <section key={chapter.title}>
+        <div className="wrap">
+          <div className={chapter.box ? "chapter-box" : undefined}>
+            <div className="section-head">
+              <h2>{chapter.title}</h2>
+            </div>
+            <ChapterBody parts={chapter.parts} />
+          </div>
         </div>
-      </div>
-    </section>
-  ));
+      </section>
+    );
+    i += 1;
+  }
+  return blocks;
 }
 
 function DayCopy({ text }) {
