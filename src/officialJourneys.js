@@ -2610,7 +2610,7 @@ export const journeys = [
       {
         "n": "Day 00",
         "t": "Delhi to Haldwani",
-        "d": "Leaving the city behind\nYour journey begins with an overnight Volvo transfer from Delhi to Haldwani. As the city gives way to the foothills, you will be heading towards the Kumaon region, where the landscape gradually changes into forested hills and mountain valleys.\nMeet the rest of the group and get ready for the days ahead.\nTravel: Overnight Volvo bus"
+        "d": "The journey begins in Delhi, where the group gathers at Kashmere Gate for an overnight Volvo departure towards Haldwani. Once everyone has arrived, meet your fellow travellers, settle into the bus and get ready for the days ahead.\nAs the city slowly fades behind, the road leads towards the foothills of Kumaon. The overnight drive offers time to rest before entering the mountains, where the landscape gradually changes from the busy plains to forested slopes, winding roads and quiet Himalayan settlements.\nBy morning, we reach Haldwani, the gateway to the Kumaon region. Here, our Driftmates team will receive the group, and after a short introduction and regrouping, we prepare to begin the mountain journey towards Chaukori.\nTravel: Delhi to Haldwani by overnight Volvo bus.\nMeeting Point: Kashmere Gate, Delhi.\nOvernight: On the bus."
       },
       {
         "n": "Day 01",
@@ -2645,7 +2645,7 @@ export const journeys = [
       {
         "n": "Day 07",
         "t": "Arrival in Delhi",
-        "d": "Arrive in Delhi after the overnight Volvo journey."
+        "d": "We arrive in Delhi in the morning, bringing our journey through the Kumaon Himalayas to an end. From the quiet mountain villages of Munsyari to the magnificent views of the Panchachuli peaks, the past few days have offered a glimpse into the landscapes, culture and everyday life of this beautiful Himalayan region.\nAs we say our goodbyes and go our separate ways, we carry back photographs, shared stories and memories made along the road. The mountains may be behind us for now, but the experiences stay with us long after the journey ends.\nUntil we meet again on another trail.\nDrop-off: Delhi, Kashmere Gate."
       },
     ]
   },
