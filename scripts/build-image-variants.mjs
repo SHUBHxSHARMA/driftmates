@@ -3,7 +3,14 @@ import path from "node:path";
 import sharp from "sharp";
 
 const root = path.resolve("public");
-const widths = [320, 480, 800, 1200, 1600];
+const widths = [320, 480, 800, 1200, 1600, 2400];
+const force = process.argv.includes("--force");
+
+function qualityFor(width) {
+  if (width >= 1600) return 84;
+  if (width >= 800) return 80;
+  return 74;
+}
 const ext = /\.(jpe?g|png|webp)$/i;
 
 function walk(dir, out = []) {
@@ -26,7 +33,7 @@ async function buildOne(file) {
   const rel = path.relative(root, file).replaceAll("\\", "/");
   const webpRel = rel.replace(ext, ".webp");
   const targets = widths.map((width) => path.join(root, "r", `w${width}`, webpRel));
-  if (!needsBuild(file, targets)) return false;
+  if (!force && !needsBuild(file, targets)) return false;
 
   const input = await sharp(file, { failOn: "none", pages: 1, limitInputPixels: 40_000_000 })
     .rotate()
@@ -39,7 +46,7 @@ async function buildOne(file) {
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     await sharp(input)
       .resize({ width: Math.min(width, sourceWidth), withoutEnlargement: true })
-      .webp({ quality: width <= 480 ? 58 : width <= 800 ? 62 : 52, effort: 5 })
+      .webp({ quality: qualityFor(width), effort: 4 })
       .toFile(dest);
   }));
   return true;

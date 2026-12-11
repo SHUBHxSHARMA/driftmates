@@ -876,7 +876,7 @@ export default function Journey() {
         jsonLd={jsonLd}
       />
       <header className="page-hero journey-hero">
-        <Photo src={journey.image} alt={`${journey.title} in ${journey.destination}`} sizes="100vw" max={1600} priority />
+        <Photo src={journey.image} alt={`${journey.title} in ${journey.destination}`} sizes="100vw" max={2400} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">

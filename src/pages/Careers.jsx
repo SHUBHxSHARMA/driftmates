@@ -27,7 +27,7 @@ export default function Careers() {
         }}
       />
       <header className="page-hero">
-        <Photo src="/about/riders.webp" alt="Driftmates riders together on a mountain road" sizes="100vw" max={1600} priority style={{ objectPosition: "center 62%" }} />
+        <Photo src="/about/riders.webp" alt="Driftmates riders together on a mountain road" sizes="100vw" max={2400} priority style={{ objectPosition: "center 62%" }} />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Careers</div>

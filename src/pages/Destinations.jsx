@@ -14,7 +14,7 @@ export default function Destinations() {
         image="/destinations/hero.webp"
       />
       <header className="page-hero">
-        <Photo src="/destinations/hero.webp" alt="Prayer flags above Leh and the mountains" sizes="100vw" max={1600} priority style={{ objectPosition: "center 46%" }} />
+        <Photo src="/destinations/hero.webp?v=2" alt="Prayer flags above Leh and the mountains" sizes="100vw" max={2400} priority style={{ objectPosition: "center 46%" }} />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">Destinations</div>

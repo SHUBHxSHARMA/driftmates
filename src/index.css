@@ -1814,7 +1814,7 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 28px;
-  align-items: center;
+  align-items: stretch;
   background: white;
   border: 1px solid var(--line);
   padding: 28px;
@@ -1828,8 +1828,19 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   line-height: 1.15;
   text-wrap: balance;
 }
-.day-photo { display: grid; gap: 10px; align-self: center; }
-.day-photo img { width: 100%; height: 320px; object-fit: cover; object-position: center; }
+.day-photo {
+  align-self: center;
+  height: 100%;
+  min-height: 360px;
+  max-height: 546px;
+  overflow: hidden;
+}
+.day-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
 .day-copy p { margin: 0 0 10px; color: var(--ink-soft); }
 .day-copy h4 {
   font-family: var(--serif);
@@ -2886,7 +2897,6 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   .day-block h3,
   .dest-body h3,
   .j-body h3 { font-size: 26px; }
-  .day-photo img { height: clamp(190px, 26vh, 260px); }
   .day-copy h4 { font-size: 18px; }
   .hold-grid h3,
   .step h3 { font-size: 22px; }
@@ -2929,7 +2939,6 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   .section-head,
   .home .section-head,
   .home .join-head { margin-bottom: 18px; }
-  .day-photo img,
   .season-photo { height: 190px; }
   .route-map { height: 240px; }
 }

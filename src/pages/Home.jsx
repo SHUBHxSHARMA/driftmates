@@ -49,7 +49,7 @@ export default function Home() {
           height={2400}
           style={{ objectPosition: "center 42%" }}
           sizes="100vw"
-          max={1600}
+          max={2400}
           priority
         />
         <div className="hero-shade" />

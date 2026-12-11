@@ -104,7 +104,7 @@ export default function About() {
       />
 
       <header className="page-hero">
-        <Photo src="/about/hero.webp" alt="A waterfall on a green Himalayan slope" sizes="100vw" max={1600} priority />
+        <Photo src="/about/hero.webp" alt="A waterfall on a green Himalayan slope" sizes="100vw" max={2400} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">How we work</div>
@@ -352,7 +352,7 @@ export default function About() {
       </section>
 
       <section className="night">
-        <Photo src={photos.leh} alt="Ladakh after the light drops" sizes="100vw" max={1600} />
+        <Photo src={photos.leh} alt="Ladakh after the light drops" sizes="100vw" max={2400} />
         <div className="night-shade" />
         <div className="wrap">
           <Reveal className="center">

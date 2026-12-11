@@ -7,7 +7,7 @@ export default function TripCard({ journey }) {
   return (
     <article className="trip-card">
       <Link to={`/journeys/${journey.slug}`} className="trip-photo">
-        <Photo src={journey.image} alt={`${journey.title} in ${journey.destination}`} sizes="(max-width: 720px) 100vw, 420px" max={800} />
+        <Photo src={journey.image} alt={`${journey.title} in ${journey.destination}`} sizes="(max-width: 980px) 100vw, 1200px" max={2400} />
         {priced && <span className="price-chip">From {inr(journey.price)}</span>}
       </Link>
       <div className="trip-body">

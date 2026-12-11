@@ -104,7 +104,7 @@ export default function Article() {
               src={deskPhoto}
               alt="The Panchachuli range from Munsyari"
               sizes="(max-width: 900px) 100vw, 1100px"
-              max={1600}
+              max={2400}
             />
           </div>
           <div className="guide-grid">

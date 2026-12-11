@@ -1,4 +1,14 @@
-const LOCAL_WIDTHS = [320, 480, 800, 1200, 1600];
+const LOCAL_WIDTHS = [320, 480, 800, 1200, 1600, 2400];
+
+const FOCUS = {
+  "/about/hero.webp": "center 58%",
+  "/plan/hero.webp": "center 62%",
+  "/journeys/adi-kailash/hero.webp": "center 48%",
+  "/journeys/bhutan/hero.webp": "center 38%",
+  "/journeys/bhutan-bike/hero.webp": "center 78%",
+  "/journeys/munsiyari-johar/hero.webp": "center 46%",
+  "/journeys/summer-spiti/hero.webp": "center 86%",
+};
 const PHOTO_WIDTHS = [480, 800, 1200, 1600];
 
 function photoFile(src) {
@@ -44,15 +54,17 @@ export default function Photo({
   draggable,
   style,
 }) {
+  const version = "?v=4";
   const local = localFile(src);
   const file = local ? "" : photoFile(src);
   const eager = priority ? "eager" : "lazy";
+  const focus = FOCUS[local] || FOCUS[String(src || "").split("?")[0]];
   const shared = {
     className,
     alt,
     width,
     height,
-    style,
+    style: focus && !style?.objectPosition ? { ...style, objectPosition: focus } : style,
     draggable,
     loading: eager,
     decoding: "async",
@@ -64,9 +76,9 @@ export default function Photo({
     const offered = widths.filter((item) => item <= max);
     const set = offered.length ? offered : [widths[0]];
     const srcSet = set
-      .map((item) => `${local ? localVariant(local, item) : sized(file, item)} ${item}w`)
+      .map((item) => `${local ? localVariant(local, item) : sized(file, item)}${version} ${item}w`)
       .join(", ");
-    const href = local ? localVariant(local, set[set.length - 1]) : sized(file, set[set.length - 1]);
+    const href = `${local ? localVariant(local, set[set.length - 1]) : sized(file, set[set.length - 1])}${version}`;
     return (
       <>
         {priority && (

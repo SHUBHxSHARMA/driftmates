@@ -99,7 +99,7 @@ export function servePhoto(file, requestedWidth, res) {
           const out = await sharp(body, { failOn: "none", pages: 1, limitInputPixels: 40_000_000 })
             .rotate()
             .resize({ width, withoutEnlargement: true, fit: "inside" })
-            .webp({ quality: 68, effort: 4 })
+            .webp({ quality: 82, effort: 4 })
             .toBuffer();
           res.statusCode = 200;
           res.setHeader("Content-Type", "image/webp");

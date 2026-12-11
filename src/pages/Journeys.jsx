@@ -38,7 +38,7 @@ export default function Journeys() {
           src={photos.og}
           alt="Driftmates on the road"
           sizes="100vw"
-          max={1600}
+          max={2400}
           priority
         />
         <div className="shade" />

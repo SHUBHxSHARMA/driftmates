@@ -73,7 +73,7 @@ export default function Inspiration() {
           src={inspirationHero}
           alt="The Panchachuli range in evening light"
           sizes="100vw"
-          max={1600}
+          max={2400}
           priority
           style={{ objectPosition: "center 42%" }}
         />
@@ -103,7 +103,12 @@ export default function Inspiration() {
             {collections.map((item) => (
               <Link className="collect-card" to={`/journeys/${item.journey}`} key={item.journey}>
                 <span className="collect-photo">
-                  <Photo src={item.image} alt={item.alt} sizes="(max-width: 720px) 100vw, 380px" max={800} />
+                  <Photo
+                    src={item.image}
+                    alt={item.alt}
+                    sizes={item.journey === "munsiyari-johar" ? "(max-width: 720px) 100vw, 1200px" : "(max-width: 720px) 100vw, 380px"}
+                    max={item.journey === "munsiyari-johar" ? 1600 : 800}
+                  />
                   <Stamp id={item.journey} />
                 </span>
                 <span className="collect-copy">
@@ -214,7 +219,7 @@ export default function Inspiration() {
             ‹
           </button>
           <figure>
-            <Photo src={gallery[open].src} alt={gallery[open].alt} sizes="100vw" max={1600} priority />
+            <Photo src={gallery[open].src} alt={gallery[open].alt} sizes="100vw" max={2400} priority />
             <figcaption>{gallery[open].alt}</figcaption>
           </figure>
           <button

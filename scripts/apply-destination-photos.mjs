@@ -62,7 +62,7 @@ async function encode(file, dest, width) {
   const info = await sharp(file, { failOn: "none" })
     .rotate()
     .resize({ width, withoutEnlargement: true, fit: "inside" })
-    .webp({ quality: 80, effort: 4 })
+    .webp({ quality: 86, effort: 4 })
     .toFile(dest);
   return info;
 }
@@ -102,7 +102,7 @@ for (const file of files) {
     if (rel.startsWith("africa/") && kind !== "hero") {
       const title = base.replace(/\.[^.]+$/, "");
       const dest = path.join(outRoot, "africa", `${norm(title).replaceAll(" ", "-")}.webp`);
-      await encode(file, dest, 1600);
+      await encode(file, dest, 2400);
       safariPhotos[title] = `/journeys/africa/${path.basename(dest)}`;
       continue;
     }
@@ -110,7 +110,7 @@ for (const file of files) {
     if (destinationHeroes[folder] && kind === "hero") {
       const slug = destinationHeroes[folder];
       const dest = path.join(outRoot, "states", `${slug}.webp`);
-      await encode(file, dest, 2000);
+      await encode(file, dest, 2400);
       destinationPhotos[slug] = `/journeys/states/${slug}.webp`;
       if (slugByFolder[folder.replace(/\/hero$/, "")] || slugByFolder[parts.slice(0, -2).join("/")]) {
         // hero is also a journey hero; fall through only when the parent is a journey folder
@@ -134,7 +134,7 @@ for (const file of files) {
 
     if (kind === "hero") {
       const dest = path.join(outRoot, slug, "hero.webp");
-      await encode(file, dest, 2000);
+      await encode(file, dest, 2400);
       pack.image = `/journeys/${slug}/hero.webp`;
       continue;
     }
@@ -147,10 +147,10 @@ for (const file of files) {
       }
       const dest = path.join(outRoot, slug, `day-${number.padStart(2, "0")}.webp`);
       if (pack.days[number] && !/\(\d+\)/.test(base)) {
-        await encode(file, dest, 1600);
+        await encode(file, dest, 2400);
         pack.days[number] = `/journeys/${slug}/day-${number.padStart(2, "0")}.webp`;
       } else if (!pack.days[number]) {
-        await encode(file, dest, 1600);
+        await encode(file, dest, 2400);
         pack.days[number] = `/journeys/${slug}/day-${number.padStart(2, "0")}.webp`;
       }
       const known = new Set((journey?.days || []).map((day) => dayNumber(day.n)));
@@ -162,7 +162,7 @@ for (const file of files) {
       const region = pickRegion(base, journey?.region || []);
       const destName = `${safe}.webp`;
       const dest = path.join(outRoot, slug, destName);
-      await encode(file, dest, 1600);
+      await encode(file, dest, 2400);
       const url = `/journeys/${slug}/${destName}`;
       if (region) pack.regions[region.t] = url;
       else {

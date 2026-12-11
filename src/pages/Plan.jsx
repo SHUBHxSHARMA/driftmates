@@ -27,7 +27,7 @@ export default function Plan() {
           src="/plan/hero.webp"
           alt="Driftmates riders and motorcycles on a high mountain road"
           sizes="100vw"
-          max={1600}
+          max={2400}
           priority
         />
         <div className="shade" />

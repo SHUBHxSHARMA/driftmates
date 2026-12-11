@@ -64,7 +64,7 @@ export default function Destination() {
         }}
       />
       <header className="page-hero journey-hero welcome-cover">
-        <Photo src={destination.image} alt={`${destination.name} with Driftmates`} sizes="100vw" max={1600} priority />
+        <Photo src={destination.image} alt={`${destination.name} with Driftmates`} sizes="100vw" max={2400} priority />
         <div className="shade" />
         <div className="wrap">
           <div className="crumbs">
