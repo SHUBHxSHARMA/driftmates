@@ -98,7 +98,7 @@ export const journeys = [
           "title": "June",
           "when": "Start of the Main Season",
           "tone": "open",
-          "d": "June is a good time to begin the expedition. Most major routes generally become accessible, and the valleys start turning green. Snow can still be seen around the higher passes, while daytime conditions become more comfortable for riding."
+          "d": "June is when the circuit properly opens up. Most major routes are running, Khardung La and Chang La are generally rideable, and the valleys start turning green. Snow and slush can still show up around the higher passes, while mornings and high stretches stay cold even when Leh feels warm by afternoon.\nEarly June is quieter, but by the second half traffic and crowds pick up fast. Meltwater begins crossing the roads toward Nubra and Turtuk, and the crossings get stronger as the day warms, so start early. Many riders land straight in Leh this month, so keep acclimatisation days in the plan."
         },
         {
           "title": "July to August",
@@ -110,7 +110,7 @@ export const journeys = [
           "title": "September",
           "when": "Autumn Begins",
           "tone": "open",
-          "d": "September is one of the most rewarding months for this journey. The skies are generally clearer, tourist crowds begin to reduce and the landscape takes on autumn colours.\nTemperatures drop, particularly at night and around high mountain passes, so warm riding gear is essential."
+          "d": "September is one of the best months for this ride. Skies are clearer, crowds thin out, and the water crossings along Shyok and Nubra drop as the meltwater slows. The roads are in their best shape of the season, and the valleys turn yellow and gold.\nNights get properly cold, especially around Pangong, Tso Moriri and the high passes. Fresh snow is possible on the higher passes by late September. Some camps and guesthouses start shutting down toward the end of the month, so book early and carry warm riding gear."
         }
       ]
     },
@@ -650,69 +650,20 @@ export const journeys = [
         }
       ]
     },
-    "chapters": [
-      {
-        "title": "The support team",
-        "after": "included",
-        "box": true,
-        "parts": [
-          { "h": "Local marshal" },
-          { "p": "Leads the riding group, manages the riding formation and assists with local road coordination." },
-          { "h": "Bhutanese guide" },
-          { "p": "Provides cultural and historical interpretation and supports the group with local information and destination visits. The guide will hold the required valid Bhutanese licence." },
-          { "h": "Driftmates trip leader" },
-          { "p": "Accompanies the group throughout the journey, coordinating daily schedules, group communication, accommodation, meals and overall trip operations." },
-          { "h": "Backup vehicle" },
-          { "p": "Travels with the group to carry luggage and essential supplies and provide assistance in case of a breakdown or rider requiring support. First-aid and emergency arrangements will be in place." },
-          { "p": "The final staffing and backup vehicle arrangement will be confirmed with the Bhutanese operating partner in accordance with applicable regulations and group size." }
-        ]
-      },
-      {
-        "title": "Why travel with Driftmates?",
-        "after": "included",
-        "row": "ride-notes",
-        "parts": [
-          { "p": "At Driftmates, we believe a motorcycle journey is about more than the distance covered. It is about understanding the places we ride through, meeting the people who call them home and allowing enough time to experience the landscape beyond the road." },
-          { "p": "For this journey, we work alongside a local Bhutanese team while a Driftmates trip leader accompanies the group throughout. From the riding schedule to the cultural visits and daily coordination, the aim is to make the expedition well-organised without taking away the freedom and character of travelling by motorcycle." }
-        ]
-      },
-      {
-        "title": "Riding experience and preparation",
-        "after": "included",
-        "row": "ride-notes",
-        "parts": [
-          { "p": "This expedition is best suited to riders who are comfortable handling a motorcycle on winding mountain roads and have previous experience with longer-distance rides." },
-          { "h": "Riders should be prepared for:" },
-          {
-            "list": [
-              "Long riding days with multiple mountain-road sections",
-              "Tight bends, climbs and descents",
-              "Changing weather and temperatures",
-              "Occasional rough or uneven road surfaces",
-              "Early starts on longer riding days"
-            ]
-          },
-          { "p": "Riding will be conducted at a controlled group pace. The local marshal and trip leader will brief riders on daily routes, regrouping points and road conditions." }
-        ]
-      },
-      {
-        "title": "Documents and entry requirements",
-        "after": "included",
-        "row": "ride-notes",
-        "parts": [
-          { "p": "Indian nationals do not require a visa for Bhutan but must obtain the required entry permit. A valid Indian passport or Voter ID card is accepted as a travel document for entry." },
-          { "h": "Riders should carry:" },
-          {
-            "list": [
-              "Valid original motorcycle driving licence",
-              "Valid identity document for Bhutan entry",
-              "Required photographs and entry documentation",
-              "Travel insurance covering motorcycle riding, where available"
-            ]
-          }
-        ]
-      }
-    ],
+    "planning": {
+      "heading": "Travel Information",
+      "items": [
+        {
+          "t": "Entry requirements and permits",
+          "d": "Entry requirements depend on the traveller's nationality.\nIndian nationals: Indian citizens require a Bhutan entry permit. A valid Indian passport or Voter ID card is required for adults. Entry permits can be arranged online or at the designated immigration point in Phuentsholing.\nInternational travellers: Most international travellers require an approved Bhutan e-visa before arrival. Bangladesh and Maldives nationals follow separate visa arrangements.\nThe necessary documents and entry requirements should be confirmed before departure."
+        },
+        {
+          "t": "Sustainable Development Fee (SDF)",
+          "d": "Bhutan charges a Sustainable Development Fee to support environmental conservation, cultural preservation and sustainable development.\nThe applicable fee depends on the traveller's nationality and age. It is calculated per person, per night and should be considered separately when planning the package cost."
+        }
+      ]
+    },
+    "chapters": [],
     "companions": [
       {
         "t": "Travelling Solo",
@@ -1148,48 +1099,7 @@ export const journeys = [
   }
 ],
     "route": "Haldwani → Pithoragarh → Dharchula → Gunji → Adi Kailash → Om Parvat → Darma Valley → Pithoragarh → Haldwani",
-    "chapters": [
-      {
-        "title": "Motorcycle and Expedition Support",
-        "after": "included",
-        "box": true,
-        "parts": [
-          { "h": "Motorcycle allocation" },
-          { "p": "A motorcycle is allocated to each rider as per the selected package and availability. The motorcycle model, engine capacity, rental conditions and allocation policy must be confirmed in writing before booking." },
-          { "h": "Certified group leader" },
-          { "p": "A certified group leader accompanies the expedition, coordinates the group's movement and manages daily briefings, route communication and on-ground arrangements." },
-          { "h": "Dedicated mechanic" },
-          { "p": "A dedicated mechanic travels with the group to assist with motorcycle-related issues. Repair options and spare-part availability may be limited in remote locations." },
-          { "h": "Backup support vehicle" },
-          { "p": "A support vehicle accompanies the expedition for luggage and emergency assistance, subject to road access." },
-          { "h": "Riding Gear and Personal Preparation" },
-          { "p": "We strongly recommend bringing your own properly fitted riding gear. Familiar equipment is more comfortable over several consecutive days and helps ensure that the protective gear fits correctly." }
-        ]
-      },
-      {
-        "title": "Information for International Travellers",
-        "after": "included",
-        "box": true,
-        "parts": [
-          { "p": "We welcome enquiries from international travellers interested in joining this expedition. However, access to restricted border areas is subject to nationality-specific rules and government approval." },
-          { "p": "Foreign nationals may require a Protected Area Permit and may be subject to additional eligibility restrictions. The ordinary Inner Line Permit applicable to certain Indian domestic travellers should not be assumed to be sufficient for foreign visitors." },
-          { "p": "In particular, access to the Om Parvat and Vyas Valley section must be checked for each traveller's nationality before accepting a booking. Some nationalities may not be eligible for entry." },
-          { "h": "Documents to prepare" },
-          {
-            "list": [
-              "Valid passport.",
-              "Valid Indian visa or other applicable entry authorisation.",
-              "Nationality and personal details for permit assessment.",
-              "Valid motorcycle driving licence, where applicable.",
-              "Any additional documents requested by the competent authorities."
-            ]
-          },
-          { "p": "International riders bringing their own motorcycles into India must independently verify temporary import requirements, vehicle registration, insurance and permission to ride in India." },
-          { "p": "Driftmates can provide initial guidance and coordinate the information required for permit assessment. Government approval and entry cannot be guaranteed." },
-          { "p": "We recommend that international travellers check eligibility before purchasing non-refundable flights or making other travel commitments." }
-        ]
-      }
-    ],
+    "chapters": [],
     "bestTime": {
       "intro": "The expedition is planned around two broad travel windows.",
       "key": "April to June and September to November are the planned windows. July and August are not planned departure months. All departures are subject to weather, road conditions, official permissions and local administration. The travel windows are planning periods, not a guarantee that every destination will be accessible on every date.",
@@ -1368,7 +1278,7 @@ export const journeys = [
       {
         "n": "Day 00",
         "t": "Delhi to Haldwani",
-        "d": "Overnight journey to the Kumaon foothills\nThe journey begins in Delhi, where we board an overnight Volvo bus towards Haldwani. This transfer takes us to the starting point of our mountain expedition.\nWe arrive in Haldwani the following morning, meet the group and prepare to begin the journey into Kumaon.\nOvernight: Volvo bus"
+        "d": "The night the journey begins\nThis is it. The bags are packed, the bus is waiting, and the mountains are a night's ride away. We board the overnight Volvo in Delhi and head for Haldwani, the starting point of the expedition.\nYou leave the city lights behind, and somewhere in the dark the plains start to fall away. By the time you wake up, the air is cooler and the hills are right there. That's when it hits you that you're actually doing this.\nGet some sleep. The days ahead are long and worth every hour of it. Keep a light jacket, a power bank, water and a few snacks in your day bag, since the bus runs cold and the stops are short.\nWe reach Haldwani in the morning. Meet the group, freshen up, sort your luggage, and get ready. The road into Kumaon starts from here.\nOvernight: Volvo bus"
       },
       {
         "n": "Day 01",
@@ -1590,7 +1500,7 @@ export const journeys = [
           "title": "June",
           "when": "Start of the Main Season",
           "tone": "open",
-          "d": "June is a good time to begin the expedition. Most major routes generally become accessible, and the valleys start turning green. Snow can still be seen around the higher passes, while daytime conditions become more comfortable for riding."
+          "d": "June is when the circuit properly opens up. Most major routes are running, Khardung La and Chang La are generally rideable, and the valleys start turning green. Snow and slush can still show up around the higher passes, while mornings and high stretches stay cold even when Leh feels warm by afternoon.\nEarly June is quieter, but by the second half traffic and crowds pick up fast. Meltwater begins crossing the roads toward Nubra and Turtuk, and the crossings get stronger as the day warms, so start early. Many riders land straight in Leh this month, so keep acclimatisation days in the plan."
         },
         {
           "title": "July to August",
@@ -1602,7 +1512,7 @@ export const journeys = [
           "title": "September",
           "when": "Autumn Begins",
           "tone": "open",
-          "d": "September is one of the most rewarding months for this journey. The skies are generally clearer, tourist crowds begin to reduce and the landscape takes on autumn colours.\nTemperatures drop, particularly at night and around high mountain passes, so warm riding gear is essential."
+          "d": "September is one of the best months for this ride. Skies are clearer, crowds thin out, and the water crossings along Shyok and Nubra drop as the meltwater slows. The roads are in their best shape of the season, and the valleys turn yellow and gold.\nNights get properly cold, especially around Pangong, Tso Moriri and the high passes. Fresh snow is possible on the higher passes by late September. Some camps and guesthouses start shutting down toward the end of the month, so book early and carry warm riding gear."
         }
       ]
     },
@@ -2003,7 +1913,7 @@ export const journeys = [
       {
         "t": "Darma Valley",
         "img": "https://driftmates.com/photos/uploads/2026/09/c52fcc8f-35ed-411f-80de-f597473f7af2-scaled.jpg",
-        "d": "Darma Valley is situated in the Pithoragarh district of Uttarakhand, in the eastern Kumaon Himalaya. The valley follows the Nyola River and is surrounded by rugged mountain terrain, traditional villages and views towards the Panchachuli range.\nThe region is associated with the Rung communities, whose history, customs and way of life are part of Kumaon's cultural heritage. Its settlements and seasonal patterns reflect the realities of living in a remote mountain environment.\nFor travellers, Darma Valley offers an opportunity to explore a quieter part of Uttarakhand, away from the more established tourist destinations."
+        "d": "Darma Valley is situated in the Pithoragarh district of Uttarakhand, in the eastern Kumaon Himalaya. The valley follows the Nyola River and is surrounded by rugged mountain terrain, traditional villages and views towards the Panchachuli range."
       },
       {
         "t": "Panchachuli Range",
@@ -2021,6 +1931,7 @@ export const journeys = [
   },
       {
     "slug": "annapurna-base-camp",
+    "coverPanels": true,
     "source": "annapurna-base-camp-trek-package",
     "title": "Annapurna Base Camp Trek",
     "destination": "Nepal",
@@ -2198,7 +2109,7 @@ export const journeys = [
     ],
     "bestTime": {
       "heading": "Best time to visit",
-      "intro": "The Annapurna Base Camp Trek is best experienced during spring and autumn, when the weather generally favours mountain walking and the surrounding peaks are more likely to remain visible. Both seasons offer a different experience, from flowering forests in spring to clear mountain panoramas in autumn. For this journey, we recommend March–April and October–early November. Spring is ideal if you'd like to experience the rhododendron forests and warmer daytime conditions. Autumn is particularly suited to those looking for clearer mountain views and generally more settled trekking weather. Both seasons offer a rewarding way to experience the Annapurna region, although mountain weather can never be guaranteed.",
+      "intro": "",
       "months": [
         {
           "m": "Jan",
@@ -2276,63 +2187,7 @@ export const journeys = [
         }
       ]
     },
-    "chapters": [
-      {
-        "title": "Important information",
-        "after": "included",
-        "box": true,
-        "parts": [
-          {
-            "h": "Altitude and acclimatisation"
-          },
-          {
-            "p": "The trek reaches 4,130 metres at Annapurna Base Camp. Participants should maintain a steady pace, stay hydrated and follow the trek leader's instructions."
-          },
-          {
-            "h": "Trail conditions"
-          },
-          {
-            "p": "Expect stone staircases, forest trails, suspension bridges, uneven terrain and sustained ascents and descents."
-          },
-          {
-            "h": "Weather"
-          },
-          {
-            "p": "Mountain weather can change quickly. The itinerary may be adjusted depending on trail conditions and local circumstances."
-          },
-          {
-            "h": "Accommodation"
-          },
-          {
-            "p": "Accommodation during the trek is in local teahouses. Facilities are basic and may vary between settlements. Twin-sharing arrangements and attached bathrooms are subject to availability."
-          },
-          {
-            "h": "Hot springs"
-          },
-          {
-            "p": "The natural hot springs at Jhinu Danda are approximately a 20-minute walk from the stay. Entry fees, if applicable, are not included unless specified."
-          },
-          {
-            "h": "Identification"
-          },
-          {
-            "p": "Participants must carry valid identification documents required for trekking permits and local registrations."
-          },
-          {
-            "h": "Buffer days"
-          },
-          {
-            "p": "We recommend keeping 1–2 additional buffer days in your overall travel plan for unexpected delays or changes in mountain conditions."
-          },
-          {
-            "h": "Itinerary flexibility"
-          },
-          {
-            "p": "The itinerary is planned according to normal trail and road conditions. The trek leader may make necessary adjustments in the interest of participant safety."
-          }
-        ]
-      }
-    ],
+    "chapters": [],
     "days": [
       {
         "n": "Day 01",
@@ -4014,6 +3869,7 @@ export const journeys = [
 ,
     {
     "slug": "sandakphu-phalut",
+    "coverPanels": true,
     "source": "sandakphu-phalut-trek",
     "title": "Sandakphu–Phalut Trek",
     "destination": "West Bengal",
@@ -4041,13 +3897,26 @@ export const journeys = [
       "A different route back through Gurdum and Timburey."
     ],
     "included": [
-      "Mountain tea-house and homestay accommodation on the trek.",
-      "Trek coordination with the Driftmates team."
+      "Stay in tea houses and trekkers' huts throughout the trek, on twin/triple/quad sharing (as per itinerary).",
+      "All meals on the trek, veg and egg. Starts with dinner on Day 1, ends with breakfast on the last day.",
+      "Experienced trek leader and local guides, with enough support staff for the group size.",
+      "Porters or mules for the central luggage.",
+      "Basic first aid kit, oxygen cylinder, oximeter and BP monitor with the leader.",
+      "Emergency support and evacuation coordination on the ground.",
+      "Forest permits and entry fees (Indian rates).",
+      "Transport from the pickup point to the start and back.",
+      "Trek completion certificate."
     ],
     "notIncluded": [
-      "Trains or flights to New Jalpaiguri, and onward travel.",
-      "Personal snacks, drinks and meals beyond the tea-house plan.",
-      "Personal gear, insurance and evacuation."
+      "Travel to and from the pickup point (flights, trains, buses).",
+      "Personal backpack offloading, if you choose to hire a porter for your own bag.",
+      "Meals outside the itinerary, and snacks, packed extras or bottled water.",
+      "Hot showers, charging points, Wi-Fi and similar extras at tea houses.",
+      "Sleeping bag and liner rental, trekking poles and personal gear.",
+      "Difference in permit fees for foreign nationals.",
+      "Travel and medical insurance (take your own).",
+      "Costs from landslides, weather delays, road closures or evacuation beyond the trek.",
+      "Anything not listed under Included."
     ],
     "payment": [],
     "cancellation": [],
@@ -4141,7 +4010,7 @@ export const journeys = [
     ],
     "bestTime": {
       "heading": "Best time to visit Sandakphu–Phalut",
-      "intro": "The Sandakphu–Phalut trail changes its character with every season. In spring, the forests come alive with blooming rhododendrons, while autumn brings clearer skies and some of the best opportunities to see the Himalayan peaks. Winter offers a different experience altogether, with cold mountain mornings and the possibility of snow along the higher ridge. March and April are ideal for those who want to experience the rhododendron forests in bloom, while October and November are generally the better choices for mountain visibility. If the Himalayan panorama is your main reason for undertaking this trek, we recommend planning around October or early November.",
+      "intro": "",
       "months": [
         {
           "m": "Jan",
@@ -4225,125 +4094,7 @@ export const journeys = [
         }
       ]
     },
-    "chapters": [
-      {
-        "title": "Highlights of the journey",
-        "after": "days",
-        "parts": [
-          {
-            "list": [
-              "The Himalayan panorama from Sandakphu: see Everest, Kanchenjunga, Lhotse and Makalu from the same ridge on a clear day.",
-              "The Sleeping Buddha: recognise the distinctive outline of the Kanchenjunga range as it stretches across the horizon.",
-              "The Singalila forests: walk through sections of oak, bamboo and rhododendron forest, with the landscape changing as you gain altitude.",
-              "Samanden and Gorkhey: spend time in small mountain villages surrounded by terraced fields, wooden homes and streams.",
-              "The Phalut ridge: explore the quieter, open high-altitude landscape beyond Sandakphu.",
-              "The India–Nepal border trail: walk through a region where the trail and local life connect the two sides of the Singalila range.",
-              "A different route back: descend through Gurdum and Timburey, experiencing the forested slopes from another direction."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Trek difficulty",
-        "after": "days",
-        "box": true,
-        "parts": [
-          {
-            "p": "The Sandakphu–Phalut trek is generally graded moderate. It does not involve technical climbing, glacier travel or specialised mountaineering skills, but it does require a reasonable level of fitness and the ability to walk for several consecutive days."
-          },
-          {
-            "p": "The main challenge is the distance covered each day. The second and third days involve long walks, with a significant climb between Samanden and Phalut. The sixth day is also demanding because of the ascent to Sandakphu followed by a long descent to Timburey."
-          },
-          {
-            "p": "The trail includes forest paths, uneven ground, gradual climbs, steep sections and exposed mountain slopes. Weather can change quickly at higher elevations, and cold winds can make walking more demanding."
-          },
-          {
-            "h": "Is it suitable for beginners?"
-          },
-          {
-            "p": "Yes, beginners with good fitness and some preparation can attempt this trek. You should be comfortable walking for several hours, managing consecutive trekking days and carrying a daypack. Regular walking, stair climbing and endurance training before the trek will make the experience more manageable."
-          }
-        ]
-      },
-      {
-        "title": "Accommodation",
-        "after": "days",
-        "box": true,
-        "parts": [
-          {
-            "p": "Accommodation along the Sandakphu–Phalut route is in local mountain tea houses and homestays. These are simple stays in remote settlements, not conventional hotels."
-          },
-          {
-            "p": "Rooms and facilities vary from village to village. You should expect basic bedding, shared facilities in some locations and limited electricity, particularly around the higher settlements of Phalut, Thokum and Aal."
-          },
-          {
-            "p": "The experience is part of travelling through this region. Staying in small mountain settlements gives you a closer look at local life, but comfort and facilities should be kept in perspective."
-          }
-        ]
-      },
-      {
-        "title": "Food on the trail",
-        "after": "days",
-        "box": true,
-        "parts": [
-          {
-            "p": "Food options along the route are generally simple and filling. Local tea houses and homestays serve meals suited to the needs of trekkers, with options varying by settlement and availability."
-          },
-          {
-            "p": "Rice, dal, vegetables, noodles, eggs, soups and other basic preparations are commonly available in the region. Food variety may be more limited at higher and more remote stops."
-          },
-          {
-            "p": "Carry a few personal snacks for the longer walking sections. If you have dietary restrictions or specific food requirements, inform the team before the trek so arrangements can be discussed in advance."
-          }
-        ]
-      },
-      {
-        "title": "How to reach",
-        "after": "days",
-        "box": true,
-        "parts": [
-          {
-            "h": "By train"
-          },
-          {
-            "p": "New Jalpaiguri (NJP) is the most convenient railway station for reaching the trek's starting point at Sepi. It is well connected to major Indian cities, including Kolkata and Delhi. From NJP, Sepi is approximately 130 km away and takes around seven hours by road, depending on traffic and road conditions."
-          },
-          {
-            "h": "By air"
-          },
-          {
-            "p": "Bagdogra Airport is the nearest major airport. It is approximately 75–90 km from NJP, depending on the route, and is connected to several major Indian cities. From the airport, you can travel by road to NJP or arrange a direct transfer towards Sepi."
-          },
-          {
-            "h": "By road"
-          },
-          {
-            "p": "NJP and Siliguri are connected to Darjeeling and the surrounding hill towns by road. The drive to Sepi passes through the hills and can take around seven hours. We recommend reaching NJP early on Day 1 so there is enough time for the road journey to Sepi."
-          }
-        ]
-      },
-      {
-        "title": "What to prepare for",
-        "after": "days",
-        "box": true,
-        "parts": [
-          {
-            "p": "A little preparation makes a considerable difference on a trek with several consecutive walking days."
-          },
-          {
-            "list": [
-              "Walking fitness: build your endurance with regular walks, stair climbing and longer weekend walks before departure.",
-              "Footwear: use well-broken-in trekking shoes with good grip. Avoid starting the trek in brand-new footwear.",
-              "Layering: carry warm base layers, a fleece or insulated layer, and a windproof and waterproof outer jacket.",
-              "Rain protection: weather can change quickly, so carry a rain jacket and a waterproof cover for your backpack.",
-              "Daypack: keep water, snacks, medicines, an extra layer and personal essentials accessible while walking.",
-              "Sun protection: sunglasses, sunscreen and a cap are useful, especially on exposed sections of the ridge.",
-              "Personal medication: carry any regular medication you need, along with a small personal first-aid kit."
-            ]
-          }
-        ]
-      }
-    ],
+    "chapters": [],
     "days": [
       {
         "n": "Day 01",

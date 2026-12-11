@@ -14,7 +14,7 @@ const shortJourney = {
   "annapurna-base-camp": "Annapurna Base Camp",
   "sandakphu-phalut": "Sandakphu–Phalut",
   "munsiyari-johar": "Munsyari",
-  "winter-spiti": "Winter Spiti 2027",
+  "winter-spiti": "Winter Spiti",
   "summer-spiti": "Spiti Valley Bike",
 };
 

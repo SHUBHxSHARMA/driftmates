@@ -646,7 +646,7 @@ function BestTime({ visit }) {
         <div className="section-head center">
           <p className="kicker">The year</p>
           <h2>{visit.heading || "Best time to visit"}</h2>
-          <p className="visit-intro">{visit.intro}</p>
+          {visit.intro && <p className="visit-intro">{visit.intro}</p>}
         </div>
         <div className="visit-months">
           <div className="month-row">
