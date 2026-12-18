@@ -50,6 +50,7 @@ export const articles = [
     kind: "journey",
     kicker: "Munsyari",
     title: "Why Munsyari is the Kumaon week we keep returning to",
+    seoTitle: "Why Munsyari Is Worth a Kumaon Week | Driftmates",
     excerpt:
       "The Panchachuli stays in front of you for days, and the road up from the plains is slow enough to feel the climb.",
     date: "2026-10-18",
@@ -61,7 +62,7 @@ export const articles = [
       "Munsyari works because it does not ask you to collect sights. You leave Delhi on an overnight Volvo, meet the group in Haldwani, and the Tempo Traveller climbs toward Chaukori before the week has properly started. Birthi Falls is on the way. None of that is the point. It is how the road teaches you to stop rushing.",
       "The point is Munsyari, and the way the Panchachuli sits over the town. On a clear morning the massif is close enough to feel impolite. On a cloudy one you wait, and the waiting is part of the trip. Three of the five hotel nights are here, with a full day for the walk to Khuliya Top, because a shorter cut turns it back into a checklist.",
       "What makes the week good is the mix of a real road journey and a valley that still has a village rhythm. You are not hopping viewpoints between breakfast and a flight. The group stays small, the nights are in the hills, and the last look at the range is usually better than the first.",
-      "It is also the most forgiving of the three 2027 journeys. Munsyari can be walked in more than one season. The light, the snow line, and the clarity of the peaks change. The shape of the week does not.",
+      "It is also the most forgiving of the three 2027 journeys. Munsyari can be walked in more than one season. The light, the snow line, and the clarity of the peaks change. The shape of the week does not. Maps often spell the town Munsiyari.",
     ],
   },
   {
@@ -88,6 +89,7 @@ export const articles = [
     kind: "journey",
     kicker: "Darma Valley",
     title: "Darma Valley is the road that still feels unfound",
+    seoTitle: "Darma Valley is the unfound road | Driftmates",
     excerpt:
       "Temples, border towns, and the Panchachuli from the valley most travellers never turn into.",
     date: "2026-08-14",
@@ -115,7 +117,7 @@ export const articles = [
     alt: "Prayer flags above the Panchachuli range at Munsyari",
     journey: "munsiyari-johar",
     paragraphs: [
-      "Munsyari is one of the few weeks we run where the season changes the picture more than it changes the plan. The road from Delhi, the nights in Kumaon, and the time in the Johar Valley stay. The Panchachuli does not.",
+      "Munsyari is one of the few weeks we run where the season changes the picture more than it changes the plan. You will also see the town written as Munsiyari. The road from Delhi, the nights in Kumaon, and the time in the Johar Valley stay. The Panchachuli does not.",
       "After the monsoon, into October, the air is at its clearest and the range looks close. Winter brings a harder cold and, when the weather allows, snow on the approaches. Spring is softer, greener, and less certain about the peaks. Summer is there, but it is not the week we would choose if the dates are flexible.",
       "Tell the desk which feeling you want. We will not sell every month as the same journey.",
     ],

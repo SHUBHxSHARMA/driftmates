@@ -11,6 +11,22 @@ import { destinations, getJourney, journeys } from "../data";
 import { routeFor } from "../routeStops";
 import { breadcrumb, journeyDescription, organization } from "../seo";
 
+const seoDescriptions = {
+  "munsiyari-johar": "Six days in Kumaon toward Munsyari and the Panchachuli, starting in Delhi. The Gori Ganga valley, Khuliya Top, and the town also written Munsiyari.",
+  "darma-panchachuli": "Darma Valley, in eastern Kumaon, where the road in matters as much as the destination. Six days and five nights from Delhi. From ₹25,999.",
+  "adi-kailash": "A motorcycle expedition from Haldwani through Kumaon to Adi Kailash, Om Parvat, and Darma Valley. Nine days and eight nights. From ₹31,999.",
+  "adi-kailash-car": "A road expedition into the eastern Kumaon Himalaya for Adi Kailash, Om Parvat, and Darma Valley. Seven days from Delhi. From ₹37,999.",
+  "winter-spiti": "Winter in Kinnaur and Spiti, when the valley takes on a different character. Eight days and seven nights from Kashmere Gate, Delhi. From ₹25,999.",
+  "summer-spiti": "A bike expedition through Kinnaur and Spiti: forested valleys, monasteries, and high villages. Nine days from Delhi. From ₹27,999.",
+  "leh-ladakh-umling-la": "Ladakh beyond Leh, on the mountain roads toward Umling La. Eight days, Leh to Leh, from the airport. From ₹34,999.",
+  "turtuk-bike": "A Ladakh motorcycle route north through Nubra Valley to Turtuk. Seven days, Leh to Leh. From ₹29,999.",
+  "bhutan": "Bhutan by road from Bagdogra: dzongs, valleys, and days with room to breathe. Eight days and seven nights. From ₹42,999.",
+  "bhutan-bike": "A motorcycle expedition through Bhutan from Bagdogra, among dzongs and mountain valleys. Eight days. From ₹39,999.",
+  "tawang": "A road journey from Guwahati up to Tawang, then down to the grasslands of Kaziranga. Ten days and nine nights. From ₹32,999.",
+  "annapurna-base-camp": "Ten days from Pokhara to Annapurna Base Camp at 4,130 m, through Gurung villages and the Modi Khola valley. From ₹49,999.",
+  "sandakphu-phalut": "Seven days on the Singalila Ridge, about 68 km, from NJP over Phalut and Sandakphu at 3,660 m. From ₹22,999.",
+};
+
 function Lines({ text }) {
   const lines = text.split("\n").map((line) => line.trim()).filter(Boolean);
   return (
@@ -778,7 +794,7 @@ export default function Journey() {
   const { slug } = useParams();
   const journey = getJourney(slug);
   const [open, setOpen] = useState(-1);
-  const description = journey ? journeyDescription(journey) : "";
+  const description = journey ? seoDescriptions[journey.slug] || journeyDescription(journey) : "";
   const jsonLd = useMemo(() => {
     if (!journey) return null;
     const path = `/journeys/${journey.slug}`;
@@ -844,6 +860,14 @@ export default function Journey() {
     );
   }
 
+  const seoTitles = {
+    "adi-kailash": "Adi Kailash & Om Parvat Bike Expedition | Driftmates",
+    "adi-kailash-car": "Adi Kailash & Om Parvat by Car, Darma Valley | Driftmates",
+    "leh-ladakh-umling-la": "Leh Ladakh Umling La Bike Expedition | Driftmates",
+    "munsiyari-johar": "Munsyari Panchachuli Experience | Driftmates",
+  };
+  const withRegion = `${journey.title} | ${journey.destination} | Driftmates`;
+  const seoTitle = seoTitles[journey.slug] || (withRegion.length > 60 ? `${journey.title} | Driftmates` : withRegion);
   const photos = [journey.image, ...(journey.gallery || [])].filter(Boolean);
   const more = journeys.filter((j) => j.place === journey.place && j.slug !== journey.slug);
   const closingSection = journey.closing ? (
@@ -915,7 +939,7 @@ export default function Journey() {
   return (
     <>
       <Seo
-        title={`${journey.title} | ${journey.destination} | Driftmates`}
+        title={seoTitle}
         description={description}
         path={`/journeys/${journey.slug}`}
         image={journey.image}

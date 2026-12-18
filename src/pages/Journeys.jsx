@@ -8,8 +8,8 @@ export default function Journeys() {
   return (
     <>
       <Seo
-        title="Himalayan trips | Ladakh, Spiti, Kumaon, Bhutan, Annapurna | Driftmates"
-        description="Driftmates departures. Ladakh, Winter Spiti Expedition 2027, Spiti Valley Bike Expedition, Munsyari, Darma Valley, Adi Kailash by bike, Adi Kailash & Om Parvat, Bhutan, and Annapurna Base Camp."
+        title="Himalayan trips | Driftmates"
+        description="The routes Driftmates runs, with the published price and the day-by-day plan: Ladakh, Spiti, Munsyari, Darma Valley, Adi Kailash, Bhutan, and Annapurna."
         path="/journeys"
         image={photos.og}
         jsonLd={{

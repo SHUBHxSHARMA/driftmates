@@ -26,7 +26,7 @@ export default function Article() {
   return (
     <>
       <Seo
-        title={`${article.title} | Driftmates`}
+        title={article.seoTitle || `${article.title} | Driftmates`}
         description={article.excerpt}
         path={`/inspiration/${article.slug}`}
         image={article.image}

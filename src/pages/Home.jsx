@@ -34,7 +34,7 @@ export default function Home() {
   return (
     <div className="home">
       <Seo
-        title="Driftmates Adventure | Ladakh, Spiti, Kumaon, Bhutan and Annapurna"
+        title="Driftmates Adventure | Himalayan Bike Expeditions & Treks"
         description="Motorcycle, backpacking, and trek departures in Ladakh, Spiti, Kumaon, Bhutan, and Annapurna. Driftmates, Haldwani."
         path="/"
         image="/home/hero.webp"

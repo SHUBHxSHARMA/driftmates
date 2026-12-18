@@ -31,6 +31,7 @@ export default function Seo({ title, description, path = "/", image, jsonLd }) {
     document.title = title;
     upsertMeta("name", "description", desc);
     upsertMeta("property", "og:title", title);
+    upsertMeta("property", "og:site_name", "Driftmates");
     upsertMeta("property", "og:description", desc);
     upsertMeta("property", "og:url", url);
     upsertMeta("property", "og:type", "website");
@@ -63,6 +64,7 @@ export default function Seo({ title, description, path = "/", image, jsonLd }) {
       <meta name="description" content={desc} />
       <link rel="canonical" href={url} />
       <meta property="og:title" content={title} />
+      <meta property="og:site_name" content="Driftmates" />
       <meta property="og:description" content={desc} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content="website" />

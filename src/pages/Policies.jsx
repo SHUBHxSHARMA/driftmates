@@ -32,7 +32,7 @@ export default function Policies() {
   return (
     <>
       <Seo
-        title="Policies | Driftmates Adventure"
+        title="Policies | Driftmates"
         description="Terms, privacy, payment, and cancellation policies for Driftmates journeys."
         path="/policies"
         jsonLd={{

@@ -11,8 +11,8 @@ export default function Careers() {
   return (
     <>
       <Seo
-        title="Careers | Driftmates Adventure"
-        description="Apply to Driftmates. Graphic Designer, listed for Noida and Delhi."
+        title="Careers | Driftmates"
+        description="One open role with Driftmates, the small desk in Haldwani. Graphic designer, listed for Noida and Delhi."
         path="/careers"
         image="/about/riders.webp"
         jsonLd={{

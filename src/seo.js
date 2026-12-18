@@ -23,7 +23,8 @@ export function absolute(path = "/") {
 export const organization = {
   "@type": "TravelAgency",
   "@id": `${siteUrl}/#organization`,
-  name: "Driftmates Adventure",
+  name: "Driftmates",
+  alternateName: "Driftmates Adventure",
   url: siteUrl,
   telephone: "+918273722456",
   email: "info@driftmates.com",

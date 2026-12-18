@@ -121,7 +121,7 @@ const destinationList = [
     ideal: "7–8 days",
     image: photos.munsiyari,
     portrait: photos.munsiyari,
-    seoTitle: "Uttarakhand trips | Munsyari, Darma Valley, Adi Kailash",
+    seoTitle: "Uttarakhand trips",
     seoDescription:
       "Kumaon departures from Haldwani and Kathgodam. Munsyari, Darma Valley, Adi Kailash by bike, and Adi Kailash & Om Parvat.",
     blurb:
@@ -139,9 +139,9 @@ const destinationList = [
     ideal: "8 days on the winter expedition",
     image: photos.himachal,
     portrait: photos.bir,
-    seoTitle: "Himachal trips | Winter Spiti and Spiti Valley Bike",
+    seoTitle: "Himachal trips",
     seoDescription:
-      "Winter Spiti Expedition 2027 and Spiti Valley Bike Expedition.",
+      "Two Spiti expeditions with Driftmates: Winter Spiti Expedition 2027, and the Spiti Valley Bike Expedition through Kinnaur.",
     blurb:
       "Two Spiti expeditions: Winter Spiti Expedition 2027, and Spiti Valley Bike Expedition.",
     highlights: [
@@ -175,7 +175,7 @@ const destinationList = [
     ideal: "8 days",
     image: photos.bhutan,
     portrait: photos.chelela,
-    seoTitle: "Bhutan tour from Bagdogra | Paro, Thimphu, Punakha",
+    seoTitle: "Bhutan tour from Bagdogra",
     seoDescription:
       "An 8-day Bhutan tour from Bagdogra. Phuentsholing, Thimphu, Dochula, Phobjikha, Punakha, Paro, and the Tiger’s Nest.",
     blurb:
@@ -229,7 +229,7 @@ const destinationList = [
     ideal: "3–8 days",
     image: photos.kenya,
     portrait: photos.kilimanjaro,
-    seoTitle: "Africa safaris | Masai Mara, Serengeti, Ngorongoro, Kilimanjaro",
+    seoTitle: "Africa safaris",
     seoDescription:
       "Driftmates safaris in Kenya and Tanzania: Masai Mara, Amboseli, Serengeti, Ngorongoro, and Kilimanjaro climbs from Moshi.",
     blurb:

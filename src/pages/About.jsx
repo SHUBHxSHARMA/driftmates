@@ -79,7 +79,7 @@ export default function About() {
   return (
     <>
       <Seo
-        title="How we work | Driftmates Adventure"
+        title="How we work | Driftmates"
         description="How Driftmates plans a journey: small groups, local guides, a desk in Haldwani, and routes that have already been walked."
         path="/about"
         image="/about/riders.webp"
@@ -248,13 +248,13 @@ export default function About() {
             </p>
             <div className="face-row" aria-hidden="true">
               {[
-                [1, [0.5, 0.48, 1.12]],
-                [4, [0.5, 0.58, 1.22]],
-                [3, [0.5, 0.48, 1.12]],
-                [5, [0.5, 0.5, 1.08]],
-                [7, [0.5, 0.28, 1.85]],
-                [6, [0.48, 0.4, 1.32]],
-              ].map(([n, focus]) => <Face key={n} n={n} label="" focus={focus} />)}
+                [1, [0.5, 0.48, 1.12], "Guide in a camouflage hat and sunglasses on a snowy trail"],
+                [4, [0.5, 0.58, 1.22], "Woman with long dark hair in front of snowy mountains"],
+                [3, [0.5, 0.48, 1.12], "Guide in a hat and sunglasses on a high mountain trail"],
+                [5, [0.5, 0.5, 1.08], "Divya from the Driftmates desk"],
+                [7, [0.5, 0.28, 1.85], "Man in a grey hoodie in a high mountain valley"],
+                [6, [0.48, 0.4, 1.32], "Woman in a green top among pine trees"],
+              ].map(([n, focus, label]) => <Face key={n} n={n} label={label} focus={focus} />)}
             </div>
           </Reveal>
           <div className="know-grid">

@@ -8,8 +8,8 @@ export default function Destinations() {
   return (
     <>
       <Seo
-        title="Destinations | Uttarakhand, Himachal, Ladakh, Bhutan, Nepal, Africa | Driftmates"
-        description="The regions Driftmates actually runs: Ladakh, Kumaon and Garhwal, Himachal and Spiti, Bhutan, the Annapurna region of Nepal, and safaris in Kenya and Tanzania."
+        title="Destinations | Driftmates"
+        description="The regions Driftmates runs: Ladakh, Kumaon and Garhwal, Himachal and Spiti, Bhutan, Annapurna in Nepal, and safaris in Kenya and Tanzania."
         path="/destinations"
         image="/destinations/hero.webp"
       />

@@ -22,8 +22,18 @@
     { "source": "/tour-indian-destination/uttarakhand", "destination": "/destinations/uttarakhand", "permanent": true },
     { "source": "/tour-indian-destination/bhutan", "destination": "/destinations/bhutan", "permanent": true }
   ],
+  "headers": [
+    {
+      "source": "/(.*).txt",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    },
+    {
+      "source": "/(.*).xml",
+      "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }]
+    }
+  ],
   "rewrites": [
     { "source": "/photos/(.*)", "destination": "/api/photos?file=$1" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/((?!api/)(?!.*\\.(?:txt|xml)$).*)", "destination": "/index.html" }
   ]
 }
