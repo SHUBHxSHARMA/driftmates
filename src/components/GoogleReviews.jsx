@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const palette = ["#1a4731", "#123524", "#9a7340", "#5c5348", "#2f6a4a", "#6e5430"];
 
@@ -78,27 +78,28 @@ function ReviewSet({ items, clone }) {
   );
 }
 
-function ReviewLine({ items, reverse }) {
+function ReviewLine({ items, reverse, loop }) {
   return (
     <div className="g-marquee">
       <div className={`g-track${reverse ? " back" : ""}`}>
         <ReviewSet items={items} />
-        <ReviewSet items={items} clone />
+        {loop ? <ReviewSet items={items} clone /> : null}
       </div>
     </div>
   );
 }
 
 export default function GoogleReviews({ items }) {
+  const [loop, setLoop] = useState(false);
+
+  useEffect(() => {
+    setLoop(true);
+  }, []);
+
   return (
     <div className="g-band">
-      <ul className="sr-only">
-        {items.map((review) => (
-          <li key={review.name}>{review.name}. {review.text}</li>
-        ))}
-      </ul>
-      <ReviewLine items={items} />
-      <ReviewLine items={[...items].reverse()} reverse />
+      <ReviewLine items={items} loop={loop} />
+      {loop ? <ReviewLine items={[...items].reverse()} reverse loop /> : null}
     </div>
   );
 }

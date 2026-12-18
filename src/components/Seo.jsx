@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { absolute, clip } from "../seo";
+import { absolute, absoluteAsset, clip } from "../seo";
 
 function upsertMeta(attr, key, content) {
   if (!content) return;
@@ -12,6 +12,10 @@ function upsertMeta(attr, key, content) {
   el.setAttribute("content", content);
 }
 
+function removeMeta(attr, key) {
+  document.head.querySelector(`meta[${attr}="${key}"]`)?.remove();
+}
+
 function upsertLink(rel, href) {
   let el = document.head.querySelector(`link[rel="${rel}"]`);
   if (!el) {
@@ -22,9 +26,20 @@ function upsertLink(rel, href) {
   el.setAttribute("href", href);
 }
 
-export default function Seo({ title, description, path = "/", image, jsonLd }) {
+export default function Seo({
+  title,
+  description,
+  path = "/",
+  image,
+  imageAlt,
+  imageWidth,
+  imageHeight,
+  jsonLd,
+}) {
   const desc = clip(description);
   const url = absolute(path);
+  const imageUrl = absoluteAsset(image);
+  const alt = imageAlt || title;
   const payload = jsonLd ? JSON.stringify(jsonLd) : "";
 
   useEffect(() => {
@@ -35,12 +50,23 @@ export default function Seo({ title, description, path = "/", image, jsonLd }) {
     upsertMeta("property", "og:description", desc);
     upsertMeta("property", "og:url", url);
     upsertMeta("property", "og:type", "website");
-    upsertMeta("name", "twitter:card", image ? "summary_large_image" : "summary");
+    upsertMeta("name", "twitter:card", imageUrl ? "summary_large_image" : "summary");
     upsertMeta("name", "twitter:title", title);
     upsertMeta("name", "twitter:description", desc);
-    if (image) {
-      upsertMeta("property", "og:image", image);
-      upsertMeta("name", "twitter:image", image);
+    if (imageUrl) {
+      upsertMeta("property", "og:image", imageUrl);
+      upsertMeta("property", "og:image:alt", alt);
+      upsertMeta("name", "twitter:image", imageUrl);
+      if (imageWidth) upsertMeta("property", "og:image:width", String(imageWidth));
+      else removeMeta("property", "og:image:width");
+      if (imageHeight) upsertMeta("property", "og:image:height", String(imageHeight));
+      else removeMeta("property", "og:image:height");
+    } else {
+      removeMeta("property", "og:image");
+      removeMeta("property", "og:image:alt");
+      removeMeta("property", "og:image:width");
+      removeMeta("property", "og:image:height");
+      removeMeta("name", "twitter:image");
     }
     upsertLink("canonical", url);
 
@@ -56,7 +82,7 @@ export default function Seo({ title, description, path = "/", image, jsonLd }) {
     } else if (script) {
       script.remove();
     }
-  }, [title, desc, url, image, payload]);
+  }, [title, desc, url, imageUrl, alt, imageWidth, imageHeight, payload]);
 
   return (
     <>
@@ -68,11 +94,14 @@ export default function Seo({ title, description, path = "/", image, jsonLd }) {
       <meta property="og:description" content={desc} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content="website" />
-      {image ? <meta property="og:image" content={image} /> : null}
-      <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
+      {imageUrl ? <meta property="og:image" content={imageUrl} /> : null}
+      {imageUrl ? <meta property="og:image:alt" content={alt} /> : null}
+      {imageUrl && imageWidth ? <meta property="og:image:width" content={String(imageWidth)} /> : null}
+      {imageUrl && imageHeight ? <meta property="og:image:height" content={String(imageHeight)} /> : null}
+      <meta name="twitter:card" content={imageUrl ? "summary_large_image" : "summary"} />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={desc} />
-      {image ? <meta name="twitter:image" content={image} /> : null}
+      {imageUrl ? <meta name="twitter:image" content={imageUrl} /> : null}
       {payload ? (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: payload }} />
       ) : null}

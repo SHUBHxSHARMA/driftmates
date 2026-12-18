@@ -2,7 +2,16 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const STORAGE_KEY = "dm-intro-seen";
 
+function isBot() {
+  const ua = navigator.userAgent || "";
+  return /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|lighthouse|headless|prerender|gptbot|chatgpt|claudebot|perplexity/i.test(ua);
+}
+
 function shouldPlay() {
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  if (path !== "/") return false;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
+  if (isBot()) return false;
   const params = new URLSearchParams(window.location.search);
   if (params.get("intro") === "1") return true;
   try {

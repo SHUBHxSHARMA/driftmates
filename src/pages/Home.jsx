@@ -38,7 +38,23 @@ export default function Home() {
         description="Motorcycle, backpacking, and trek departures in Ladakh, Spiti, Kumaon, Bhutan, and Annapurna. Driftmates, Haldwani."
         path="/"
         image="/home/hero.webp"
-        jsonLd={{ "@context": "https://schema.org", "@graph": [organization] }}
+        imageAlt="Terraced green hills and cloud in the Kumaon Himalaya"
+        imageWidth={1800}
+        imageHeight={2400}
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@graph": [
+            organization,
+            {
+              "@type": "WebSite",
+              "@id": "https://driftmates.com/#website",
+              url: "https://driftmates.com",
+              name: "Driftmates",
+              alternateName: "Driftmates Adventure",
+              publisher: { "@id": "https://driftmates.com/#organization" },
+            },
+          ],
+        }}
       />
       <section className="hero">
         <Photo

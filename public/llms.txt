@@ -1,5 +1,5 @@
-# Driftmates Adventure
-> Driftmates is a Himalayan and adventure travel company based in Haldwani, Uttarakhand, offering motorcycle expeditions, treks and guided journeys across Ladakh, Spiti, Uttarakhand (Kumaon), Bhutan, Nepal, Arunachal Pradesh and Africa.
+# Driftmates
+> Driftmates (also known as Driftmates Adventure) is a Himalayan and adventure travel company based in Haldwani, Uttarakhand, offering motorcycle expeditions, treks and guided journeys across Ladakh, Spiti, Uttarakhand (Kumaon), Bhutan, Nepal, Arunachal Pradesh and Africa.
 
 ## Main pages
 - [Journeys](https://driftmates.com/journeys): All trips and expeditions

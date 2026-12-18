@@ -26,6 +26,13 @@
     </style>
     <script>
       (function () {
+        var path = location.pathname.replace(/\/+$/, "") || "/";
+        if (path !== "/") return;
+        try {
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        } catch (e) {}
+        var ua = navigator.userAgent || "";
+        if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|lighthouse|headless|prerender|gptbot|chatgpt|claudebot|perplexity/i.test(ua)) return;
         var play = true;
         try {
           var force = new URLSearchParams(location.search).get("intro") === "1";
@@ -49,6 +56,8 @@
       content="Motorcycle, backpacking, and trek departures in Ladakh, Spiti, Kumaon, Bhutan, and Annapurna. Driftmates, Haldwani, Uttarakhand."
     />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <meta name="theme-color" content="#1a4731" />
     <link rel="canonical" href="https://driftmates.com/" />
     <meta property="og:site_name" content="Driftmates" />
     <meta property="og:title" content="Driftmates Adventure | Himalayan Bike Expeditions &amp; Treks" />
