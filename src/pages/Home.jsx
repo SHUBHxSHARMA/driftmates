@@ -73,7 +73,7 @@ export default function Home() {
       <section className="statement">
         <div className="wrap hold">
           <Reveal className="hold-photo">
-            <Photo src="/home/help-is-never-far.webp" alt="Climbers on the Himalayan Mountaineering Institute wall: may you climb from peak to peak" sizes="(max-width: 800px) 100vw, 1100px" max={1400} />
+            <Photo src="/home/help-is-never-far.webp" alt="A group helping one another up a ridge at sunset" sizes="(max-width: 800px) 100vw, 1100px" max={1400} />
           </Reveal>
           <div className="hold-copy">
             <div className="hold-grid">

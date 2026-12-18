@@ -29,10 +29,26 @@ function Card({ journey, clone }) {
         <div className="join-body">
           <p className="join-place">{journey.destination}</p>
           <h3>{journey.title}</h3>
-          <p className="join-meta">
-            {journey.nights && <span>{stayLabel(journey.nights)}</span>}
-            <span>{journey.kind}</span>
-          </p>
+          <ul className="join-facts">
+            {journey.nights && (
+              <li>
+                <b>Duration</b>
+                <span>{stayLabel(journey.nights)}</span>
+              </li>
+            )}
+            {journey.group && (
+              <li>
+                <b>Group</b>
+                <span>{journey.group}</span>
+              </li>
+            )}
+            {journey.kind && (
+              <li>
+                <b>Style</b>
+                <span>{journey.kind}</span>
+              </li>
+            )}
+          </ul>
           <p className="join-price">
             {Number.isFinite(journey.price) ? `From ${inr(journey.price)}` : "Ask the desk"}
           </p>

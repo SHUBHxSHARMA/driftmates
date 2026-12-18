@@ -8,6 +8,7 @@ const FOCUS = {
   "/journeys/bhutan-bike/hero.webp": "center 78%",
   "/journeys/munsiyari-johar/hero.webp": "center 46%",
   "/journeys/summer-spiti/hero.webp": "center 86%",
+  "/journeys/states/uttarakhand.webp": "center 26%",
 };
 const PHOTO_WIDTHS = [480, 800, 1200, 1600];
 
@@ -54,7 +55,7 @@ export default function Photo({
   draggable,
   style,
 }) {
-  const version = "?v=5";
+  const version = "?v=7";
   const local = localFile(src);
   const file = local ? "" : photoFile(src);
   const eager = priority ? "eager" : "lazy";
