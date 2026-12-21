@@ -72,12 +72,15 @@ export default function Home() {
         <div className="hero-copy">
           <div className="pill">✦ This isn’t just a trip</div>
           <h1>
-            Slow roads to
-            <br /> <em>high</em> places.
+            Small groups. Honest plans.
+            <br /> Straight answers before you book.
           </h1>
           <p className="lede">
-            Small-group motorcycle expeditions, treks and backpacking journeys across Ladakh,
-            Himachal, Uttarakhand, Nepal and Bhutan — every route recced by the people who lead it.
+            Driftmates is a community of travellers and local experts building journeys from
+            Uttarakhand to Ladakh, Sikkim and Bhutan. Small-group treks. Backpacking trips.
+            Motorcycle expeditions. Safaris. Or a trip planned around you. Always with people
+            who call these places home and help you plan, travel and experience them, not just
+            pass through.
           </p>
           <div className="hero-actions">
             <Link className="btn" to="/#states">Choose a state</Link>

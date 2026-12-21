@@ -128,7 +128,7 @@ const destinationList = [
       "Home ground. Munsyari, Darma Valley, Adi Kailash by bike, and Adi Kailash & Om Parvat — valleys we have walked, driven, and recce’d until the pacing feels right.",
     highlights: [
       "Munsyari, Khuliya Top, and Birthi",
-      "Darma Valley, Panchachuli, Dantu, Chaukori, and Bageshwar",
+      "Darma Valley, Panchachuli, and Chaukori",
       "Adi Kailash, Om Parvat, Gunji, Dharchula, and Pithoragarh",
     ],
   },
@@ -183,7 +183,7 @@ const destinationList = [
     highlights: [
       "Phuentsholing, Thimphu, and Dochula",
       "Punakha, Phobjikha, and Paro",
-      "Tiger’s Nest and Chele La",
+      "Tiger’s Nest",
     ],
   },
   {
@@ -201,7 +201,6 @@ const destinationList = [
     highlights: [
       "Bhalukpong, Bomdila, Dirang, and Sangti Valley",
       "Sela Pass, Tawang Monastery, and Bum La",
-      "Kaziranga National Park",
     ],
   },
   {
