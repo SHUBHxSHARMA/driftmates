@@ -91,6 +91,133 @@ button { cursor: pointer; }
 }
 .nav-links a.active { box-shadow: inset 0 -1px 0 currentColor; }
 .nav-cta { justify-self: end; }
+.nav-end {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dest-search {
+  position: relative;
+  width: min(420px, 100%);
+  margin: 22px auto 0;
+}
+.dest-search.compact {
+  width: 156px;
+  margin: 0;
+}
+.dest-search.icon-only {
+  width: 40px;
+}
+.dest-search-toggle,
+.dest-search-icon {
+  display: grid;
+  place-items: center;
+  color: inherit;
+}
+.dest-search-toggle {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+.dest-search-toggle svg,
+.dest-search-icon svg {
+  width: 18px;
+  height: 18px;
+}
+.dest-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--muted);
+}
+.dest-search input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px 0 38px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 15px;
+}
+.dest-search.compact input {
+  min-height: 40px;
+  height: 40px;
+  padding-left: 34px;
+  font-size: 14px;
+}
+.nav-end .btn.nav-cta {
+  min-height: 40px;
+  height: 40px;
+}
+.dest-search.on-hero input {
+  background: rgba(255, 252, 248, 0.14);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+.dest-search.on-hero input::placeholder { color: rgba(255, 255, 255, 0.78); }
+.dest-search.on-hero .dest-search-icon { color: rgba(255, 255, 255, 0.86); }
+.dest-search input:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.dest-search-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 8px;
+  text-align: left;
+}
+.dest-search.compact .dest-search-panel {
+  width: 320px;
+  right: 0;
+  left: auto;
+}
+.dest-search-panel button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: inherit;
+}
+.dest-search-panel button.active,
+.dest-search-panel button:hover { background: var(--cream); }
+.dest-search-panel strong {
+  display: block;
+  font-weight: 600;
+  font-size: 15px;
+}
+.dest-search-panel span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+.dest-search-empty {
+  margin: 4px 8px 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+.dest-search-band { padding: 28px 0 8px; }
+.dest-search-band .dest-search { margin-top: 0; }
+.section-head .dest-search { margin-top: 22px; }
+.mobile-panel .dest-search { margin: 8px 0 12px; width: 100%; }
 .menu-btn {
   display: none;
   justify-self: end;
@@ -1373,11 +1500,11 @@ select { max-width: 100%; }
 .intro {
   position: fixed;
   inset: 0;
-  z-index: 80;
+  z-index: 200;
   display: grid;
   place-items: center;
   background: #f6f3ee;
-  transition: opacity 0.5s ease;
+  transition: opacity 0.7s cubic-bezier(0.22, 0.8, 0.28, 1);
 }
 .intro.out {
   opacity: 0;
@@ -1392,13 +1519,20 @@ select { max-width: 100%; }
   line-height: 1;
   color: var(--ink);
   text-align: center;
-  animation: intro-in 0.7s cubic-bezier(0.22, 0.8, 0.28, 1) both;
+  opacity: 0;
+}
+.intro-name.in {
+  animation: intro-in 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.intro-name.settled {
+  animation: none;
+  opacity: 1;
+  transform: none;
 }
 @keyframes intro-in {
-  from { opacity: 0; transform: translateY(12px) scale(0.96); }
+  from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: none; }
 }
-.intro.settled .intro-name { animation: none; }
 
 .mobile-panel {
   display: none;
@@ -1977,7 +2111,7 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
 
 @media (max-width: 980px) {
   .nav { height: 72px; }
-  .nav-links, .nav-cta { display: none; }
+  .nav-links, .nav-end { display: none; }
   .menu-btn {
     display: inline-flex;
     align-items: center;

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import Brand from "./Brand";
+import DestinationSearch from "./DestinationSearch";
 import { destinations } from "../data";
 
 export default function Nav() {
@@ -38,14 +39,18 @@ export default function Nav() {
           </div>
           <NavLink to="/about">How we work</NavLink>
         </nav>
-        <Link className="btn nav-cta" to="/plan">
-          Plan my journey
-        </Link>
+        <div className="nav-end">
+          <DestinationSearch compact collapsible tone={onHero ? "hero" : "solid"} placeholder="Search" />
+          <Link className="btn nav-cta" to="/plan">
+            Plan my journey
+          </Link>
+        </div>
         <button className="menu-btn" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((v) => !v)}>
           {open ? "Close" : "Menu"}
         </button>
       </div>
       <div className={`mobile-panel ${open ? "open" : ""}`}>
+        <DestinationSearch placeholder="Search destinations" onNavigate={() => setOpen(false)} />
         <Link to="/inspiration" onClick={() => setOpen(false)}>Inspiration & planning</Link>
         <Link to="/destinations" onClick={() => setOpen(false)}>Destinations</Link>
         <Link to="/about" onClick={() => setOpen(false)}>How we work</Link>

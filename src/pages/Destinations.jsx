@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Reveal from "../components/Reveal";
 import Seo from "../components/Seo";
 import Photo from "../components/Photo";
+import DestinationSearch from "../components/DestinationSearch";
 import { destinations } from "../data";
 
 export default function Destinations() {
@@ -24,6 +25,12 @@ export default function Destinations() {
           </p>
         </div>
       </header>
+
+      <section className="dest-search-band">
+        <div className="wrap">
+          <DestinationSearch placeholder="Search a destination, like Ladakh or Munsyari" />
+        </div>
+      </section>
 
       {destinations.map((d, i) => {
         const reverse = i % 2 === 1;

@@ -8,6 +8,7 @@ import GoogleReviews from "../components/GoogleReviews";
 import Credentials from "../components/Credentials";
 import JoinStrip from "../components/JoinStrip";
 import Photo from "../components/Photo";
+import DestinationSearch from "../components/DestinationSearch";
 import { organization } from "../seo";
 import {
   address,
@@ -133,6 +134,7 @@ export default function Home() {
               Discover what sits past the usual trail. Local guides and expedition leads who
               know the passes, the villages, and the days worth protecting.
             </p>
+            <DestinationSearch placeholder="Search a destination, like Ladakh or Munsyari" />
           </Reveal>
           <div className="dest-grid">
             {destinations.map((d, i) => (
