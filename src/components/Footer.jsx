@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { address, destinations, email, journeys, phone, phoneHref } from "../data";
+import { address, destinations, email, journeys, phone, phoneHref, tripadvisor } from "../data";
 import SocialLinks from "./SocialLinks";
 
 const shortJourney = {
@@ -58,6 +58,11 @@ export default function Footer() {
           <ul>
             <li><a href={phoneHref}>{phone}</a></li>
             <li><a href={`mailto:${email}`}>{email}</a></li>
+            <li>
+              <a href={tripadvisor} target="_blank" rel="noreferrer">
+                TripAdvisor
+              </a>
+            </li>
             <li><Link to="/inspiration">Inspiration & planning</Link></li>
             <li><Link to="/about">About</Link></li>
             <li><Link to="/careers">Careers</Link></li>

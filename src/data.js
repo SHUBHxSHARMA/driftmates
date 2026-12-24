@@ -88,6 +88,8 @@ export const phoneHref = "tel:+918273722456";
 export const whatsappNumber = "+91 86790 33487";
 export const whatsapp = "https://wa.me/918679033487";
 export const email = "info@driftmates.com";
+export const tripadvisor =
+  "https://www.tripadvisor.in/Attraction_Review-g1162516-d34865144-Reviews-Driftmates_Adventure-Haldwani_Nainital_District_Uttarakhand.html";
 export const socials = [
   { name: "Instagram", href: "https://www.instagram.com/thedriftmates" },
   { name: "Facebook", href: "https://www.facebook.com/thedriftmates" },

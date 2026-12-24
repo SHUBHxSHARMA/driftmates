@@ -1,3 +1,5 @@
+import { tripadvisor } from "../data";
+
 function TripAdvisorMark() {
   return (
     <svg viewBox="0 0 72 72" aria-hidden="true">
@@ -54,7 +56,7 @@ function InstitutesMark() {
 }
 
 const marks = [
-  { name: "TripAdvisor", note: "Certified", logo: <TripAdvisorMark /> },
+  { name: "TripAdvisor", note: "Certified", logo: <TripAdvisorMark />, href: tripadvisor },
   { name: "Udyam", note: "Registered", logo: <UdyamMark /> },
   { name: "Tourism department", note: "Certified", logo: <TourismMark /> },
   { name: "Mountaineering institutes", note: "NIM · HMI · ABVIMAS", logo: <InstitutesMark /> },
@@ -70,13 +72,26 @@ export default function Credentials() {
           <p>TripAdvisor, Udyam, the tourism department, and the mountaineering institutes.</p>
         </div>
         <ul className="mark-row">
-          {marks.map((mark) => (
-            <li key={mark.name}>
-              <span className="mark-logo">{mark.logo}</span>
-              <strong>{mark.name}</strong>
-              <span>{mark.note}</span>
-            </li>
-          ))}
+          {marks.map((mark) => {
+            const body = (
+              <>
+                <span className="mark-logo">{mark.logo}</span>
+                <strong>{mark.name}</strong>
+                <span>{mark.note}</span>
+              </>
+            );
+            return (
+              <li key={mark.name}>
+                {mark.href ? (
+                  <a href={mark.href} target="_blank" rel="noreferrer">
+                    {body}
+                  </a>
+                ) : (
+                  body
+                )}
+              </li>
+            );
+          })}
         </ul>
       </div>
     </section>

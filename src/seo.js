@@ -6,6 +6,7 @@ export const sameAs = [
   "https://x.com/driftmates",
   "https://youtube.com/@thedriftmates",
   "https://www.linkedin.com/company/driftmates/",
+  "https://www.tripadvisor.in/Attraction_Review-g1162516-d34865144-Reviews-Driftmates_Adventure-Haldwani_Nainital_District_Uttarakhand.html",
 ];
 
 export function clip(text, max = 158) {

@@ -2684,12 +2684,18 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 36px 24px;
 }
-.mark-row li {
+.mark-row li,
+.mark-row a {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   gap: 8px;
+}
+.mark-row a:hover strong,
+.mark-row a:focus-visible strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .mark-logo { width: 76px; height: 76px; display: grid; place-items: center; }
 .mark-logo svg { width: 76px; height: 76px; display: block; }
@@ -2701,7 +2707,8 @@ html.hero-go .hero-copy .hero-actions { animation: hero-in 0.85s cubic-bezier(0.
   color: var(--ink);
   line-height: 1.3;
 }
-.mark-row li > span:last-child {
+.mark-row li > span:last-child,
+.mark-row a > span:last-child {
   color: var(--muted);
   font-size: 13px;
   line-height: 1.35;
