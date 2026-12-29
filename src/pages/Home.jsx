@@ -17,6 +17,7 @@ import {
   email,
   journeys,
   phone,
+  googleReviews,
   phoneHref,
   reviews,
   steps,
@@ -165,6 +166,12 @@ export default function Home() {
           <div className="section-head center">
             <p className="kicker">Guest notes</p>
             <h2>Stories from the trail</h2>
+            <p className="review-summary">
+              {googleReviews.rating} ★ on Google, from {googleReviews.count} travellers.{" "}
+              <a href={googleReviews.href} target="_blank" rel="noreferrer">
+                Read all the reviews →
+              </a>
+            </p>
           </div>
         </div>
         <GoogleReviews items={reviews} />

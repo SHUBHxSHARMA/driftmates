@@ -90,6 +90,12 @@ export const whatsapp = "https://wa.me/918679033487";
 export const email = "info@driftmates.com";
 export const tripadvisor =
   "https://www.tripadvisor.in/Attraction_Review-g1162516-d34865144-Reviews-Driftmates_Adventure-Haldwani_Nainital_District_Uttarakhand.html";
+// Update rating and count here when new Google reviews come in.
+export const googleReviews = {
+  rating: "5.0",
+  count: 82,
+  href: "https://www.google.com/maps/place/Driftmates+Adventure/@29.2066151,79.5104874,17z/data=!4m8!3m7!1s0x39a09b58ec40568f:0x461220e40275e08b!8m2!3d29.2066151!4d79.5104874!9m1!1b1!16s%2Fg%2F11zxxxb_6g",
+};
 export const socials = [
   { name: "Instagram", href: "https://www.instagram.com/thedriftmates" },
   { name: "Facebook", href: "https://www.facebook.com/thedriftmates" },
@@ -357,7 +363,7 @@ export const destinations = destinationList.map((destination) => {
 export const beliefs = [
   {
     title: "Help is never far.",
-    text: "Your leaders are certified by leading mountaineering institutes and trained in first response, with years of experience on these roads. Oxygen, first-aid, a backup vehicle and a mechanic travel with you. We climb slowly. If someone struggles, we go down. No ego, no heroics.",
+    text: "Your leaders are certified by leading mountaineering institutes and trained in first response, with years of experience on these roads. Oxygen, first-aid, and on motorcycle trips, a backup vehicle and a mechanic travel with you. We climb slowly. If someone struggles, we go down. No ego, no heroics.",
   },
   {
     title: "What’s in. What’s out. In writing.",
@@ -399,87 +405,121 @@ export const steps = [
 export const reviews = [
   {
     name: "Yogesh Giri",
-    place: "Munsyari",
+    trip: "Munsyari",
+    month: "",
+    rating: 5,
     text: "Went to Munsyari solo with Driftmates and honestly had a great time. I joined the group alone but everyone was really nice and the vibe was amazing. Everything was well planned and I got to enjoy the mountains, meet new people and make some good memories. Didn’t feel like I was travelling alone at all. Would definitely love to travel with Driftmates again!",
   },
   {
     name: "Phoebe Lim",
-    place: "Kashmir",
+    trip: "Kashmir",
+    month: "",
+    rating: 5,
     text: "Pankaj and his crew mates were very organised and protective guides. We did a 9 days hike at Kashmir, they took care of us well. Making sure we are comfortable, making sure our documents were all ready to transit to the next base camp, it was smooth sailing. There were weather problems, but they were quick to react and make sure we’re ready to weather it before continuing our hike. It was a great experience with Pankaj! I would look forward to another hiking trial with his team.",
   },
   {
     name: "Disha Lahoti",
-    place: "Munsiyari",
+    trip: "Munsyari",
+    month: "",
+    rating: 5,
     text: "Sometimes you need a trip where you don’t have to think too much and can simply enjoy being somewhere new. That’s what Munsiyari was for me. The long mountain drives, little stops along the way, fresh air, and those beautiful Himalayan views made the journey worth it. I was a little particular about the stay and travel arrangements, but everything went smoothly. The food was good, and I never felt like the trip was just about rushing through tourist spots. There was enough time to sit back and enjoy the place. Pankaj helped coordinate the arrangements and made things easier throughout the trip. I appreciate that kind of support because it lets you enjoy your holiday without constantly figuring things out yourself. Came back feeling refreshed, with a camera full of pictures and a mind full of memories. Thanks to Driftmates for a lovely Munsiyari experience!",
   },
   {
     name: "Rakesh",
-    place: "Munsiyari",
+    trip: "Munsyari",
+    month: "",
+    rating: 5,
     text: "We didn’t want a trip where every day was packed with activities and we had to keep checking the clock. We wanted to explore Munsiyari in our own way, enjoy the drive, spend time around the mountains, and have some flexibility in our plans. Driftmates helped us put together an itinerary that suited what we had in mind. The best part was having the freedom to enjoy the destination instead of treating it like a checklist. The travel arrangements, stay, and meals were managed well, and the overall coordination was smooth. Ritvik helped with organising the trip around our preferences, which made the planning process easier. We appreciated being able to discuss what we wanted rather than simply being given a fixed plan. Munsiyari is beautiful, but having the right pace made the experience even better for us. Thanks to Ritvik and Drift mates for helping us enjoy the mountains our way. We’d happily plan another customised trip with the team.",
   },
   {
     name: "Vipin Upadhyay",
-    place: "Munsiyari",
+    trip: "Munsyari",
+    month: "",
+    rating: 5,
     text: "We planned this Munsiyari trip as a getaway with friends, but honestly, the journey became just as memorable as the destination. The mountain roads, random conversations, stopping to admire the views, and spending time together away from our usual routine made it such a fun experience. Of course, travelling with a group means everyone has their own preferences, but the arrangements were handled well. The stay was comfortable, the food was satisfying, and we had enough time to explore without feeling like someone was constantly rushing us. Ritvik was helpful with the coordination, which made things easier for all of us. We could focus on enjoying the trip instead of worrying about the logistics. Munsiyari gave us the kind of break we didn’t know we needed. Thanks, Driftmates, for putting this together. We’re already talking about where to go next!",
   },
   {
     name: "Manvi Agarwal",
-    place: "Munsiyari",
+    trip: "Munsyari",
+    month: "",
+    rating: 5,
     text: "We wanted to take a break from our busy routine and spend some quality time together, and Munsiyari turned out to be a lovely choice. The mountains were beautiful, the surroundings were peaceful, and the journey gave us plenty of moments to enjoy as a family. When travelling with family, small things matter a lot — a comfortable room after a long drive, timely meals, and knowing that the travel arrangements are taken care of. We were happy with the overall arrangements, accommodation, and food during the trip. Pankaj was helpful in coordinating everything and addressing our queries. That made us feel more relaxed, especially while travelling with the family. We returned with some lovely photographs and memories that we will cherish for a long time. Thank you, Driftmates, for helping us experience Munsiyari in such a comfortable and enjoyable way.",
   },
   {
     name: "Akshay Poriya",
-    place: "Trek",
+    trip: "",
+    month: "",
+    rating: 5,
     text: "Highly recommended for anyone looking for a well-organized, memorable trek. Their guides are knowledgeable, caring, and have expertise in keeping the group safe and motivated throughout.",
   },
   {
     name: "Pushpak Bakshi",
-    place: "Ladakh",
+    trip: "Ladakh",
+    month: "",
+    rating: 5,
     text: "An Unforgettable Ladakh Adventure with The Driftmates! Last year, my wife and I had the incredible opportunity to explore the breathtaking landscapes of Ladakh on a bike trip organized by The Driftmates, led by Pankaj Sir. The overall experience was absolutely fantastic and truly memorable. From the well-planned itinerary and early morning starts to the thrilling rides and unforgettable experiences, everything was organized exceptionally well. A special mention goes to Pankaj Sir, whose constant support, guidance, and dedication made the entire journey smooth, comfortable, and enjoyable. His inspiring journey and passion for adventure make The Driftmates more than just a travel planner — it’s a community that turns travel dreams into lifelong memories. Highly recommended for anyone looking for an adventurous, well-organized, and truly memorable travel experience! If you’re planning to explore Ladakh or embark on your next adventure, The Driftmates is definitely worth considering. Thank you, Pankaj Sir and The Driftmates, for giving us memories that we will cherish forever!",
   },
   {
     name: "Rekha Lohani",
-    place: "Spiti",
+    trip: "Spiti",
+    month: "",
+    rating: 5,
     text: "This was my first time visiting Spiti, and I had quite a few questions before the trip, especially about what to pack, how to prepare for the altitude and what to expect during the journey. The Driftmates team helped us understand these things beforehand, which made me feel much more prepared and confident. Once we were there, I could actually enjoy the experience instead of worrying about every little detail. Seeing the villages, monasteries and those incredible mountains in person was something special. Would definitely recommend preparing properly before visiting Spiti.",
   },
   {
     name: "AnkiT Upadhyay",
-    place: "Munsyari",
+    trip: "Munsyari",
+    month: "",
+    rating: 5,
     text: "An Unforgettable Munsyari Experience. My trip to Munsyari with Driftmates was an amazing experience. The breathtaking views of the Panchachuli peaks, peaceful mountain roads, and beautiful local villages made the journey truly special. What I loved most was the vibe of the group. Travelling with strangers and ending up sharing laughs, good food, and unforgettable memories made the trip even better. The arrangements were smooth, and the team was helpful throughout. Overall, it was a perfect mix of mountains, adventure, and great company. I’d definitely recommend Driftmates to anyone looking to explore Munsyari and experience the beauty of Uttarakhand!",
   },
   {
     name: "Manisha Pai",
-    place: "Sela Pass · Bum La",
+    trip: "Tawang",
+    month: "",
+    rating: 5,
     text: "Everything was so well organized — from the bikes, accommodation, permits, and meals to the constant support from the crew throughout the journey. Pankaj made sure everyone felt safe and comfortable, even on the toughest routes through Sela Pass and Bum La. The trip itself was beyond beautiful. Special mention to the backup team — they were always around to help with any bike issues or weather challenges.",
   },
   {
     name: "Achal Tiwari",
-    place: "With Pankaj",
+    trip: "",
+    month: "",
+    rating: 5,
     text: "From the very beginning to the last mile of our journey, our travel instructor and trip captain Pankaj Singh proved to be nothing short of exceptional. Their leadership, energy, and knowledge added immense value to the entire experience. Always approachable and full of enthusiasm, they managed every detail with precision — from route planning and safety to group coordination and local insights. Whether it was navigating challenging terrain, offering motivational support, or simply cracking a well-timed joke, they made sure every traveler felt comfortable, confident, and included. Their passion for travel was infectious, turning each moment into a memory — not just a trip, but an experience we’ll always carry with us. Highly recommended for anyone seeking an adventure that’s as smooth as it is unforgettable. Kudos and a big thank you Pankaj Bhai for making this journey so special!",
   },
   {
     name: "Mayuresh Yadav",
-    place: "Manali to Srinagar",
+    trip: "Manali to Srinagar",
+    month: "",
+    rating: 5,
     text: "Manali to Srinagar Bike Trip – An Unforgettable Journey. We recently completed the incredible bike trip from Manali to Srinagar, and it was truly the adventure of a lifetime. From snow-capped peaks to winding mountain roads and breathtaking landscapes, every moment was unforgettable. A huge shout-out to our trip captain, Pankaj, whose leadership, guidance, and calm presence made all the difference. Whether it was navigating tough terrains, ensuring everyone’s safety, or just keeping the spirits high with his positivity, Pankaj was truly the backbone of this journey. He was always approachable, professional, and went the extra mile to make sure each rider was comfortable and confident. Thanks to Pankaj and the entire team, we didn’t just complete a trip — we created lifelong memories. Highly recommend this experience to anyone looking for a real adventure!",
   },
   {
     name: "Milind Patil",
-    place: "Leh Ladakh",
+    trip: "Ladakh",
+    month: "",
+    rating: 5,
     text: "I recently went on a mountain ride to leh-ladakh and it was nothing short of breathtaking! From the moment we began the ascent, the views were absolutely stunning — rolling hills, lush greenery, and crisp, fresh air that instantly lifted my mood. Our guide Pankaj was skilled and made us feel safe throughout, even on the steeper curves. We made several scenic stops along the way which were perfect for photos and a bit of exploration. Overall, the mountain ride was a perfect blend of adventure, natural beauty, and peace. Highly recommended for anyone looking to escape the city noise and reconnect with nature!",
   },
   {
     name: "Prathmesh Yadav",
-    place: "With Pankaj",
+    trip: "",
+    month: "",
+    rating: 5,
     text: "The trip was an amazing experience from start to finish. The journey was smooth and enjoyable, with beautiful scenery along the way. Everything was well-organized, and the moments spent exploring new places made it truly memorable. It was a perfect mix of relaxation, adventure, and discovery. A special thanks to Captain Pankaj Singh for his excellent leadership and calm presence — he made the journey feel safe and enjoyable throughout. His professionalism and friendly nature truly stood out.",
   },
   {
     name: "Shubhankar Gogate",
-    place: "Manali to Srinagar",
+    trip: "Manali to Srinagar",
+    month: "",
+    rating: 5,
     text: "An unforgettable ride from Manali to Srinagar via Ladakh! Stunning landscapes and challenging high passes like Baralacha La and Khardung La — every mile was worth it. Special thanks to Captain Pankaj for guiding us safely and making it fun. If you love adventure, epic views, and testing your limits, this trip is a must!",
   },
   {
     name: "Meghana Gowda",
-    place: "With the crew",
+    trip: "",
+    month: "",
+    rating: 5,
     text: "Memorable experience. Such a wholesome and knowledgeable team! Captain Pankaj was such a considerate and Kind person, Namgyal, Zulfi and Manish (might’ve butchered their names, sorry)are a vibe! They were always available — helped, guided and kept us informed throughout our journey. Food, accommodation, itinerary, breaks during our rides, time given to explore the place were perfectly followed. No compromise, no complaints. Delivered what was promised!",
   },
 ];

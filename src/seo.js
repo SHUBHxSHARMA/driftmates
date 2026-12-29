@@ -1,3 +1,5 @@
+import { googleReviews } from "./data";
+
 export const siteUrl = "https://driftmates.com";
 
 export const sameAs = [
@@ -7,6 +9,7 @@ export const sameAs = [
   "https://youtube.com/@thedriftmates",
   "https://www.linkedin.com/company/driftmates/",
   "https://www.tripadvisor.in/Attraction_Review-g1162516-d34865144-Reviews-Driftmates_Adventure-Haldwani_Nainital_District_Uttarakhand.html",
+  googleReviews.href,
 ];
 
 export function clip(text, max = 158) {

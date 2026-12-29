@@ -19,9 +19,9 @@ function GoogleMark() {
   );
 }
 
-function Stars() {
+function Stars({ rating = 5 }) {
   return (
-    <div className="g-stars" aria-label="Rated 5 out of 5 on Google">
+    <div className="g-stars">
       {Array.from({ length: 5 }, (_, i) => (
         <svg key={i} viewBox="0 0 24 24" aria-hidden="true">
           <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
@@ -32,8 +32,13 @@ function Stars() {
           <path fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" d="M6 12.5 10.2 16.5 18 8" />
         </svg>
       </span>
+      <span className="g-score">{rating}/5 on Google</span>
     </div>
   );
+}
+
+function reviewMeta(review) {
+  return [review.trip, review.month].filter(Boolean).join(" · ");
 }
 
 function ReviewCard({ review, clone }) {
@@ -41,6 +46,8 @@ function ReviewCard({ review, clone }) {
   const [open, setOpen] = useState(false);
   const [overflows, setOverflows] = useState(false);
   const initial = review.name.trim()[0]?.toUpperCase() || "D";
+  const meta = reviewMeta(review);
+  const rating = review.rating || 5;
 
   useLayoutEffect(() => {
     const el = textRef.current;
@@ -54,10 +61,13 @@ function ReviewCard({ review, clone }) {
         <span className="g-avatar" style={{ background: colorFor(review.name) }} aria-hidden="true">
           {initial}
         </span>
-        <h3>{review.name}</h3>
+        <div className="g-who">
+          <h3>{review.name}</h3>
+          {meta ? <p className="g-meta">{meta}</p> : null}
+        </div>
         <GoogleMark />
       </header>
-      <Stars />
+      <Stars rating={rating} />
       <p ref={textRef} className={open ? "g-text full" : "g-text"}>{review.text}</p>
       {(overflows || open) && (
         <button type="button" className="g-more" aria-expanded={open} onClick={() => setOpen((v) => !v)}>

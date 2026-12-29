@@ -129,7 +129,7 @@ export default function About() {
             <p>Driftmates started with a simple thought: travel deserves more than a good itinerary.</p>
             <p>
               After spending years exploring the outdoors and leading travellers across different
-              landscapes, our founder had seen both sides of adventure travel — the incredible
+              landscapes, our founder, Pankaj Singh Karki, had seen both sides of adventure travel — the incredible
               experiences that bring people to new places, and the ground-level challenges that can
               make or break a trip.
             </p>
@@ -298,7 +298,7 @@ export default function About() {
                 </div>
                 <p className="kicker">Next batch</p>
                 <h3>Munsyari</h3>
-                <p className="chat-meta">Uttarakhand · 7 days / 6 nights</p>
+                <p className="chat-meta">Uttarakhand · 6 days / 5 nights</p>
                 <p>
                   A good match. Munsyari for the nature, the air, and the Panchachuli sitting there
                   at the end of the valley.

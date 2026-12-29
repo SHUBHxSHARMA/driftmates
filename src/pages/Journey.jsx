@@ -24,7 +24,7 @@ const seoDescriptions = {
   "bhutan-bike": "A motorcycle expedition through Bhutan from Bagdogra, among dzongs and mountain valleys. Eight days. From ₹39,999.",
   "tawang": "A road journey from Guwahati up to Tawang, then down to the grasslands of Kaziranga. Ten days and nine nights. From ₹32,999.",
   "annapurna-base-camp": "Ten days from Pokhara to Annapurna Base Camp at 4,130 m, through Gurung villages and the Modi Khola valley. From ₹49,999.",
-  "sandakphu-phalut": "Seven days on the Singalila Ridge, about 68 km, from NJP over Phalut and Sandakphu at 3,660 m. From ₹22,999.",
+  "sandakphu-phalut": "Seven days on the Singalila Ridge, about 68 km, from NJP over Phalut at 3,600 m and Sandakphu at 3,636 m. From ₹22,999.",
 };
 
 function Lines({ text }) {
